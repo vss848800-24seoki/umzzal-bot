@@ -12983,6 +12983,24 @@
       "orig": "춤추다 배빵 맞은 엔믹스 설윤",
       "tpl": null,
       "new": "sp94b561468d92"
+    },
+    "kkzz/10704": {
+      "id": null,
+      "title": "오피스룩이 잘 어울리는 이호은 치어리더 레전드",
+      "nick": "졸린펭귄",
+      "media": 6,
+      "at": "2026-11-29 06:33",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/11/25/F10833_113-%EC%9D%B4%ED%98%B8%EC%9D%80-%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/11/Honeycam-85794.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/11/Honeycam-85795.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/11/Honeycam-85796.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/11/Honeycam-85797.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/11/Honeycam-85798.mp4"
+      ],
+      "orig": "오피스룩이 잘 어울리는 이호은 치어리더 움짤",
+      "tpl": 4,
+      "new": "speb82384164e3"
     }
   },
   "skipped": {
@@ -16314,6 +16332,10 @@
     "zzalbox/6ef710ca-e47c-4ad7-a9b5-522bd341f83a": {
       "title": "트리플에스 신위 옆돌리기 하다 흰 생브라 노출",
       "why": "신체 부위 단어 '노출'"
+    },
+    "kkzz/10705": {
+      "title": "허벅지 떨리는 하츠투하츠 이안 움짤",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
     }
   }
 }
