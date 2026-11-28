@@ -12951,6 +12951,23 @@
       "orig": "시스루에 트레이닝 바지 ITZY(있지) 유나 움짤",
       "tpl": null,
       "new": "spea43528f8dd2"
+    },
+    "zzalbox/3d23cc7f-dc2b-49cd-aff2-3846d1ed88ba": {
+      "id": null,
+      "title": "엔믹스 설윤 비주얼",
+      "nick": "초코우유원샷",
+      "media": 5,
+      "at": "2026-11-29 02:33",
+      "urls": [
+        "https://cdn.zzalbox.com/e469d1fc-5ef0-4345-9a28-046d781af890.mp4",
+        "https://cdn.zzalbox.com/7596aa93-0e16-4c4c-a539-41a7b8ab7885.mp4",
+        "https://cdn.zzalbox.com/818dc6b9-be9d-45e7-8ac7-3ced3686e113.mp4",
+        "https://cdn.zzalbox.com/2b8313a9-e6a9-4092-9ac7-56d0add8e703.mp4",
+        "https://cdn.zzalbox.com/2d3d07b0-6c93-4da4-b479-60a254e3faae.mp4"
+      ],
+      "orig": "엔믹스 설윤 하이레그 바디슈트 숙인 가슴골",
+      "tpl": 103,
+      "new": "spf8b3f1be3255"
     }
   },
   "skipped": {
