@@ -13181,6 +13181,20 @@
       "orig": "틈 보이는 엔믹스 해원 움짤",
       "tpl": 1,
       "new": "sp01549c582778"
+    },
+    "zzalbox/79d706a6-b3cd-467c-ae7d-3cd39b810f6d": {
+      "id": null,
+      "title": "25 워터밤 권은비 vs 26 산타 카리나",
+      "nick": "망원동주민",
+      "media": 2,
+      "at": "2026-11-30 03:40",
+      "urls": [
+        "https://cdn.zzalbox.com/0bdc5370-eed3-4b3c-887e-ab8e67d822fa.mp4",
+        "https://cdn.zzalbox.com/33cd413c-9f35-4518-a91e-e09f80f5c3b3.mp4"
+      ],
+      "orig": "25 워터밤 권은비 vs 26 산타 카리나",
+      "tpl": null,
+      "new": "sp35ef806ba299"
     }
   },
   "skipped": {
@@ -16561,6 +16575,14 @@
       "title": "요망스런 무빙 트와이스 사나 움짤",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "zzalbox/c1c290a5-3dc6-4525-aa23-c4c3544c7a71": {
+      "title": "뒤에서 봐도 좋은 허벅지 은하 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/84d9efe5-94cc-44d0-b8b3-fda705638d40": {
+      "title": "QWER 쵸단 홀터넥 민소매 겨드랑이",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
