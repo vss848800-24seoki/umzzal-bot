@@ -13066,6 +13066,24 @@
       "orig": "속바지가 살짝 보이는 아이칠린 이지",
       "tpl": null,
       "new": "sp911301baa145"
+    },
+    "zzalbox/7070eeb1-591a-42a0-862a-e45b2fdfcd66": {
+      "id": null,
+      "title": "검스로 챌린지 찍는 ITZY 류진",
+      "nick": "단무지추가",
+      "media": 6,
+      "at": "2026-11-29 20:22",
+      "urls": [
+        "https://cdn.zzalbox.com/f933d461-3537-4ca7-83c8-88f46ebd23b2.mp4",
+        "https://cdn.zzalbox.com/9bb99c16-c4e3-4ccb-9a6c-e54998d2aa0e.mp4",
+        "https://cdn.zzalbox.com/3be1b1da-65ff-4138-b01e-1b62d57b1b8f.mp4",
+        "https://cdn.zzalbox.com/5e1dfe01-042a-4d3e-9c37-5b73f633d7aa.mp4",
+        "https://cdn.zzalbox.com/5b78940a-7225-4d71-b01c-005de64cfff1.mp4",
+        "https://cdn.zzalbox.com/c47a844b-d8bc-4591-9bc7-032af02f6b8f.mp4"
+      ],
+      "orig": "검스로 챌린지 찍는 ITZY 류진",
+      "tpl": null,
+      "new": "sp4c4fd38b8842"
     }
   },
   "skipped": {
