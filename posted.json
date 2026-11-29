@@ -13084,6 +13084,21 @@
       "orig": "검스로 챌린지 찍는 ITZY 류진",
       "tpl": null,
       "new": "sp4c4fd38b8842"
+    },
+    "zzalbox/4667b739-40af-4865-8f52-e47a552a4fad": {
+      "id": null,
+      "title": "틈 보이는 엔믹스 해원",
+      "nick": "한강라면",
+      "media": 3,
+      "at": "2026-11-29 21:52",
+      "urls": [
+        "https://cdn.zzalbox.com/7811eba7-5a83-4fad-a658-79309b4aa4a6.mp4",
+        "https://cdn.zzalbox.com/c5d3a1ce-1100-41bc-8b43-38f93280d96d.mp4",
+        "https://cdn.zzalbox.com/9025dc23-37af-4b39-8c8e-d2f346533a88.mp4"
+      ],
+      "orig": "틈 보이는 엔믹스 해원",
+      "tpl": null,
+      "new": "sp5d91b935609a"
     }
   },
   "skipped": {
