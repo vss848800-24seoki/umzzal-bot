@@ -13117,6 +13117,37 @@
       "orig": "에스파 카리나 은혜로운 산타룩",
       "tpl": null,
       "new": "spb8f7be996ee7"
+    },
+    "zzalbox/ffe4744e-b6c2-45a5-9f2d-3fc7f4ccf2f1": {
+      "id": null,
+      "title": "검스로 챌린지 찍는 ITZY(있지) 류진 근황",
+      "nick": "kangmin88",
+      "media": 6,
+      "at": "2026-11-29 22:38",
+      "urls": [
+        "https://cdn.zzalbox.com/4a05afa3-4c62-48ea-88e0-bb9ab9b8eeeb.mp4",
+        "https://cdn.zzalbox.com/315e1403-7560-4a9d-83bf-5e02dcbbdcc9.mp4",
+        "https://cdn.zzalbox.com/06c25ba4-20da-4ae3-9902-cbb467de7583.mp4",
+        "https://cdn.zzalbox.com/179096a0-5d50-4ca5-902e-c2b70be00d90.mp4",
+        "https://cdn.zzalbox.com/0572ce28-60f6-43a1-8341-8c802f669130.mp4",
+        "https://cdn.zzalbox.com/aa1b66df-07f5-461d-8cd8-a6f2e9a673ba.mp4"
+      ],
+      "orig": "검스로 챌린지 찍는 ITZY(있지) 류진 움짤",
+      "tpl": 2,
+      "new": "sp180924c793dc"
+    },
+    "jjalarc/5d6f8685-001d-45ae-9d74-d9ec8e9d0da3": {
+      "id": null,
+      "title": "장카설윤의 윤 미모가 장난아니네",
+      "nick": "쿠키몬",
+      "media": 1,
+      "at": "2026-11-29 22:38",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/80f709ef-6c96-4758-a5c2-c3e8bc66f29e"
+      ],
+      "orig": "장카설윤의 윤 미모가 장난아니네",
+      "tpl": null,
+      "new": "spfa583faf9c5c"
     }
   },
   "skipped": {
@@ -16464,6 +16495,39 @@
     "zzalbox/622e7df5-9e80-4ea9-80f5-839c7a41c213": {
       "title": "레깅스 입은 연우",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/ee52b0c8-9837-447b-a560-c5f18f1378db": {
+      "title": "예쁜 청바지에 예쁜 핏 오드유스 써머 움짤",
+      "why": "미성년 멤버 가능 '오드유스'"
+    },
+    "zzalbox/f487e9b4-c3e8-46da-95b2-34220fa85554": {
+      "title": "오피스룩이 잘 어울리는 이호은 치어리더 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/354d5ce4-760e-4800-8dcd-9c954fa71084": {
+      "title": "허벅지 떨리는 하츠투하츠 이안 움짤",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
+    },
+    "zzalbox/f01c9d93-1a5c-4f35-8b46-c017ae4cd1a4": {
+      "title": "시스루에 트레이닝 바지 ITZY(있지) 유나 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/774b9d44-6dd8-46dd-b531-d90757b9f0c2": {
+      "title": "맨살 핫팬츠 뒤태 키스오브라이프 벨 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/aabadc1a-439a-4de8-bec3-a4d9d7a6cbae": {
+      "title": "업무 향상되는 오피스룩 원민주 치어리더 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/a1895af1-bb37-4ffe-b7bb-ddac1c875b6d": {
+      "title": "요망스런 무빙 트와이스 사나 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
     }
   }
 }
