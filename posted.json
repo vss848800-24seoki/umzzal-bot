@@ -13033,6 +13033,25 @@
       "orig": "블랙핑크 리사 털어주는 엉밑살",
       "tpl": 100,
       "new": "sp041f4d65200e"
+    },
+    "zzalbox/9c51522a-3448-4a66-a3a7-fd65497c72a8": {
+      "id": null,
+      "title": "르세라핌 사쿠라 분위기",
+      "nick": "빨간우산",
+      "media": 7,
+      "at": "2026-11-29 10:04",
+      "urls": [
+        "https://cdn.zzalbox.com/8def0820-95a8-42b3-af46-14ce24325c8c.mp4",
+        "https://cdn.zzalbox.com/6491043c-2972-4f83-8e24-1175dd43bd79.mp4",
+        "https://cdn.zzalbox.com/d02a601a-32a4-489a-8d71-b20b5c06225c.mp4",
+        "https://cdn.zzalbox.com/3601caaa-592b-4d2c-9859-01cde5ffeb81.mp4",
+        "https://cdn.zzalbox.com/66554ecc-faa5-45f0-8f68-e4c363810781.mp4",
+        "https://cdn.zzalbox.com/162472e8-86fc-46be-be5f-f852d8b6e9b0.mp4",
+        "https://cdn.zzalbox.com/5c39e56a-c880-4811-8801-dd40a6d79f6b.mp4"
+      ],
+      "orig": "르세라핌 사쿠라 검정 레이스 슬립 가슴골",
+      "tpl": 104,
+      "new": "sp09ac2ac672e4"
     }
   },
   "skipped": {
@@ -16372,6 +16391,10 @@
     "kkzz/10703": {
       "title": "예쁜 청바지에 예쁜 핏 오드유스 써머 움짤",
       "why": "미성년 멤버 가능 '오드유스'"
+    },
+    "zzalbox/9cb9f0c5-66ba-4ecc-bcbb-1a635b667e72": {
+      "title": "팬티같은 블랙 속바지 아이칠린 이지 움짤",
+      "why": "신체 부위 단어 '팬티'"
     }
   }
 }
