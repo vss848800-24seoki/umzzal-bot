@@ -13246,6 +13246,20 @@
       "orig": "하이키 옐 뮤직뱅크 밀리터리 브라탑 묵직 가슴골",
       "tpl": 100,
       "new": "sp7b7c1c89e848"
+    },
+    "zzalbox/3f69d778-4c50-4c5c-a2bb-94fd24b07f92": {
+      "id": null,
+      "title": "블랙엔젤 아이브 안유진",
+      "nick": "졸린펭귄",
+      "media": 2,
+      "at": "2026-11-30 09:41",
+      "urls": [
+        "https://cdn.zzalbox.com/5eb4faf4-3e95-43e0-8654-cbf07d6fb247.mp4",
+        "https://cdn.zzalbox.com/17864f27-007b-4e02-91be-10d262ca3507.mp4"
+      ],
+      "orig": "블랙엔젤 아이브 안유진",
+      "tpl": null,
+      "new": "spb565ba6a4dea"
     }
   },
   "skipped": {
