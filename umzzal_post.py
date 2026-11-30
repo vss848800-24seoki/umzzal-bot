@@ -134,6 +134,11 @@ def get(url):
     return r.text
 
 
+def _norm(t):
+    """같은 제목인지 볼 때: 공백·끝의 '움짤'을 무시 (2026-11-30: zzalbox 서로 다른 글 두 개가 '…휘서'/'…휘서 움짤'이라 둘 다 올라간 일)"""
+    return re.sub(r"\s+", "", re.sub(r"움짤\s*$", "", (t or "").strip()))
+
+
 def judge(title):
     """올려도 되면 None, 아니면 건너뛰는 이유"""
     t = title.replace("키스오브라이프", "키오프")   # '오브라이프' 속 '브라'가 걸리지 않게
@@ -582,6 +587,7 @@ def candidates(need):
     """아직 안 올린 글을 찾음 — ① 모든 원본의 최신 쪽(1~FRESH_PAGES쪽)을 쪽 번호 순으로 돌아가며 먼저, ② 그래도 모자라면 원본별 깊은 쪽(옛 글). need개까지"""
     rec = load(POSTED, {"posted": {}, "skipped": {}})
     done_titles = {v["title"] for v in rec["posted"].values()} | {v["orig"] for v in rec["posted"].values() if v.get("orig")}
+    done_norm = {_norm(x) for x in done_titles}
     found = []
 
     def scan(board, page, cap=None):
@@ -623,13 +629,14 @@ def candidates(need):
                 continue
             # www.kgirls.net 영상은 게시 때 어차피 빠짐(localize) → 후보 단계에서 미리 빼서 '영상만 있는 kgirls 글'이 후보 자리를 차지하지 않게 (2026-11-22)
             media = [m for m in media if not (m[0] == "video" and "://www.kgirls.net/" in m[1])]
-            why = judge(title) or (None if media else "heye 영상만(못 씀)" if HEYE_ONLY[0] else "움짤·사진 없음") or ("이미 올린 제목" if title in done_titles else None)
+            why = judge(title) or (None if media else "heye 영상만(못 씀)" if HEYE_ONLY[0] else "움짤·사진 없음") or ("이미 올린 제목" if (title in done_titles or _norm(title) in done_norm) else None)
             if why:
                 rec["skipped"][key] = {"title": title, "why": why, "webm": True}
                 save(POSTED, rec)
                 continue
             found.append((key, title, media))
             done_titles.add(title)
+            done_norm.add(_norm(title))
             if len(found) >= need:
                 return "full"
             time.sleep(1)
@@ -675,6 +682,15 @@ def public_titles():
     try:
         r = requests.get(PUBLIC, params={"board": BOARD, "page": 1, "limit": 50}, timeout=60)
         return {p.get("title", "").strip() for p in (r.json().get("posts") or [])}
+    except Exception:
+        return set()
+
+
+def new_site_titles():
+    """황소티비 후방주의 목록의 최근 글 제목 (옛 사이트를 안 쓸 때 같은 제목 확인용)"""
+    try:
+        r = requests.get(NEW_SITE + "/api/posts", params={"board": NEW_BOARD, "limit": 200}, headers={"User-Agent": UA}, timeout=60)
+        return {p.get("title", "").strip() for p in (r.json().get("글") or [])}
     except Exception:
         return set()
 
@@ -841,7 +857,8 @@ def post_items(items, h, existing):
                 continue
         else:
             title, tpl = varied_title(orig, tuple(recent))
-        if title in existing or orig in existing:
+        seen_norm = {_norm(x) for x in existing} | {_norm(v.get("title")) for v in rec["posted"].values()} | {_norm(v.get("orig")) for v in rec["posted"].values() if v.get("orig")}
+        if title in existing or orig in existing or _norm(title) in seen_norm or _norm(orig) in seen_norm:
             rec["skipped"][key] = {"title": title, "why": "게시판에 같은 제목 있음"}
             save(POSTED, rec)
             continue
@@ -899,7 +916,7 @@ def submit(n):
             break
         if h is None:
             h = login() if OLD_SITE else {}
-            existing = public_titles() if OLD_SITE else set()
+            existing = public_titles() if OLD_SITE else new_site_titles()
         got, failed = post_items(items, h, existing)
         count += got
         if count >= n or failed:   # 등록이 실패한 실행은 같은 일을 반복하지 않고 다음 실행에 맡김
