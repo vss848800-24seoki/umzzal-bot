@@ -13363,6 +13363,19 @@
       "orig": "나란히 앉아 장난치는 설윤과 해원",
       "tpl": null,
       "new": "sp667c09ca6330"
+    },
+    "jjalarc/f38a31f2-7b30-4319-b9f9-f9ea487d9d1d": {
+      "id": null,
+      "title": "카메라 보며 밝게 인사하는 백지헌",
+      "nick": "회색후드티",
+      "media": 1,
+      "at": "2026-11-30 22:13",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/2b54bb9a-73d3-4646-a903-0cde6ea21716"
+      ],
+      "orig": "카메라 보며 밝게 인사하는 백지헌",
+      "tpl": null,
+      "new": "sp214eba251007"
     }
   },
   "skipped": {
@@ -16774,6 +16787,10 @@
     },
     "jjalarc/e483bb33-a7f9-43c7-a94b-9f56df65e1d2": {
       "title": "앉아서 노래부르는데 여신이 따로없네",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/ee267373-b804-4c86-8f5a-ea3621062e67": {
+      "title": "묵직하게 출렁이는 가슴",
       "why": "누군지 확실하지 않음"
     }
   }
