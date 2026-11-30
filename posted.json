@@ -13229,6 +13229,23 @@
       "orig": "산타 에스파 카리나 생각보다 더 쩔었네요 ㄷㄷ",
       "tpl": null,
       "new": "spff8d8faf0c88"
+    },
+    "zzalbox/49eda47e-4013-458d-9c01-52d438e3817e": {
+      "id": null,
+      "title": "오늘자 하이키",
+      "nick": "쌀국수",
+      "media": 5,
+      "at": "2026-11-30 09:11",
+      "urls": [
+        "https://cdn.zzalbox.com/255b9a37-f8d5-4f48-8a33-db537dd8a98a.mp4",
+        "https://cdn.zzalbox.com/5fdd0f62-0d23-443e-aebb-a9c38798c6a2.mp4",
+        "https://cdn.zzalbox.com/19092fea-f5c2-4c1b-8629-9a228e8c786c.mp4",
+        "https://cdn.zzalbox.com/906e5dd2-b540-4857-89b2-04a26bc77433.mp4",
+        "https://cdn.zzalbox.com/027a57b1-44d4-4005-b041-f8a388ac44b9.mp4"
+      ],
+      "orig": "하이키 옐 뮤직뱅크 밀리터리 브라탑 묵직 가슴골",
+      "tpl": 100,
+      "new": "sp7b7c1c89e848"
     }
   },
   "skipped": {
