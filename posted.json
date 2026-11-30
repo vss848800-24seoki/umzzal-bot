@@ -13392,6 +13392,19 @@
       "orig": "카리나 꿀벅지",
       "tpl": null,
       "new": "sp2ba035c969cd"
+    },
+    "jjalarc/c9a6137a-df71-4ba9-96f2-eacdffa6ccd3": {
+      "id": null,
+      "title": "휴대전화를 보다가 카메라를 향해 웃는 안유진",
+      "nick": "kangmin88",
+      "media": 1,
+      "at": "2026-12-01 05:00",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/6403de84-cb42-4136-829c-2bf2266c61e9"
+      ],
+      "orig": "휴대전화를 보다가 카메라를 향해 웃는 안유진",
+      "tpl": null,
+      "new": "sp6f1498ae70de"
     }
   },
   "skipped": {
@@ -16807,6 +16820,10 @@
     },
     "jjalarc/ee267373-b804-4c86-8f5a-ea3621062e67": {
       "title": "묵직하게 출렁이는 가슴",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/62b1d338-805e-418e-8597-8456e3c21b89": {
+      "title": "앞치마 두르고 설거지하는 유나",
       "why": "누군지 확실하지 않음"
     }
   }
