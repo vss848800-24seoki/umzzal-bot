@@ -13405,6 +13405,32 @@
       "orig": "휴대전화를 보다가 카메라를 향해 웃는 안유진",
       "tpl": null,
       "new": "sp6f1498ae70de"
+    },
+    "jjalarc/35921335-7c93-4ef8-a4ce-db155a81bb86": {
+      "id": null,
+      "title": "반다나 탑이 잘 어울리는 김채원",
+      "nick": "고등어구이",
+      "media": 1,
+      "at": "2026-12-01 06:30",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/2a600af5-46c1-40ed-b270-f6baeeaf64b7"
+      ],
+      "orig": "반다나 탑이 잘 어울리는 김채원",
+      "tpl": null,
+      "new": "sp77030dacda09"
+    },
+    "ygosu/207062": {
+      "id": null,
+      "title": "안아달라는 말에 다가오는 ITZY 유나",
+      "nick": "출근싫어",
+      "media": 1,
+      "at": "2026-12-01 06:31",
+      "urls": [
+        "https://storage2.ygosu.com/?code=S1796060349.88200064d88cecb10cf904&v=428644"
+      ],
+      "orig": "안아달라는 말에 다가오는 ITZY 유나",
+      "tpl": null,
+      "new": "sp42147a7d7e7e"
     }
   },
   "skipped": {
@@ -16824,6 +16850,10 @@
     },
     "jjalarc/62b1d338-805e-418e-8597-8456e3c21b89": {
       "title": "앞치마 두르고 설거지하는 유나",
+      "why": "누군지 확실하지 않음"
+    },
+    "ygosu/207063": {
+      "title": "모두 탐내 내 옆자리",
       "why": "누군지 확실하지 않음"
     }
   }
