@@ -13632,6 +13632,37 @@
       "orig": "파인 틈 보이는 빌리 츠키 움짤",
       "tpl": 5,
       "new": "sp33ef4ec2d37d"
+    },
+    "zzalbox/442066a0-c585-41cd-bdab-9abc9e67f136": {
+      "id": null,
+      "title": "오늘자 하체 찰진 트와이스 모모",
+      "nick": "백수탈출",
+      "media": 6,
+      "at": "2026-12-01 23:24",
+      "urls": [
+        "https://cdn.zzalbox.com/40e43956-4a0b-47c8-a38e-b38fa110620a.mp4",
+        "https://cdn.zzalbox.com/7bceb33e-69be-475b-ba3f-b41647df2476.mp4",
+        "https://cdn.zzalbox.com/f8211f2a-869a-42d2-a9e8-4291778f290e.mp4",
+        "https://cdn.zzalbox.com/e5b6de30-f773-46bf-8e3c-7ffdbc33bc28.mp4",
+        "https://cdn.zzalbox.com/9a73cac1-9ecf-4eb2-8631-ea8e04838c77.mp4",
+        "https://cdn.zzalbox.com/54c99775-f64e-44b0-bad5-96d4ab9ba307.mp4"
+      ],
+      "orig": "하체 찰진 트와이스 모모 움짤",
+      "tpl": 1,
+      "new": "spbe98a269493f"
+    },
+    "jjalarc/3b821921-c01e-4ba4-9992-e9b2918f2f89": {
+      "id": null,
+      "title": "산타 지젤",
+      "nick": "보리차",
+      "media": 1,
+      "at": "2026-12-01 23:25",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/bc70e8a7-7c95-43e7-b643-6036bce1641e"
+      ],
+      "orig": "산타 지젤",
+      "tpl": null,
+      "new": "sp84febcd7b2f5"
     }
   },
   "skipped": {
