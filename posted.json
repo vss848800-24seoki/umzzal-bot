@@ -13708,6 +13708,26 @@
       "orig": "르세라핌 사쿠라 레이스 나시 속 블랙 브라 좋은 각도 깊은 가슴골",
       "tpl": 101,
       "new": "spe63ddfefca7d"
+    },
+    "zzalbox/cbc206e8-f631-49e6-88c8-0564d8e7e883": {
+      "id": null,
+      "title": "아이칠린 레전드",
+      "nick": "멍때리기장인",
+      "media": 8,
+      "at": "2026-12-02 04:26",
+      "urls": [
+        "https://cdn.zzalbox.com/5af9643a-d5a3-41cb-b37b-1a932fc39466.mp4",
+        "https://cdn.zzalbox.com/7afe5031-bacb-4c8d-8f91-c0198605308e.mp4",
+        "https://cdn.zzalbox.com/92fece74-9fcc-4c34-94c3-3f10856e5ad2.mp4",
+        "https://cdn.zzalbox.com/df2b4706-a8c6-44dd-a09d-53e2c27455ed.mp4",
+        "https://cdn.zzalbox.com/b749e4a4-5f4f-4faa-ba11-48190ced7954.mp4",
+        "https://cdn.zzalbox.com/f296975d-f0af-4767-87f8-ebeee8859e8e.mp4",
+        "https://cdn.zzalbox.com/7b2caf5b-3a39-4d3b-a131-22956b66ca71.mp4",
+        "https://cdn.zzalbox.com/0499940d-4df3-497e-8b2d-91282ba7c7d6.mp4"
+      ],
+      "orig": "아이칠린 이지 블랙 민소매 원피스 엉밑살",
+      "tpl": 102,
+      "new": "sp21b5be802e81"
     }
   },
   "skipped": {
@@ -17136,6 +17156,15 @@
     "zzalbox/fc71f71f-dcef-43a5-afe0-b99eca0d3f99": {
       "title": "하츠투하츠 이안 짧은 치마 각선미",
       "why": "미성년 멤버 가능 '하츠투하츠'"
+    },
+    "zzalbox/dbd6cb29-0937-477c-afa7-ac42b5eee773": {
+      "title": "오늘자 트와이스 쯔위",
+      "why": "게시판에 같은 제목 있음"
+    },
+    "zzalbox/d9dc31ff-6fe4-40c4-8fdc-98b9f1ffd66c": {
+      "title": "에스파 (aespa) 카리나 블랙 민소매 청바지",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
