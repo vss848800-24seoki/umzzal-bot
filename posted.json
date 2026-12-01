@@ -13594,6 +13594,25 @@
       "orig": "산타 닝닝이",
       "tpl": null,
       "new": "sp406435613a8d"
+    },
+    "zzalbox/89202ad1-606d-48cd-8bbe-87a14e6ef892": {
+      "id": null,
+      "title": "반들반들한 스타킹 베이비몬스터 파리타 근황",
+      "nick": "강아지발바닥",
+      "media": 7,
+      "at": "2026-12-01 18:50",
+      "urls": [
+        "https://cdn.zzalbox.com/92a98619-6fb0-4146-8edc-f1dd620df790.mp4",
+        "https://cdn.zzalbox.com/a34929b9-808d-42f2-8aa7-a7982029ce31.mp4",
+        "https://cdn.zzalbox.com/eeeb633f-e003-422f-8ecf-8b97ff17d6d1.mp4",
+        "https://cdn.zzalbox.com/66826ef6-05a7-41fb-803a-1ebe34ee8227.mp4",
+        "https://cdn.zzalbox.com/43cc2fda-58cc-4bee-8705-e96ee4416f47.mp4",
+        "https://cdn.zzalbox.com/5e629ffd-abc6-421a-9a94-ec3c121c8a14.mp4",
+        "https://cdn.zzalbox.com/6d00dcd1-3d97-40e3-8bb9-82cf47dbf9fa.mp4"
+      ],
+      "orig": "반들반들한 스타킹 베이비몬스터 파리타 움짤",
+      "tpl": 2,
+      "new": "spb31c35f07b31"
     }
   },
   "skipped": {
