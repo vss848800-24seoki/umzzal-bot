@@ -13505,6 +13505,28 @@
       "orig": "에스파 닝닝 산타룩",
       "tpl": null,
       "new": "sp21ccfc5d1049"
+    },
+    "zzalbox/8e6c8510-2795-4690-bf8c-2356c4f95a59": {
+      "id": null,
+      "title": "밑에서 본 카리나",
+      "nick": "삼겹살데이",
+      "media": 10,
+      "at": "2026-12-01 14:34",
+      "urls": [
+        "https://cdn.zzalbox.com/531b6a9d-2349-4d09-b831-4cc8bff43e2f.mp4",
+        "https://cdn.zzalbox.com/01e78ad2-1c8f-44bd-b397-a6938e90ba59.mp4",
+        "https://cdn.zzalbox.com/384647ff-75c6-4d13-b343-95c6493f599b.mp4",
+        "https://cdn.zzalbox.com/58cc8e13-73c9-4db2-a2eb-34417be7d6c4.mp4",
+        "https://cdn.zzalbox.com/aa4d8ff3-b5d6-4d17-ad75-be0643900411.mp4",
+        "https://cdn.zzalbox.com/1cf49ce4-63e8-440f-bd59-c92b439f31f3.mp4",
+        "https://cdn.zzalbox.com/fd21f69a-6522-4269-b9f5-384b9a907d83.mp4",
+        "https://cdn.zzalbox.com/5a73aac6-d7ab-44ec-a27b-3f22d9110cac.mp4",
+        "https://cdn.zzalbox.com/97546b07-244b-47d2-8c56-0645df75bd43.mp4",
+        "https://cdn.zzalbox.com/3fe2e16a-22c6-4bbb-bfe2-823d6ecca9d1.mp4"
+      ],
+      "orig": "밑에서 본 카리나",
+      "tpl": null,
+      "new": "sp00eca4949fcf"
     }
   },
   "skipped": {
