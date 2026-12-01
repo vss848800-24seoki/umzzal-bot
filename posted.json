@@ -13555,6 +13555,45 @@
       "orig": "카리나 산타 코스프레 (측면)",
       "tpl": null,
       "new": "spe2d9505c0f32"
+    },
+    "zzalbox/82e02eb4-bf7c-4ef1-b129-fe1faaa92b92": {
+      "id": null,
+      "title": "위에서 본 카리나",
+      "nick": "할부인생",
+      "media": 14,
+      "at": "2026-12-01 17:50",
+      "urls": [
+        "https://cdn.zzalbox.com/eff7092f-761c-4a4b-827b-d4e41faa3a35.mp4",
+        "https://cdn.zzalbox.com/086b9ca9-7b2d-41d7-bc1a-6d6ff346c060.mp4",
+        "https://cdn.zzalbox.com/63e4d70b-bd3f-4782-9d82-a41957cbbc80.mp4",
+        "https://cdn.zzalbox.com/c0e521b4-dd6f-4ef7-84e8-7c5c0c9739a5.mp4",
+        "https://cdn.zzalbox.com/f8869b21-588d-429d-8eef-55c0da0fa740.mp4",
+        "https://cdn.zzalbox.com/f811cd59-a70e-4944-8bde-3068dad8f316.mp4",
+        "https://cdn.zzalbox.com/2b96c3c2-15d2-4036-b444-94e2b484d2cd.mp4",
+        "https://cdn.zzalbox.com/a5fb8aec-324b-477b-b93c-ec7cd73e92b4.mp4",
+        "https://cdn.zzalbox.com/f2df428c-2eab-4bb1-9653-8204041a119f.mp4",
+        "https://cdn.zzalbox.com/ccbaf4cc-e820-43ad-9654-5944b676290f.mp4",
+        "https://cdn.zzalbox.com/172c626b-ea8f-4dae-8e84-f4e05f8e1286.mp4",
+        "https://cdn.zzalbox.com/92e998b9-9c65-45af-ac81-0956d85c3d07.mp4",
+        "https://cdn.zzalbox.com/fea152f4-02e5-4f55-9a16-232ebcb7f06c.mp4",
+        "https://cdn.zzalbox.com/ce92521a-d5f8-4a2e-8042-aa321189b4b9.mp4"
+      ],
+      "orig": "위에서 본 카리나",
+      "tpl": null,
+      "new": "spaa05d5a7eb22"
+    },
+    "jjalarc/1183ff4a-9dd7-4f40-a7c2-52264e316959": {
+      "id": null,
+      "title": "산타 닝닝이",
+      "nick": "잠실불주먹",
+      "media": 1,
+      "at": "2026-12-01 17:51",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/e5abb79b-65ab-4d9c-96a2-0af1d34a0ba5"
+      ],
+      "orig": "산타 닝닝이",
+      "tpl": null,
+      "new": "sp406435613a8d"
     }
   },
   "skipped": {
