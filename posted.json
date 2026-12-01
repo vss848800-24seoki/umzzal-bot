@@ -13663,6 +13663,29 @@
       "orig": "산타 지젤",
       "tpl": null,
       "new": "sp84febcd7b2f5"
+    },
+    "zzalbox/5811965f-3821-486c-8288-141afa6673f4": {
+      "id": null,
+      "title": "르세라핌 사쿠라의 파인 레이스",
+      "nick": "소나기",
+      "media": 11,
+      "at": "2026-12-02 01:10",
+      "urls": [
+        "https://cdn.zzalbox.com/7ab609db-3ff0-4953-af2c-e8534e4292ee.mp4",
+        "https://cdn.zzalbox.com/16cd5499-8150-4da6-bf16-34eab56a5520.mp4",
+        "https://cdn.zzalbox.com/82d4210e-4a2d-4aa6-b096-d00b9efedc09.mp4",
+        "https://cdn.zzalbox.com/3c4e2b0b-2371-4d41-8bc8-168c49e207c2.mp4",
+        "https://cdn.zzalbox.com/a0899e91-194f-473b-bee5-0c6fae73636f.mp4",
+        "https://cdn.zzalbox.com/14a0041b-d209-48b4-b104-42899bb9ace0.mp4",
+        "https://cdn.zzalbox.com/563a0200-5d4c-4e80-aeb0-1d91fc83edc9.mp4",
+        "https://cdn.zzalbox.com/1645d58b-ccea-401e-9555-d6b3da342b05.mp4",
+        "https://cdn.zzalbox.com/71e2db8c-9b24-4d2a-8e4c-292161480d65.mp4",
+        "https://cdn.zzalbox.com/190e0966-6989-4dd5-9bb1-a0c1b583e49c.mp4",
+        "https://cdn.zzalbox.com/f0ff3de0-0251-4549-a2e8-8c31dde663e5.mp4"
+      ],
+      "orig": "파인 레이스 르세라핌 사쿠라 움짤",
+      "tpl": 7,
+      "new": "sp64d699998372"
     }
   },
   "skipped": {
