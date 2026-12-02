@@ -13889,6 +13889,25 @@
       "orig": "뒤태가 좋은 에스파 닝닝 움짤",
       "tpl": 1,
       "new": "sp22147a8dbf8b"
+    },
+    "zzalbox/48094084-6fbc-47aa-a691-52ce48e6d496": {
+      "id": null,
+      "title": "게임 캐릭터 같은 하이키 옐",
+      "nick": "까치발",
+      "media": 7,
+      "at": "2026-12-02 20:17",
+      "urls": [
+        "https://cdn.zzalbox.com/f8af1453-5eb1-4dc3-b217-b39d100bc1e3.mp4",
+        "https://cdn.zzalbox.com/926fc5a8-e32b-4036-b292-eb847e225374.mp4",
+        "https://cdn.zzalbox.com/e9e6c5a1-bdfb-404b-a308-bea97311c72d.mp4",
+        "https://cdn.zzalbox.com/96d57697-9687-4ce5-a3ea-2f7263c6a8b6.mp4",
+        "https://cdn.zzalbox.com/a2de7d92-85bd-4039-b987-d0cdfaf701c8.mp4",
+        "https://cdn.zzalbox.com/1e4790f9-68ad-4eba-ac1d-54a98f8c3df8.mp4",
+        "https://cdn.zzalbox.com/e915475f-499b-4f55-a3fc-ba94f6ceaa07.mp4"
+      ],
+      "orig": "게임 캐릭터 같은 하이키 옐 움짤",
+      "tpl": null,
+      "new": "spe69b1e86b6c3"
     }
   },
   "skipped": {
