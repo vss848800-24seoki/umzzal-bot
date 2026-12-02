@@ -13749,6 +13749,27 @@
       "orig": "압도하는 허벅지 에스파 카리나",
       "tpl": null,
       "new": "sp61d549dabd07"
+    },
+    "zzalbox/69e14240-e937-4c34-babb-fcffd5d78b6e": {
+      "id": null,
+      "title": "트와이스 쯔위 오프숄더",
+      "nick": "피자한판",
+      "media": 9,
+      "at": "2026-12-02 11:15",
+      "urls": [
+        "https://cdn.zzalbox.com/03e47f01-b792-4caa-ad0f-67e2a28a6d72.mp4",
+        "https://cdn.zzalbox.com/4b32459c-60d6-4442-b21b-0c2ca4210580.mp4",
+        "https://cdn.zzalbox.com/69a8538f-5457-447f-8732-cb195196da82.mp4",
+        "https://cdn.zzalbox.com/b15204e0-d661-4c34-b366-3d8148493688.mp4",
+        "https://cdn.zzalbox.com/e00a24b3-aaac-4589-a98f-973946989949.mp4",
+        "https://cdn.zzalbox.com/7347b452-746b-499d-b3d9-76ab136131c4.mp4",
+        "https://cdn.zzalbox.com/2b3bb274-2bd4-452b-bfe7-0f4a7343b653.mp4",
+        "https://cdn.zzalbox.com/a2c38c0d-d884-4f58-9b15-1f3ef77f6140.mp4",
+        "https://cdn.zzalbox.com/c1633457-32ab-430f-89ae-ea6c3c26877e.mp4"
+      ],
+      "orig": "트와이스 쯔위 오프숄더",
+      "tpl": null,
+      "new": "sp738e09bf0564"
     }
   },
   "skipped": {
@@ -17185,6 +17206,11 @@
     "zzalbox/d9dc31ff-6fe4-40c4-8fdc-98b9f1ffd66c": {
       "title": "에스파 (aespa) 카리나 블랙 민소매 청바지",
       "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "zzalbox/ffe42afd-17e6-47ed-9920-67086c34ea73": {
+      "title": "반들반들한 스타킹 베이비몬스터 파리타",
+      "why": "이미 올린 제목",
       "webm": true
     }
   }
