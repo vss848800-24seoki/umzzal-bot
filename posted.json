@@ -13948,6 +13948,19 @@
       "orig": "베이비몬스터 아사 블랙 치마 골반털기 엉밑살",
       "tpl": 102,
       "new": "spcbb2844e236b"
+    },
+    "jjalarc/b841ff9e-3db5-4779-912b-a6f2777c4599": {
+      "id": null,
+      "title": "햇살 아래 바람에 머리 흩날리는 카리나",
+      "nick": "쿠키몬",
+      "media": 1,
+      "at": "2026-12-03 00:19",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/38a7fa94-d424-431b-a2cb-046a8dc21a45"
+      ],
+      "orig": "햇살 아래 바람에 머리 흩날리는 카리나",
+      "tpl": null,
+      "new": "spb9a6610a16bf"
     }
   },
   "skipped": {
@@ -17390,6 +17403,18 @@
       "title": "반들반들한 스타킹 베이비몬스터 파리타",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "jjalarc/a1f04f12-b51b-4e77-ab85-7c4244af6b63": {
+      "title": "라인이 다보이는 운동복입고 춤",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/ee0314bb-f12a-49cb-bef1-8e21ef1f093d": {
+      "title": "허리잘록한거 봐 레전드를 찍고있네",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/9a1c7da5-af46-4db4-84b9-f53b62da4688": {
+      "title": "흰 안대 차고 무대 인트로 여는 이서",
+      "why": "미성년 멤버 가능 '이서'"
     }
   }
 }
