@@ -13961,6 +13961,19 @@
       "orig": "햇살 아래 바람에 머리 흩날리는 카리나",
       "tpl": null,
       "new": "spb9a6610a16bf"
+    },
+    "jjalarc/6d8f7d33-5615-4bd0-8c7c-bbe4fc64fc1b": {
+      "id": null,
+      "title": "확대해서 보는 카리나 무대",
+      "nick": "밤산책하는고양이",
+      "media": 1,
+      "at": "2026-12-03 00:49",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/bef6efd8-b367-4fd7-9844-48c02bc3acdb"
+      ],
+      "orig": "확대해서 보는 카리나 무대",
+      "tpl": null,
+      "new": "spc243cd0f4c23"
     }
   },
   "skipped": {
@@ -17415,6 +17428,10 @@
     "jjalarc/9a1c7da5-af46-4db4-84b9-f53b62da4688": {
       "title": "흰 안대 차고 무대 인트로 여는 이서",
       "why": "미성년 멤버 가능 '이서'"
+    },
+    "jjalarc/c6a90f82-0ff3-47b7-bb66-406c403a100a": {
+      "title": "셔츠에 조끼로 호흡 맞추는 무대",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
