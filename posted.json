@@ -14229,6 +14229,23 @@
       "orig": "탄력 있는 응원 권가영 치어리더 움짤",
       "tpl": 2,
       "new": "spd9a00396de2b"
+    },
+    "zzalbox/18e86d53-0aaa-4d7f-aacf-28d93232d651": {
+      "id": null,
+      "title": "차에 탑승하는 조민지 아나운서",
+      "nick": "아몬드",
+      "media": 5,
+      "at": "2026-12-04 06:03",
+      "urls": [
+        "https://cdn.zzalbox.com/813b8c86-0e8c-47e5-965d-e122498066ac.mp4",
+        "https://cdn.zzalbox.com/b09bbf73-76fa-4d77-bf5e-309f314cd3f8.mp4",
+        "https://cdn.zzalbox.com/6c174ec4-02ad-44f6-9ade-45e6ead0fbee.mp4",
+        "https://cdn.zzalbox.com/43eedf65-0409-4fe6-ae5e-424ebd8e3ffd.mp4",
+        "https://cdn.zzalbox.com/17f33c8b-bd51-4ea3-a272-dec736263a40.mp4"
+      ],
+      "orig": "차에 탑승하는 조민지 아나운서 움짤",
+      "tpl": 0,
+      "new": "sp7ec73c2347c2"
     }
   },
   "skipped": {
@@ -17708,6 +17725,10 @@
       "title": "있지 리아 비키니",
       "why": "움짤·사진 없음",
       "webm": true
+    },
+    "zzalbox/b5216742-0e15-4d8c-919b-ca57d2f23ec5": {
+      "title": "찰진 검스 신비 움짤",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
