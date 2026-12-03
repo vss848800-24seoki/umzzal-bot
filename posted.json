@@ -14129,6 +14129,20 @@
       "orig": "아이들 우기 형광 비키니",
       "tpl": null,
       "new": "sp36d043449fde"
+    },
+    "zzalbox/cdab0c79-1584-4732-8df3-d52920a4b7bf": {
+      "id": null,
+      "title": "트와이스 다현 하체",
+      "nick": "jjm0412",
+      "media": 2,
+      "at": "2026-12-03 20:38",
+      "urls": [
+        "https://cdn.zzalbox.com/62fb623c-4bf1-4d8c-817e-a2fb94e148e8.mp4",
+        "https://cdn.zzalbox.com/e80dd3d8-1abe-4a21-a81e-12c0d7e1b783.mp4"
+      ],
+      "orig": "트와이스 다현 하체",
+      "tpl": null,
+      "new": "spd19baa416ea3"
     }
   },
   "skipped": {
@@ -17603,6 +17617,11 @@
     "ygosu/207069": {
       "title": "여자 아이돌의 운전관념",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/8eba8b68-3dc9-4a96-b5be-7642a50708c0": {
+      "title": "있지 리아 비키니",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
