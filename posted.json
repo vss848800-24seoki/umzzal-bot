@@ -14210,6 +14210,25 @@
       "orig": "머리카락이 파고든 산타 바니걸 카리나",
       "tpl": null,
       "new": "sp360625051d46"
+    },
+    "zzalbox/1942a49d-ce39-414c-a930-bbe5477341e1": {
+      "id": null,
+      "title": "탄력 있는 응원 권가영 치어리더 근황",
+      "nick": "퇴근길지하철",
+      "media": 7,
+      "at": "2026-12-04 03:18",
+      "urls": [
+        "https://cdn.zzalbox.com/7f861d63-015e-406b-af9f-acc4c0902bc3.mp4",
+        "https://cdn.zzalbox.com/bae2dd96-9387-473f-8697-c1b7eaa02548.mp4",
+        "https://cdn.zzalbox.com/af689160-fa7e-400f-83cb-15009055076c.mp4",
+        "https://cdn.zzalbox.com/46bfef21-036e-4338-aea1-9c31b418b897.mp4",
+        "https://cdn.zzalbox.com/12c8fef4-b899-4e50-b2da-7a7c86a24533.mp4",
+        "https://cdn.zzalbox.com/71f56a2d-3426-415d-9fe6-d8ae597d9202.mp4",
+        "https://cdn.zzalbox.com/27cd0b9c-f9e2-4db1-9321-73bd54ecf5b2.mp4"
+      ],
+      "orig": "탄력 있는 응원 권가영 치어리더 움짤",
+      "tpl": 2,
+      "new": "spd9a00396de2b"
     }
   },
   "skipped": {
