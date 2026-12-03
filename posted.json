@@ -14052,6 +14052,21 @@
       "orig": "에스파 윈터 : \"택시 불러줄 사람?\"",
       "tpl": null,
       "new": "sp9ace5b49cfc6"
+    },
+    "ygosu/207072": {
+      "id": null,
+      "title": "아이들 미연의 안무를 놀리는 트와이스 사나",
+      "nick": "택배기다리는중",
+      "media": 3,
+      "at": "2026-12-03 10:21",
+      "urls": [
+        "https://storage2.ygosu.com/?code=S1796223227.606000bb5c7dddc5e508ac&v=343679",
+        "https://storage2.ygosu.com/?code=S1796223239.0990007289e52de973fd15&v=918679",
+        "https://storage2.ygosu.com/?code=S1796223251.41000094885d342879b27a&v=1667590"
+      ],
+      "orig": "아이들 미연의 안무를 놀리는 트와이스 사나",
+      "tpl": null,
+      "new": "spf9c90a474d6d"
     }
   },
   "skipped": {
