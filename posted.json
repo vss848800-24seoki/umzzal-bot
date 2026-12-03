@@ -14190,6 +14190,26 @@
       "orig": "손동작으로 안무 알려주는 안유진",
       "tpl": null,
       "new": "spd7d9874a2048"
+    },
+    "zzalbox/a0a56888-2c68-448c-a0f3-aa1a26f0afc1": {
+      "id": null,
+      "title": "머리카락이 파고든 산타 바니걸 카리나",
+      "nick": "감자칩봉지",
+      "media": 8,
+      "at": "2026-12-04 02:32",
+      "urls": [
+        "https://cdn.zzalbox.com/8ed7ffcd-6728-423e-a679-8728b58f2602.mp4",
+        "https://cdn.zzalbox.com/f2522abd-5125-411f-a7f5-53d4b72516d4.mp4",
+        "https://cdn.zzalbox.com/85442953-5db4-4408-9d98-bceb1f58b4f9.mp4",
+        "https://cdn.zzalbox.com/be45ffe7-a40d-4433-aca5-9f52fd1dfb03.mp4",
+        "https://cdn.zzalbox.com/7a167315-ce74-4f0f-93a3-699f5f3f65cb.mp4",
+        "https://cdn.zzalbox.com/b278139f-bd92-4d48-b4e2-4a48d26f016c.mp4",
+        "https://cdn.zzalbox.com/d8ad83eb-5e01-4dea-b556-4918b8840fbb.mp4",
+        "https://cdn.zzalbox.com/5ee53620-b90e-41a6-8d2e-5aabdaee09ae.mp4"
+      ],
+      "orig": "머리카락이 파고든 산타 바니걸 카리나",
+      "tpl": null,
+      "new": "sp360625051d46"
     }
   },
   "skipped": {
