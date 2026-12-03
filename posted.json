@@ -14039,6 +14039,19 @@
       "orig": "에스파 윈터 : '머리카락 몇개 있냐구요??'",
       "tpl": null,
       "new": "sp62e07039b847"
+    },
+    "ygosu/207073": {
+      "id": null,
+      "title": "에스파 윈터 : \"택시 불러줄 사람?\"",
+      "nick": "오늘도무사히",
+      "media": 1,
+      "at": "2026-12-03 10:06",
+      "urls": [
+        "https://storage2.ygosu.com/?code=S1796223317.160000c7e0ef3adc7417d6&v=1634993"
+      ],
+      "orig": "에스파 윈터 : \"택시 불러줄 사람?\"",
+      "tpl": null,
+      "new": "sp9ace5b49cfc6"
     }
   },
   "skipped": {
