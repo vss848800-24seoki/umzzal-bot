@@ -14143,6 +14143,24 @@
       "orig": "트와이스 다현 하체",
       "tpl": null,
       "new": "spd19baa416ea3"
+    },
+    "zzalbox/ef3552c8-a179-4136-baf8-67666b9171e2": {
+      "id": null,
+      "title": "하얀색 검은색 다 잘 받는 강미나",
+      "nick": "sunny_day",
+      "media": 6,
+      "at": "2026-12-03 22:38",
+      "urls": [
+        "https://cdn.zzalbox.com/18c4d9b0-aa5b-420e-8d32-ba82edfbb1e8.mp4",
+        "https://cdn.zzalbox.com/ab39b271-9077-40e4-8e10-d1db3b2b6006.mp4",
+        "https://cdn.zzalbox.com/b5c96d5a-a6c1-48ff-a6db-226c3339c0b2.mp4",
+        "https://cdn.zzalbox.com/245e5278-5fc8-4db1-a2b0-47802a4db14d.mp4",
+        "https://cdn.zzalbox.com/450503d0-6e06-4e84-8ef0-8571276c6132.mp4",
+        "https://cdn.zzalbox.com/7a11df39-5011-4109-9f32-bda766e15393.mp4"
+      ],
+      "orig": "하얀색 검은색 다 잘 받는 강미나",
+      "tpl": null,
+      "new": "spf9da11463230"
     }
   },
   "skipped": {
