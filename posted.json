@@ -14305,6 +14305,31 @@
       "orig": "카리나 허벅지 수준",
       "tpl": null,
       "new": "sp1fbde4ec52b0"
+    },
+    "kkzz/10738": {
+      "id": null,
+      "title": "요가하는 하지원 레전드",
+      "nick": "깻잎논쟁",
+      "media": 13,
+      "at": "2026-12-04 17:28",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/04/F10867_118-%ED%95%98%EC%A7%80%EC%9B%90.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86052.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86053.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86054.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86055.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86056.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86057.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86058.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86059.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86060.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86061.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86062.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86063.mp4"
+      ],
+      "orig": "요가하는 하지원 움짤",
+      "tpl": 4,
+      "new": "sp37cfdc15f0ff"
     }
   },
   "skipped": {
