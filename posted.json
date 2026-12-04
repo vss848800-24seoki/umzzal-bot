@@ -14481,6 +14481,19 @@
       "orig": "빨간 벨벳 무대에서 박자 타는 카리나",
       "tpl": null,
       "new": "spc56cc04911b4"
+    },
+    "jjalarc/07dea124-cc56-4010-9a8c-d3a52cb0c121": {
+      "id": null,
+      "title": "검은 재킷에 손끝 안무 살리는 설윤",
+      "nick": "망원동주민",
+      "media": 1,
+      "at": "2026-12-05 08:32",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/6673e872-63f1-4518-8d75-e310c2a3608c"
+      ],
+      "orig": "검은 재킷에 손끝 안무 살리는 설윤",
+      "tpl": null,
+      "new": "sp4cc193f0241e"
     }
   },
   "skipped": {
@@ -18069,6 +18082,10 @@
     },
     "jjalarc/820169f5-77be-4c41-aebd-c82fa4b835f3": {
       "title": "검은 원피스 입고 팔 들어 호응하는 이지",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/bff956ce-224b-4224-baab-b959e96ce4d4": {
+      "title": "카모사",
       "why": "누군지 확실하지 않음"
     }
   }
