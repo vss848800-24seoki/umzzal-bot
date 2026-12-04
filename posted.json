@@ -14363,6 +14363,20 @@
       "orig": "마이바흐 타보는 김세연 아나운서 움짤",
       "tpl": 1,
       "new": "sp16cced224ef0"
+    },
+    "zzalbox/fb616530-bc15-4c68-a9e1-b6c6a355e86b": {
+      "id": null,
+      "title": "산타 에스파 카리나 지젤 허벅지 차이",
+      "nick": "pk_seo",
+      "media": 2,
+      "at": "2026-12-04 21:29",
+      "urls": [
+        "https://cdn.zzalbox.com/9db8bc91-8bc8-402d-a546-1bbd158295f7.mp4",
+        "https://cdn.zzalbox.com/ea668256-7af3-46b4-aeb2-9ca9eb359aeb.mp4"
+      ],
+      "orig": "산타 에스파 카리나 지젤 허벅지 차이",
+      "tpl": null,
+      "new": "sp1c1fbce92ed5"
     }
   },
   "skipped": {
@@ -17850,6 +17864,16 @@
     "kkzz/10737": {
       "title": "다시 돌핀팬츠 입은 베스티 다혜 움짤",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/246d744a-0819-4607-82c3-7671062ba01b": {
+      "title": "마이바흐 타보는 김세연 아나운서 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/c2a51481-6033-4a71-8fb7-584d35179385": {
+      "title": "요가하는 하지원 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
     }
   }
 }
