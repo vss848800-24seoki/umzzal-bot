@@ -14390,6 +14390,19 @@
       "orig": "모모랜드 주이 낸시 피지컬",
       "tpl": null,
       "new": "sp33709c1e9e57"
+    },
+    "zzalbox/d2bedda3-a283-4a0b-b8f0-e3b6f90c02b7": {
+      "id": null,
+      "title": "있지 예지 오늘자 모습",
+      "nick": "보리차",
+      "media": 1,
+      "at": "2026-12-04 23:45",
+      "urls": [
+        "https://cdn.zzalbox.com/21efb828-fc07-4203-9509-dda23459ebbb.mp4"
+      ],
+      "orig": "있지 예지 숙인 가슴골",
+      "tpl": 105,
+      "new": "sp03bfc947e870"
     }
   },
   "skipped": {
