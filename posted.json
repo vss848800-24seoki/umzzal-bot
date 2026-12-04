@@ -14330,6 +14330,22 @@
       "orig": "요가하는 하지원 움짤",
       "tpl": 4,
       "new": "sp37cfdc15f0ff"
+    },
+    "zzalbox/ca796a8b-7770-4851-82c8-bb3bbe8f4b5b": {
+      "id": null,
+      "title": "베이비몬스터 아현의 민소매 시스루",
+      "nick": "콜라제로",
+      "media": 4,
+      "at": "2026-12-04 19:13",
+      "urls": [
+        "https://cdn.zzalbox.com/22aa5baf-9781-4cb1-a663-295b9506cb2a.mp4",
+        "https://cdn.zzalbox.com/0d81fdaa-c788-4443-a5a4-4033807e5688.mp4",
+        "https://cdn.zzalbox.com/09fcddc9-16a7-4d94-9fcd-bcd8c851379a.mp4",
+        "https://cdn.zzalbox.com/6b2f23f5-e6c1-4c22-8a6a-43f543f153c7.mp4"
+      ],
+      "orig": "민소매 시스루 베이비몬스터 아현 움짤",
+      "tpl": 7,
+      "new": "sp54a8b73e9ca5"
     }
   },
   "skipped": {
