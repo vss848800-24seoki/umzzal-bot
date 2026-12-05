@@ -14606,6 +14606,22 @@
       "orig": "칼단발 한지은 치어리더 움짤",
       "tpl": 3,
       "new": "sp0b889369c523"
+    },
+    "zzalbox/33abf7a2-b0bb-4381-9ec4-7ad38d2e2f23": {
+      "id": null,
+      "title": "콘서트 VCR 비하인드 프로미스나인 백지헌 근황",
+      "nick": "밀린빨래",
+      "media": 4,
+      "at": "2026-12-05 20:00",
+      "urls": [
+        "https://cdn.zzalbox.com/2c6826f2-72b2-44f6-b429-0fbc88821a7a.mp4",
+        "https://cdn.zzalbox.com/951da07f-a673-43ad-856f-6adc1216bf8a.mp4",
+        "https://cdn.zzalbox.com/8da026f7-cc57-44b3-bd21-1476f5a535ee.mp4",
+        "https://cdn.zzalbox.com/c1aa8e6a-3714-4c5f-826b-0e84ca283640.mp4"
+      ],
+      "orig": "콘서트 VCR 비하인드 프로미스나인 백지헌 움짤",
+      "tpl": 2,
+      "new": "sp82ad1824bb08"
     }
   },
   "skipped": {
