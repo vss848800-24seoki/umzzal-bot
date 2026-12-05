@@ -14513,6 +14513,19 @@
       "orig": "게임 캐릭터 같은 하이키 옐 전투복",
       "tpl": null,
       "new": "spa2db67cb2f27"
+    },
+    "zzalbox/698fa299-af2d-4c24-b377-3f42973aa679": {
+      "id": null,
+      "title": "아이들 미연 근황",
+      "nick": "늦잠전문가",
+      "media": 1,
+      "at": "2026-12-05 12:29",
+      "urls": [
+        "https://cdn.zzalbox.com/442fbe9e-7345-4cd2-81f9-4b3bed9c22d0.mp4"
+      ],
+      "orig": "아이들 미연 근황",
+      "tpl": null,
+      "new": "sp3556b5dd13e6"
     }
   },
   "skipped": {
