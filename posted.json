@@ -14638,6 +14638,30 @@
       "orig": "베르사체 그 자체 아이들 미연 움짤",
       "tpl": 5,
       "new": "sp2f6a52196105"
+    },
+    "zzalbox/f175f16b-21b0-4c3b-9c45-634340470a6f": {
+      "id": null,
+      "title": "산타 에스파 카리나 하이라이트 그장면만 모음",
+      "nick": "주말농장",
+      "media": 12,
+      "at": "2026-12-05 22:15",
+      "urls": [
+        "https://cdn.zzalbox.com/c5b0fb5f-52e0-4108-9044-0afbfeb28f89.mp4",
+        "https://cdn.zzalbox.com/aa3d760f-d2cd-4d3d-abd2-b9cca77069b9.mp4",
+        "https://cdn.zzalbox.com/51b982df-72e5-43a2-ae28-d00cc5bc7a64.mp4",
+        "https://cdn.zzalbox.com/293394d5-13a8-48b2-b3e1-c356d384839c.mp4",
+        "https://cdn.zzalbox.com/fbba9bad-e1bf-4eea-8ddf-fc916112eb84.mp4",
+        "https://cdn.zzalbox.com/31c0bafc-60c3-4c9a-a6eb-53d0431092f9.mp4",
+        "https://cdn.zzalbox.com/7228aabc-f399-43fa-84dc-53e9ec0ff0a6.mp4",
+        "https://cdn.zzalbox.com/ba2de09d-92ea-425a-ba53-2b29f45353b8.mp4",
+        "https://cdn.zzalbox.com/1fa745a5-8ff9-4281-a27a-709b0f1c03fa.mp4",
+        "https://cdn.zzalbox.com/6dea9495-eb0e-450b-b1ca-b20e9455e3bd.mp4",
+        "https://cdn.zzalbox.com/01450922-4bf7-4d79-b530-3a0a2302a2f2.mp4",
+        "https://cdn.zzalbox.com/9ff51dfc-9b7d-480f-8178-738840ad84e1.mp4"
+      ],
+      "orig": "산타 에스파 카리나 하이라이트 그장면만 모음",
+      "tpl": null,
+      "new": "sp273aae292657"
     }
   },
   "skipped": {
@@ -18235,6 +18259,10 @@
     "zzalbox/c81cd298-9738-4584-abd7-ae4e1c28790d": {
       "title": "빙판 위의 설인아 움짤",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/ff946cdb-4a35-4f0a-8ab1-f4c029acb99f": {
+      "title": "트와이스 모모 분위기",
+      "why": "게시판에 같은 제목 있음"
     }
   }
 }
