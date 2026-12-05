@@ -14691,6 +14691,24 @@
       "orig": "스테이씨 시은 위에서 본 가슴골",
       "tpl": 102,
       "new": "sp6f41e5d75ce5"
+    },
+    "zzalbox/ddca523d-5753-4a57-a710-5d6cadcf2e69": {
+      "id": null,
+      "title": "아이브 안유진 오프솔더 반짝이 드레스",
+      "nick": "광안리",
+      "media": 6,
+      "at": "2026-12-06 06:18",
+      "urls": [
+        "https://cdn.zzalbox.com/72bc26fa-8625-4b32-8800-8794388128bf.mp4",
+        "https://cdn.zzalbox.com/7672f3d8-55b2-47b8-9ba3-fa561b655d4a.mp4",
+        "https://cdn.zzalbox.com/e4e9e6c2-4cc5-47c4-82e1-4f96a0a04203.mp4",
+        "https://cdn.zzalbox.com/997d3060-3281-45ea-ab25-7efaa0c081ab.mp4",
+        "https://cdn.zzalbox.com/83936576-aaa8-48c2-8b5e-87e639ccff23.mp4",
+        "https://cdn.zzalbox.com/26597d10-4de4-4064-aabb-675088eb4451.mp4"
+      ],
+      "orig": "아이브 안유진 오프솔더 반짝이 드레스",
+      "tpl": null,
+      "new": "spdcd185c27042"
     }
   },
   "skipped": {
