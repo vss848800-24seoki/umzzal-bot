@@ -14678,6 +14678,19 @@
       "orig": "콘서트 VCR 비하인드 오프솔더 가슴골 프로미스나인 백지헌 움짤",
       "tpl": 105,
       "new": "sp2ac88be2dceb"
+    },
+    "zzalbox/e345b8b3-37eb-486e-a484-bc8d1eddfb3c": {
+      "id": null,
+      "title": "스테이씨 레전드",
+      "nick": "단무지추가",
+      "media": 1,
+      "at": "2026-12-06 04:32",
+      "urls": [
+        "https://cdn.zzalbox.com/57b84cf8-33c7-4555-a160-b16f12219e1f.mp4"
+      ],
+      "orig": "스테이씨 시은 위에서 본 가슴골",
+      "tpl": 102,
+      "new": "sp6f41e5d75ce5"
     }
   },
   "skipped": {
