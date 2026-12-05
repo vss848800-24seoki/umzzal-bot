@@ -14589,6 +14589,23 @@
       "orig": "아이들 미연 시원하게 파인 원피스",
       "tpl": null,
       "new": "spad76fd87434d"
+    },
+    "zzalbox/2e8344f0-df56-4750-b1bc-86baefcf6826": {
+      "id": null,
+      "title": "칼단발 한지은 치어리더 ㄷㄷ",
+      "nick": "tmdgus",
+      "media": 5,
+      "at": "2026-12-05 19:30",
+      "urls": [
+        "https://cdn.zzalbox.com/cddcec1c-1d0b-4e04-ac52-5f8b3e7c9c31.mp4",
+        "https://cdn.zzalbox.com/026aec37-e095-45eb-84b9-faf19a8e20d7.mp4",
+        "https://cdn.zzalbox.com/ad59e5bd-d199-4cbc-843a-bcac525e59a3.mp4",
+        "https://cdn.zzalbox.com/61b9ca90-a21f-4925-b61c-f4537d1736e7.mp4",
+        "https://cdn.zzalbox.com/d477c921-de83-4f38-9a07-7cc35fc28fe8.mp4"
+      ],
+      "orig": "칼단발 한지은 치어리더 움짤",
+      "tpl": 3,
+      "new": "sp0b889369c523"
     }
   },
   "skipped": {
