@@ -14622,6 +14622,22 @@
       "orig": "콘서트 VCR 비하인드 프로미스나인 백지헌 움짤",
       "tpl": 2,
       "new": "sp82ad1824bb08"
+    },
+    "zzalbox/6ad5292f-c660-4bd2-a38c-ff077836b024": {
+      "id": null,
+      "title": "베르사체 그 자체 아이들 미연 보셨나요?",
+      "nick": "출근싫어",
+      "media": 4,
+      "at": "2026-12-05 21:30",
+      "urls": [
+        "https://cdn.zzalbox.com/2e179fd5-881a-4cf6-9471-ad1766928338.mp4",
+        "https://cdn.zzalbox.com/60492c49-db37-4e31-9983-7144f1c1225b.mp4",
+        "https://cdn.zzalbox.com/8e0bfcb9-ee6a-4803-8a02-d421654eb4c5.mp4",
+        "https://cdn.zzalbox.com/28380dec-532b-4194-92e9-52078fa4ba4d.mp4"
+      ],
+      "orig": "베르사체 그 자체 아이들 미연 움짤",
+      "tpl": 5,
+      "new": "sp2f6a52196105"
     }
   },
   "skipped": {
@@ -18214,6 +18230,10 @@
     },
     "jjalarc/bff956ce-224b-4224-baab-b959e96ce4d4": {
       "title": "카모사",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/c81cd298-9738-4584-abd7-ae4e1c28790d": {
+      "title": "빙판 위의 설인아 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
