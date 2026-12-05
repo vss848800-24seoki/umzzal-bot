@@ -14494,6 +14494,25 @@
       "orig": "검은 재킷에 손끝 안무 살리는 설윤",
       "tpl": null,
       "new": "sp4cc193f0241e"
+    },
+    "zzalbox/f907f719-88c9-462e-832b-3bad68ddca61": {
+      "id": null,
+      "title": "게임 캐릭터 같은 하이키 옐 전투복",
+      "nick": "오늘도무사히",
+      "media": 7,
+      "at": "2026-12-05 11:58",
+      "urls": [
+        "https://cdn.zzalbox.com/fce77a61-2a59-4d9a-9676-7abff23cf878.mp4",
+        "https://cdn.zzalbox.com/81342b8a-bc6d-42bb-b54a-03b9689e53f6.mp4",
+        "https://cdn.zzalbox.com/9d4622e7-b19e-400a-8a26-84fae5475815.mp4",
+        "https://cdn.zzalbox.com/ee60ef4f-f116-46a3-ac91-574db878d9cf.mp4",
+        "https://cdn.zzalbox.com/c83c0baf-726e-4f7b-b56f-0602ca703899.mp4",
+        "https://cdn.zzalbox.com/03425e89-3b92-4a14-b1c2-3118179b6dc2.mp4",
+        "https://cdn.zzalbox.com/5c2b09b6-5a6f-46f1-80a0-df2f20a9d568.mp4"
+      ],
+      "orig": "게임 캐릭터 같은 하이키 옐 전투복",
+      "tpl": null,
+      "new": "spa2db67cb2f27"
     }
   },
   "skipped": {
