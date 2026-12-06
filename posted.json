@@ -14969,6 +14969,19 @@
       "orig": "미연",
       "tpl": null,
       "new": "sp17bced967b5d"
+    },
+    "jjalarc/862294ac-8b04-4e19-8497-6e4936c69eb5": {
+      "id": null,
+      "title": "권은비",
+      "nick": "곰돌이",
+      "media": 1,
+      "at": "2026-12-07 08:53",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/43285a9a-fb87-44e1-b844-0be36878ff62"
+      ],
+      "orig": "권은비",
+      "tpl": null,
+      "new": "sp4c957debece6"
     }
   },
   "skipped": {
@@ -18658,6 +18671,10 @@
       "title": "엔믹스 설윤 윙크 모음",
       "why": "움짤·사진 없음",
       "webm": true
+    },
+    "jjalarc/f4b398a1-344b-4897-b050-c3a07a2d4480": {
+      "title": "연예인_뭔가 뜨거운 신작",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
