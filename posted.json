@@ -14748,6 +14748,21 @@
       "orig": "하이키 옐 밀착 흰티",
       "tpl": null,
       "new": "sp0cedfff5bceb"
+    },
+    "zzalbox/d7c543d0-c9e0-4f0c-850a-951fe15a77c7": {
+      "id": null,
+      "title": "나는 여왕이라는 아이들 미연",
+      "nick": "남산타워",
+      "media": 3,
+      "at": "2026-12-06 13:37",
+      "urls": [
+        "https://cdn.zzalbox.com/868e9a47-b285-44ad-a374-92d98639574e.mp4",
+        "https://cdn.zzalbox.com/225fd0dd-48d3-4d51-a327-d531775c9a65.mp4",
+        "https://cdn.zzalbox.com/766ea03d-ff46-4d7b-9bcf-8307a247a1f8.mp4"
+      ],
+      "orig": "나는 여왕이라는 아이들 미연",
+      "tpl": null,
+      "new": "sp7c21f8703c72"
     }
   },
   "skipped": {
