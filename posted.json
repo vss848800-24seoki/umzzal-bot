@@ -14724,6 +14724,30 @@
       "orig": "출국 하는 아이브 장원영 공항패션 검스 각선미",
       "tpl": null,
       "new": "spcd0180a79fd8"
+    },
+    "zzalbox/8ce926c8-57c1-4c6b-bb4b-108723d06a94": {
+      "id": null,
+      "title": "하이키 옐 밀착 흰티",
+      "nick": "yoonsik",
+      "media": 12,
+      "at": "2026-12-06 10:51",
+      "urls": [
+        "https://cdn.zzalbox.com/6c9e9ee4-3a1f-46f0-87eb-f10d883d54a3.mp4",
+        "https://cdn.zzalbox.com/888c5cf9-0a93-454a-ae11-ab632aaa287d.mp4",
+        "https://cdn.zzalbox.com/a75d814d-ff06-4b91-bd10-7ef5bd2688f7.mp4",
+        "https://cdn.zzalbox.com/f98985a7-a2f4-49b6-aaf3-544c813fca4c.mp4",
+        "https://cdn.zzalbox.com/62c2cda7-eb9a-46ca-8d46-47afbd0efed4.mp4",
+        "https://cdn.zzalbox.com/9e1c1b78-bb1b-4cf4-98bc-443d72d114c6.mp4",
+        "https://cdn.zzalbox.com/1a4252c8-49b7-42b9-ab02-25df4ac361d4.mp4",
+        "https://cdn.zzalbox.com/cb42e615-ae22-42b6-b5f0-5fc98009784e.mp4",
+        "https://cdn.zzalbox.com/2d1be346-ea85-48e5-994e-ed58804b4ced.mp4",
+        "https://cdn.zzalbox.com/bea4c64c-1f0d-427e-b362-7b12739d6905.mp4",
+        "https://cdn.zzalbox.com/13fadff9-392a-4bbf-8883-f0121421ce3d.mp4",
+        "https://cdn.zzalbox.com/c44900d7-46fa-4eb0-9234-1423918b63fd.mp4"
+      ],
+      "orig": "하이키 옐 밀착 흰티",
+      "tpl": null,
+      "new": "sp0cedfff5bceb"
     }
   },
   "skipped": {
@@ -18325,6 +18349,20 @@
     "zzalbox/ff946cdb-4a35-4f0a-8ab1-f4c029acb99f": {
       "title": "트와이스 모모 분위기",
       "why": "게시판에 같은 제목 있음"
+    },
+    "zzalbox/60a15656-1a90-46d2-8bba-fe85c7bda30e": {
+      "title": "빙판 위의 설인아",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/39ff5525-00b5-4b7c-84f8-a2613718939c": {
+      "title": "콘서트 VCR 비하인드 프로미스나인 백지헌",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/2d6bb89b-4d8c-42b2-a77c-26f91f0a59de": {
+      "title": "베르사체 그 자체 아이들 미연",
+      "why": "이미 올린 제목",
+      "webm": true
     }
   }
 }
