@@ -14903,6 +14903,19 @@
       "orig": "요염한 눈으로 다꼬시는 윈터",
       "tpl": null,
       "new": "spd74fed9d0ea5"
+    },
+    "jjalarc/8db155b6-f993-4ead-8404-aff19be59b26": {
+      "id": null,
+      "title": "과잠 입고 무대 꾸민 미연",
+      "nick": "말랑카우",
+      "media": 1,
+      "at": "2026-12-07 04:52",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/0c972c0f-d314-4cec-895b-cddb96f1676a"
+      ],
+      "orig": "과잠 입고 무대 꾸민 미연",
+      "tpl": null,
+      "new": "spa431a5d1c16e"
     }
   },
   "skipped": {
@@ -18561,6 +18574,10 @@
       "title": "칼단발 한지은 치어리더 움짤",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "jjalarc/657b4012-d97f-4c7d-8ee6-5fd15b54f914": {
+      "title": "바닥 안무도 거뜬한 현진",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
