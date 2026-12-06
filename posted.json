@@ -14916,6 +14916,33 @@
       "orig": "과잠 입고 무대 꾸민 미연",
       "tpl": null,
       "new": "spa431a5d1c16e"
+    },
+    "jjalarc/24f3f7dd-0bde-40ee-8c55-ed27fbb14d30": {
+      "id": null,
+      "title": "표정까지 장난기 넘치는 허윤진",
+      "nick": "소나기",
+      "media": 1,
+      "at": "2026-12-07 06:08",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/7ab1be21-0825-4f15-9e8e-a41c048ce6ae"
+      ],
+      "orig": "표정까지 장난기 넘치는 허윤진",
+      "tpl": null,
+      "new": "sp00b73ea41fc9"
+    },
+    "ygosu/207141": {
+      "id": null,
+      "title": "당구 치는 ITZY 류진",
+      "nick": "솜사탕",
+      "media": 2,
+      "at": "2026-12-07 06:08",
+      "urls": [
+        "https://storage2.ygosu.com/?code=S1796559488.839000964edd02f26a826a&v=875937",
+        "https://storage2.ygosu.com/?code=S1796559500.9510009740e5d7f0735ede&v=949443"
+      ],
+      "orig": "당구 치는 ITZY 류진",
+      "tpl": null,
+      "new": "sp791e78b8e316"
     }
   },
   "skipped": {
@@ -18578,6 +18605,33 @@
     "jjalarc/657b4012-d97f-4c7d-8ee6-5fd15b54f914": {
       "title": "바닥 안무도 거뜬한 현진",
       "why": "누군지 확실하지 않음"
+    },
+    "ygosu/207147": {
+      "title": "신인여돌 한명의 언어 스펙이 범상치않음..jpg",
+      "why": "누군지 확실하지 않음"
+    },
+    "ygosu/207146": {
+      "title": "본인들 사생활이 귀여운지 진지하게 의심하는 여돌",
+      "why": "누군지 확실하지 않음"
+    },
+    "ygosu/207145": {
+      "title": "이사람이",
+      "why": "누군지 확실하지 않음"
+    },
+    "ygosu/207144": {
+      "title": "산타 카리나 4k 배경화면",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "ygosu/207143": {
+      "title": "봉인 헤제하고 폭주하는 레드벨벳 웬디",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "ygosu/207142": {
+      "title": "엔믹스 설윤 윙크 모음",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
