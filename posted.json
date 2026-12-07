@@ -15195,6 +15195,19 @@
       "orig": "위에서 내려다본 케플러 김채현 가슴골",
       "tpl": 100,
       "new": "sp2df2698331e6"
+    },
+    "jjalarc/5fb6341d-d45b-4c20-81e4-98ff3417fe95": {
+      "id": null,
+      "title": "긴 머리 휘날리며 안무하는 장원영",
+      "nick": "카페인중독자",
+      "media": 1,
+      "at": "2026-12-08 07:59",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/3511ca00-46d0-4e58-af30-715fafa0e969"
+      ],
+      "orig": "긴 머리 휘날리며 안무하는 장원영",
+      "tpl": null,
+      "new": "sp2ddfbde13777"
     }
   },
   "skipped": {
@@ -18932,6 +18945,14 @@
     "jjalarc/f7580b97-c188-4231-b5fa-daace27dfa06": {
       "title": "인사하는 뒷모습의 직캠",
       "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/3d0553d0-d00e-4317-9c27-ff19d42763bd": {
+      "title": "고양이 포즈로 인사해주는 지지원",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/007669e3-fd2c-4d08-8857-7fb89d1b075d": {
+      "title": "이서",
+      "why": "미성년 멤버 가능 '이서'"
     }
   }
 }
