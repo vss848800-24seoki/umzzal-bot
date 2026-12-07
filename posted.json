@@ -15181,6 +15181,20 @@
       "orig": "손끝까지 장난기 가득한 박지원",
       "tpl": null,
       "new": "spe2b6d180659f"
+    },
+    "zzalbox/011ab55d-d8f7-4f82-87a6-2d8ac3866c2f": {
+      "id": null,
+      "title": "오늘자 케플러 김채현",
+      "nick": "후라이드",
+      "media": 2,
+      "at": "2026-12-08 02:13",
+      "urls": [
+        "https://cdn.zzalbox.com/f4d20396-2e31-4737-aedf-3e7e758b27d4.mp4",
+        "https://cdn.zzalbox.com/48875f57-eca4-418b-92aa-90b9fb5b91d5.mp4"
+      ],
+      "orig": "위에서 내려다본 케플러 김채현 가슴골",
+      "tpl": 100,
+      "new": "sp2df2698331e6"
     }
   },
   "skipped": {
