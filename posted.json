@@ -15048,6 +15048,25 @@
       "orig": "방심하는 틈 하이키 옐 움짤",
       "tpl": null,
       "new": "sp41438dfdfae3"
+    },
+    "zzalbox/d88a23cd-5184-46b6-9cb3-67983ef99281": {
+      "id": null,
+      "title": "트와이스 모모 F1 그랑프리 아부다비 현장 블랙 하이레그 모노키니",
+      "nick": "찹쌀떡",
+      "media": 7,
+      "at": "2026-12-07 19:41",
+      "urls": [
+        "https://cdn.zzalbox.com/547bfa97-b783-44ad-bda2-329a0d40a9e3.mp4",
+        "https://cdn.zzalbox.com/aaa8cd95-c4eb-4ef5-a0da-97ca636042a1.mp4",
+        "https://cdn.zzalbox.com/2338f65d-dd7c-4b97-b1fe-27145eed4c89.mp4",
+        "https://cdn.zzalbox.com/296004f2-68c8-4d2f-851c-a9f93952705d.mp4",
+        "https://cdn.zzalbox.com/decde8a3-b107-4f5b-be58-4605582b8014.mp4",
+        "https://cdn.zzalbox.com/716428e3-add6-4184-99f2-5f90beac4b88.mp4",
+        "https://cdn.zzalbox.com/0cd82f7b-22b9-43d5-8f0f-84f9c54ded3d.mp4"
+      ],
+      "orig": "트와이스 모모 F1 그랑프리 아부다비 현장 블랙 하이레그 모노키니",
+      "tpl": null,
+      "new": "spd7a76e3696df"
     }
   },
   "skipped": {
@@ -18745,6 +18764,10 @@
     "zzalbox/2dc74aa7-0afd-4aaf-93f8-cba43faec89a": {
       "title": "모델 vs 케이팝 걸그룹",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/f28fa5de-037b-49b1-924a-d55b8e37d8f5": {
+      "title": "하츠투하츠 이안 담요로 가린 짧은 치마 허벅지",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
     }
   }
 }
