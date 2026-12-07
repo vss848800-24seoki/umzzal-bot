@@ -14995,6 +14995,24 @@
       "orig": "르세라핌 사쿠라 블랙 홀터넥 봉긋 가슴 엉밑살",
       "tpl": 102,
       "new": "spcca81322c6f8"
+    },
+    "zzalbox/6a3fa1e5-100e-49f8-9d98-0cfcb0e75ff9": {
+      "id": null,
+      "title": "허리가 살짝 보이는 뒤태 김보미 치어리더 보셨나요?",
+      "nick": "고등어구이",
+      "media": 6,
+      "at": "2026-12-07 16:40",
+      "urls": [
+        "https://cdn.zzalbox.com/e7fdec74-03c7-4f0d-869e-7f9b0ed09e8b.mp4",
+        "https://cdn.zzalbox.com/5dcba421-6977-412e-ac15-9445b8db1476.mp4",
+        "https://cdn.zzalbox.com/be74d09d-1c63-4c42-9457-ea07ff272854.mp4",
+        "https://cdn.zzalbox.com/d46111a7-c38c-4902-a84b-9ec9e7b94b5b.mp4",
+        "https://cdn.zzalbox.com/17675f44-6589-4b8a-84a3-3c9a877e36e8.mp4",
+        "https://cdn.zzalbox.com/7f9f3747-df89-48c6-8ba7-82673b29dc22.mp4"
+      ],
+      "orig": "허리가 살짝 보이는 뒤태 김보미 치어리더 움짤",
+      "tpl": 5,
+      "new": "sp228bc0498d8a"
     }
   },
   "skipped": {
@@ -18687,6 +18705,10 @@
     },
     "jjalarc/f4b398a1-344b-4897-b050-c3a07a2d4480": {
       "title": "연예인_뭔가 뜨거운 신작",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/2dc74aa7-0afd-4aaf-93f8-cba43faec89a": {
+      "title": "모델 vs 케이팝 걸그룹",
       "why": "누군지 확실하지 않음"
     }
   }
