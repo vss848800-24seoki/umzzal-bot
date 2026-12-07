@@ -15152,6 +15152,35 @@
       "orig": "많이 파인의상 가슴골 엔믹스 설윤 움짤",
       "tpl": 102,
       "new": "sp3bcfead3df4a"
+    },
+    "zzalbox/1184b51c-05be-4598-bce2-4575e0a9ce74": {
+      "id": null,
+      "title": "르세라핌 분위기",
+      "nick": "동네한바퀴",
+      "media": 4,
+      "at": "2026-12-08 01:57",
+      "urls": [
+        "https://cdn.zzalbox.com/2561fd5c-b07a-4b4e-9ce6-7605404695ee.mp4",
+        "https://cdn.zzalbox.com/d6a6c1af-e673-4d9d-b73e-e680c1ad4ade.mp4",
+        "https://cdn.zzalbox.com/7a46bbca-c588-49d0-b549-6f1553f086b1.mp4",
+        "https://cdn.zzalbox.com/a90ee38a-ad06-4ba8-b7ba-9eeae5f290cf.mp4"
+      ],
+      "orig": "르세라핌 홍은채 헐렁한 상의 블랙 브라",
+      "tpl": 104,
+      "new": "spe8c7ae75343a"
+    },
+    "jjalarc/de2549af-1c13-4068-bd21-3684410e7e03": {
+      "id": null,
+      "title": "손끝까지 장난기 가득한 박지원",
+      "nick": "늦잠전문가",
+      "media": 1,
+      "at": "2026-12-08 01:58",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/f493a71d-a350-4606-a2f2-0b371b79625d"
+      ],
+      "orig": "손끝까지 장난기 가득한 박지원",
+      "tpl": null,
+      "new": "spe2b6d180659f"
     }
   },
   "skipped": {
@@ -18873,6 +18902,22 @@
     "zzalbox/5fa780ec-f6fe-4c3e-886f-8bcee0fdfc30": {
       "title": "오늘자 트와이스 쯔위",
       "why": "게시판에 같은 제목 있음"
+    },
+    "zzalbox/40c8e2f3-b3c3-4eac-9551-edaab2738193": {
+      "title": "부리부리 장인 리센느 제나",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/cacd8871-3e2d-4206-9943-7047cdc326b8": {
+      "title": "빨간 나시가 잘 어울리는 나영",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/7430f537-ce64-4067-b810-8c6ef518d827": {
+      "title": "체크 셔츠 걸치고 객석 바라보는 아사",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/f7580b97-c188-4231-b5fa-daace27dfa06": {
+      "title": "인사하는 뒷모습의 직캠",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
