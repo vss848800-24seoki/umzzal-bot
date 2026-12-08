@@ -15309,6 +15309,21 @@
       "orig": "빌리 츠키 261205 2027 Seasons",
       "tpl": null,
       "new": "sp544a86d2ea39"
+    },
+    "zzalbox/402d5d9c-e79e-4722-af01-affafbcc1a21": {
+      "id": null,
+      "title": "어제자 쯔위 의상",
+      "nick": "청춘불패",
+      "media": 3,
+      "at": "2026-12-08 19:01",
+      "urls": [
+        "https://cdn.zzalbox.com/9f12a61b-6940-492b-a22f-7a1bd6721a64.mp4",
+        "https://cdn.zzalbox.com/99703521-3497-423f-8d0a-af409ecea397.mp4",
+        "https://cdn.zzalbox.com/4ed29fc3-b523-4efd-ae9d-d0cd12151c4e.mp4"
+      ],
+      "orig": "어제자 쯔위 의상",
+      "tpl": null,
+      "new": "sp22452f6e9562"
     }
   },
   "skipped": {
