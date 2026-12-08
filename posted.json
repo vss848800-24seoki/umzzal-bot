@@ -15260,6 +15260,31 @@
       "orig": "선배 일찍 보내려는 에스파 카리나",
       "tpl": null,
       "new": "sp1ede067c540b"
+    },
+    "popi-idol/13904": {
+      "id": null,
+      "title": "미나 사나 모모 F1 그랑프리 아부다비",
+      "nick": "kangmin88",
+      "media": 13,
+      "at": "2026-12-08 14:16",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/529f4af9-2255-4bc0-ad79-15dd4be2021a_001.webp",
+        "https://popi.io/uploads/editor/2026/12/2426ba1d-5af6-40ad-96d7-c9d5253cda3b_002.webp",
+        "https://popi.io/uploads/editor/2026/12/601c0acb-2e9a-49a1-b4dd-8ad3aacd34a6_003.webp",
+        "https://popi.io/uploads/editor/2026/12/e6623d80-2c6b-41b2-9497-6775044ddbf3_004.webp",
+        "https://popi.io/uploads/editor/2026/12/68567a5e-6357-4bda-8d75-f9f01a7940a8_005.webp",
+        "https://popi.io/uploads/editor/2026/12/1feb60ca-7b60-4dc7-8525-be56b40a4bac_006.webp",
+        "https://popi.io/uploads/editor/2026/12/4fb76995-3de4-4dcd-8331-6fca447f0e0a_007.webp",
+        "https://popi.io/uploads/editor/2026/12/8f29a319-a0b3-43c0-a231-ae47d6736b64_008.webp",
+        "https://popi.io/uploads/editor/2026/12/eda64286-69c3-4919-bb4b-3c1c6d3ed2bc_009.webp",
+        "https://popi.io/uploads/editor/2026/12/b1e9651a-cbbf-45fa-8697-b56e9ed08027_010.webp",
+        "https://popi.io/uploads/editor/2026/12/e8bd1676-41e4-4c73-9cc5-1e2b8f3df793_011.webp",
+        "https://popi.io/uploads/editor/2026/12/e68ce1e3-6368-4168-b0ce-d786c0737032_013.webp",
+        "https://popi.io/uploads/editor/2026/12/8e3b06929830f4871ad5af2a34f17c8d.mp4"
+      ],
+      "orig": "미나 사나 모모 F1 그랑프리 아부다비",
+      "tpl": null,
+      "new": "sp3b74554378be"
     }
   },
   "skipped": {
@@ -19038,6 +19063,10 @@
     "ygosu/207148": {
       "title": "임영웅 노래로 극찬받더니 본인 노래까지 말아온 가수..jpg",
       "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/13905": {
+      "title": "하츠투하츠 지우",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
     }
   }
 }
