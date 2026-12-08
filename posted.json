@@ -15370,6 +15370,20 @@
       "orig": "우렁찬 하체 핏 하지원 치어리더 움짤",
       "tpl": 6,
       "new": "sp318196fa72b2"
+    },
+    "zzalbox/dba00da5-73fc-45a4-b7be-a208b7d36e55": {
+      "id": null,
+      "title": "프로미스나인 박지원 퍼리 동물털 모자 쓰고 끼부리는 허벅지",
+      "nick": "찹쌀떡",
+      "media": 2,
+      "at": "2026-12-09 01:21",
+      "urls": [
+        "https://cdn.zzalbox.com/b4191b6d-5019-41e5-936b-8b4a44e03c41.mp4",
+        "https://cdn.zzalbox.com/7cac42cf-a600-4e69-bab1-a110d686c9c4.mp4"
+      ],
+      "orig": "프로미스나인 박지원 퍼리 동물털 모자 쓰고 끼부리는 허벅지",
+      "tpl": null,
+      "new": "sp612c3e77ba52"
     }
   },
   "skipped": {
@@ -19174,6 +19188,10 @@
     },
     "zzalbox/54cb990f-3db0-4fc0-a3ac-029f843a9ec0": {
       "title": "쇼트트랙 훈련 받는 금새록 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/a30b1d5c-3285-435f-8202-0040ca203e9d": {
+      "title": "47회 청룡영화상 MC 한지민 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
