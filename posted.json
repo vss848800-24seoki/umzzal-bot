@@ -15285,6 +15285,30 @@
       "orig": "미나 사나 모모 F1 그랑프리 아부다비",
       "tpl": null,
       "new": "sp3b74554378be"
+    },
+    "popi-idol/13903": {
+      "id": null,
+      "title": "빌리 츠키 261205 2027 Seasons",
+      "nick": "파랑새",
+      "media": 12,
+      "at": "2026-12-08 16:16",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/9baa29b7-46b6-4f64-a0bb-aff8df1be090_001.webp",
+        "https://popi.io/uploads/editor/2026/12/06f38b35-0c8e-4fa9-a146-968ce7d8c839_002.webp",
+        "https://popi.io/uploads/editor/2026/12/a61f872e-c09d-46a7-aa41-06f4e1ea864d_003.webp",
+        "https://popi.io/uploads/editor/2026/12/d52b193c-7e6b-40eb-894d-77d25cd09bef_004.webp",
+        "https://popi.io/uploads/editor/2026/12/a2b9676d-9977-43ec-9cbc-bcf2dcea7e29_005.webp",
+        "https://popi.io/uploads/editor/2026/12/2e6e51a5-64ff-417e-9a54-e61eb0f94f7c_006.webp",
+        "https://popi.io/uploads/editor/2026/12/7ce432a7-0285-4ed0-9268-6c61ffa067d0_007.webp",
+        "https://popi.io/uploads/editor/2026/12/4462c2f6-409f-46f4-a4af-4d61cc93d4b4_008.webp",
+        "https://popi.io/uploads/editor/2026/12/60519561-62ac-4c47-a68b-b0df9250340a_009.webp",
+        "https://popi.io/uploads/editor/2026/12/763702e2-ca40-4144-8459-b6176ef5580f_010.webp",
+        "https://popi.io/uploads/editor/2026/12/ad292919-3e96-497c-832a-cd69cb7665c2_011.webp",
+        "https://popi.io/uploads/editor/2026/12/840c2f63-1b06-4aa6-9561-a42df4d5eae9_012.webp"
+      ],
+      "orig": "빌리 츠키 261205 2027 Seasons",
+      "tpl": null,
+      "new": "sp544a86d2ea39"
     }
   },
   "skipped": {
@@ -19067,6 +19091,16 @@
     "popi-idol/13905": {
       "title": "하츠투하츠 지우",
       "why": "미성년 멤버 가능 '하츠투하츠'"
+    },
+    "ygosu/207166": {
+      "title": "팬미팅 윈터",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "ygosu/207165": {
+      "title": "팬미팅 카리나",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
