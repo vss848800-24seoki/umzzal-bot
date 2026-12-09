@@ -15633,6 +15633,34 @@
       "orig": "261204 나연 OPEN! DREAM WORLD 비주얼",
       "tpl": null,
       "new": "spc1976a8e8390"
+    },
+    "jjalarc/6d88bd05-e373-4ed4-b51f-63c7c7ed856c": {
+      "id": null,
+      "title": "261206 키키 지유 Delulu 직캠",
+      "nick": "깻잎논쟁",
+      "media": 1,
+      "at": "2026-12-10 05:23",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/b741e4ff-820b-4c42-9a81-ada4428e8a26"
+      ],
+      "orig": "261206 키키 지유 Delulu 직캠",
+      "tpl": null,
+      "new": "sp96224a2013bb"
+    },
+    "ygosu/207214": {
+      "id": null,
+      "title": "인형뽑기에 진심인 에스파 카리나",
+      "nick": "고구마라떼",
+      "media": 3,
+      "at": "2026-12-10 05:23",
+      "urls": [
+        "https://storage2.ygosu.com/?code=S1796825586.304000965882332ada228b~mp4-4831925",
+        "https://storage2.ygosu.com/?code=S1796825600.9630004526bbe531351a20~mp4-4842095",
+        "https://storage2.ygosu.com/?code=S1796825611.7780006e1a39da600be3aa~mp4-3120684"
+      ],
+      "orig": "인형뽑기에 진심인 에스파 카리나",
+      "tpl": null,
+      "new": "sp6f111a1dc517"
     }
   },
   "skipped": {
@@ -19561,6 +19589,26 @@
     "jjalarc/252b11de-ca8f-4942-95d1-890c5b891ef1": {
       "title": "Imaginary Friend 직캠  AAA Kaohsiung",
       "why": "누군지 확실하지 않음"
+    },
+    "ygosu/207218": {
+      "title": "ITZY 멤버 중 패션 탑티어는 누구?",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "ygosu/207217": {
+      "title": "엔믹스 설윤의 상황별 엔써 부르기",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "ygosu/207216": {
+      "title": "인간 코코볼 르세라핌 김채원",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "ygosu/207215": {
+      "title": "아이브 장원영 볼하트 + 꽃받침",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
