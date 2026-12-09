@@ -15620,6 +15620,19 @@
       "orig": "웬디 골반 미쳣네",
       "tpl": null,
       "new": "sp688c201b4464"
+    },
+    "jjalarc/268e9f72-c9cc-4e72-bcd7-27d1639b1da9": {
+      "id": null,
+      "title": "261204 나연 OPEN! DREAM WORLD 비주얼",
+      "nick": "대전토박이",
+      "media": 1,
+      "at": "2026-12-10 02:22",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/cb04cbb3-6721-4b47-9689-11c129673b9e"
+      ],
+      "orig": "261204 나연 OPEN! DREAM WORLD 비주얼",
+      "tpl": null,
+      "new": "spc1976a8e8390"
     }
   },
   "skipped": {
@@ -19525,6 +19538,29 @@
     "zzalbox/b099aaf3-2aed-4c5c-a4e6-6150cf19edce": {
       "title": "프로미스나인 이채영 근황",
       "why": "게시판에 같은 제목 있음"
+    },
+    "kkzz/10754": {
+      "title": "솔로곡 뮤비 비하인드 트와이스 나연 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "kkzz/10753": {
+      "title": "예쁜 허벅지 르세라핌 카즈하 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "kkzz/10752": {
+      "title": "타이트한 원피스 라인 오드유스 써머 움짤",
+      "why": "미성년 멤버 가능 '오드유스'"
+    },
+    "kkzz/10751": {
+      "title": "박력 있는 키스오브라이프 쥴리 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "jjalarc/252b11de-ca8f-4942-95d1-890c5b891ef1": {
+      "title": "Imaginary Friend 직캠  AAA Kaohsiung",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
