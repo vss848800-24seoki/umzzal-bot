@@ -15536,6 +15536,24 @@
       "orig": "아이들 미연 옆태",
       "tpl": null,
       "new": "spcb26593e2f75"
+    },
+    "zzalbox/e3cdcd26-ee7e-4a02-8d13-139cff1eed96": {
+      "id": null,
+      "title": "박력 있는 키스오브라이프 쥴리 보셨나요?",
+      "nick": "레몬사탕",
+      "media": 6,
+      "at": "2026-12-09 14:48",
+      "urls": [
+        "https://cdn.zzalbox.com/b127699a-ea25-478c-9167-f404f8b40f99.mp4",
+        "https://cdn.zzalbox.com/1d67d541-fd0e-43fa-9f50-d13770dd8b41.mp4",
+        "https://cdn.zzalbox.com/67286187-8a9d-4668-ad3e-2d150950883b.mp4",
+        "https://cdn.zzalbox.com/c02017ce-12fd-45fd-b4a8-78dc44cb607b.mp4",
+        "https://cdn.zzalbox.com/afd2714c-ca4c-4ecc-bb4b-68e28d6c3c4c.mp4",
+        "https://cdn.zzalbox.com/40dab77d-e3a0-48fb-9ca8-e916519962ca.mp4"
+      ],
+      "orig": "박력 있는 키스오브라이프 쥴리 움짤",
+      "tpl": 5,
+      "new": "sp8fccdc19dff5"
     }
   },
   "skipped": {
