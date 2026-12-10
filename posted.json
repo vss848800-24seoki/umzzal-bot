@@ -15721,6 +15721,24 @@
       "orig": "바지만 아쉬운 ITZY(있지) 유나 움짤",
       "tpl": null,
       "new": "sp9ab066e41227"
+    },
+    "zzalbox/258b7eff-c7f5-48c5-9714-222a74baafb7": {
+      "id": null,
+      "title": "캐딜락 타는 조민지 아나운서 근황",
+      "nick": "부산갈매기",
+      "media": 6,
+      "at": "2026-12-10 15:23",
+      "urls": [
+        "https://cdn.zzalbox.com/51f05cf7-62ef-43c2-b4d4-2efc5998178b.mp4",
+        "https://cdn.zzalbox.com/1667d831-64b8-4f8b-95de-24fa6e62f88b.mp4",
+        "https://cdn.zzalbox.com/d78734c0-ed78-4e12-8eae-c10b0d64aa09.mp4",
+        "https://cdn.zzalbox.com/7bead2f4-cb49-4db3-a13b-2e9d5ae33881.mp4",
+        "https://cdn.zzalbox.com/c407ae01-4321-4d65-82fb-4306d788e6a0.mp4",
+        "https://cdn.zzalbox.com/3e99d188-ec8d-4fec-a891-0816cbb6514f.mp4"
+      ],
+      "orig": "캐딜락 타는 조민지 아나운서 움짤",
+      "tpl": 2,
+      "new": "spfba0dd8628c5"
     }
   },
   "skipped": {
