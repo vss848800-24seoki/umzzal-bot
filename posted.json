@@ -15674,6 +15674,19 @@
       "orig": "빨강 포인트 의상으로 춤추는 김채원",
       "tpl": null,
       "new": "spe5178f7050e2"
+    },
+    "zzalbox/4f726aa8-ca8d-478c-81d7-8019a6c44bea": {
+      "id": null,
+      "title": "하이키 옐 흰티",
+      "nick": "삼겹살데이",
+      "media": 1,
+      "at": "2026-12-10 12:08",
+      "urls": [
+        "https://cdn.zzalbox.com/2cc1f151-4781-4420-b88c-b51b237bef25.mp4"
+      ],
+      "orig": "하이키 옐 흰티",
+      "tpl": null,
+      "new": "spbdb40a29581e"
     }
   },
   "skipped": {
