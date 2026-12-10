@@ -15866,6 +15866,19 @@
       "orig": "있지 류진 밀리터리룩 바지 크롭 나시 가슴골",
       "tpl": 100,
       "new": "sp3d0b23b83f0d"
+    },
+    "zzalbox/dbad5956-efbf-45e2-83f9-e2af88b45d1c": {
+      "id": null,
+      "title": "에스파 카리나 분위기",
+      "nick": "아몬드",
+      "media": 1,
+      "at": "2026-12-11 05:11",
+      "urls": [
+        "https://cdn.zzalbox.com/99abb3f3-4476-475d-b8fb-f7c28ad9f722.mp4"
+      ],
+      "orig": "에스파 카리나 원오프숄더 가슴골",
+      "tpl": 104,
+      "new": "sp74e96821c442"
     }
   },
   "skipped": {
