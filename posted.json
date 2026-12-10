@@ -15895,6 +15895,19 @@
       "orig": "베이비몬스터 루카 언더붑 살짝 보이는 크롭 오프숄더",
       "tpl": 102,
       "new": "spbafc1dc4a688"
+    },
+    "jjalarc/43dde1d4-4dcd-4549-85db-55e706a73f1f": {
+      "id": null,
+      "title": "사운드체크 중 손하트 보내는 이채영",
+      "nick": "hyunwoo_k",
+      "media": 1,
+      "at": "2026-12-11 05:42",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/0959b43c-9ea0-4417-af08-0249e1ad38d5"
+      ],
+      "orig": "사운드체크 중 손하트 보내는 이채영",
+      "tpl": null,
+      "new": "spa1b97d290e5c"
     }
   },
   "skipped": {
@@ -19885,6 +19898,10 @@
     "zzalbox/4276b676-193c-402b-848f-e3bd0cf46ee3": {
       "title": "르세라핌 사쿠라 레전드",
       "why": "게시판에 같은 제목 있음"
+    },
+    "jjalarc/fff922bb-9811-4ee1-b939-64f7b9c6a90f": {
+      "title": "체크 의상으로 무대 꾸민 키야",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
