@@ -15964,6 +15964,25 @@
       "orig": "트리플에스 정하연 AAA 무대",
       "tpl": null,
       "new": "spcb6b2a202888"
+    },
+    "kkzz/10762": {
+      "id": null,
+      "title": "끈들이 튼튼한 트리플에스 김채연 보셨나요?",
+      "nick": "들기름막국수",
+      "media": 7,
+      "at": "2026-12-11 11:40",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/11/F10891_56-%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%97%90%EC%8A%A4-%EA%B9%80%EC%B1%84%EC%97%B0.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-83623.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-83624.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-83625.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-83626.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-83627.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-83628.mp4"
+      ],
+      "orig": "끈들이 튼튼한 트리플에스 김채연 움짤",
+      "tpl": 5,
+      "new": "sp5b8d1d7d05ec"
     }
   },
   "skipped": {
