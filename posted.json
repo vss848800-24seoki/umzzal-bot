@@ -16051,6 +16051,24 @@
       "orig": "유니폼도 하얗고 살도 하얀 이주은 치어리더 움짤",
       "tpl": 2,
       "new": "spaddb1a83ea9f"
+    },
+    "zzalbox/e25c7ed6-7201-4a70-b2b8-dc12340cacad": {
+      "id": null,
+      "title": "[키스오브라이프 나띠] 묵직한 선물 보따리",
+      "nick": "pk_seo",
+      "media": 6,
+      "at": "2026-12-11 22:12",
+      "urls": [
+        "https://cdn.zzalbox.com/9f556aed-c1e3-404d-be23-445286ab27bc.mp4",
+        "https://cdn.zzalbox.com/1ae7204a-8f0f-4937-90b1-bc85735df4de.mp4",
+        "https://cdn.zzalbox.com/851792e6-3e65-4fa8-b348-472951ed8823.mp4",
+        "https://cdn.zzalbox.com/45faed22-28b2-4c29-8407-af0d4d9b48ee.mp4",
+        "https://cdn.zzalbox.com/0310312d-3c58-4386-84ad-67b22fe8c498.mp4",
+        "https://cdn.zzalbox.com/62cd2760-fabb-4416-a6d3-248ec5702461.mp4"
+      ],
+      "orig": "묵직한 선물 보따리 키스오브라이프 나띠 움짤",
+      "tpl": 9,
+      "new": "sp0fcc18f6a540"
     }
   },
   "skipped": {
