@@ -16279,6 +16279,19 @@
       "orig": "베이비몬스터 아현 화이트 밀착 원피스 블랙 레이스 브라 몸매 라인",
       "tpl": 103,
       "new": "sp3521d503803c"
+    },
+    "zzalbox/baf83b5f-b967-437b-b4d0-bb87aecca8cc": {
+      "id": null,
+      "title": "순수 체급은 카리나 이기는 시그니처 지원",
+      "nick": "체리콕",
+      "media": 1,
+      "at": "2026-12-12 21:45",
+      "urls": [
+        "https://cdn.zzalbox.com/e0be6d73-0eab-4302-92e5-093dcf7e927f.mp4"
+      ],
+      "orig": "순수 체급은 카리나 이기는 시그니처 지원",
+      "tpl": null,
+      "new": "sp2f9608799916"
     }
   },
   "skipped": {
