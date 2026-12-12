@@ -16185,6 +16185,19 @@
       "orig": "가죽 핫팬츠에 검스 ITZY(있지) 류진 움짤",
       "tpl": 1,
       "new": "sp18326dce43e2"
+    },
+    "zzalbox/9175b613-4b5d-48da-ac0a-255473ee09d1": {
+      "id": null,
+      "title": "있지 신유나 교복 미모 허벅지",
+      "nick": "소나기",
+      "media": 1,
+      "at": "2026-12-12 10:58",
+      "urls": [
+        "https://cdn.zzalbox.com/bca239a7-c394-4a59-a235-f5b2c5467666.mp4"
+      ],
+      "orig": "있지 신유나 교복 미모 허벅지",
+      "tpl": null,
+      "new": "sp7b6bc10cf235"
     }
   },
   "skipped": {
@@ -20191,6 +20204,21 @@
     },
     "zzalbox/dbd09510-5228-4fa4-be7e-a8281e4cec00": {
       "title": "끈들이 튼튼한 트리플에스 김채연 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "kkzz/10761": {
+      "title": "레이스만 보게 되는 최예나 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "kkzz/10760": {
+      "title": "묵직한 선물 보따리 키스오브라이프 나띠 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "kkzz/10759": {
+      "title": "유니폼도 하얗고 살도 하얀 이주은 치어리더 움짤",
       "why": "이미 올린 제목",
       "webm": true
     }
