@@ -16264,6 +16264,21 @@
       "orig": "블랙핑크 로제 털 튜브탑",
       "tpl": null,
       "new": "sp6d1771f2ee56"
+    },
+    "zzalbox/d342511a-57c5-4601-9241-c61acbb1f632": {
+      "id": null,
+      "title": "베이비몬스터 아현 비주얼",
+      "nick": "빨간우산",
+      "media": 3,
+      "at": "2026-12-12 20:45",
+      "urls": [
+        "https://cdn.zzalbox.com/2ca99dfe-6db3-4c57-b90e-2cad85ec26f7.mp4",
+        "https://cdn.zzalbox.com/4ab97a99-61b6-4478-b89c-67b00c57a533.mp4",
+        "https://cdn.zzalbox.com/b020c4f2-f195-47de-a4ff-d858d21bb8a1.mp4"
+      ],
+      "orig": "베이비몬스터 아현 화이트 밀착 원피스 블랙 레이스 브라 몸매 라인",
+      "tpl": 103,
+      "new": "sp3521d503803c"
     }
   },
   "skipped": {
