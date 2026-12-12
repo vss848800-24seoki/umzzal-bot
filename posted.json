@@ -16359,6 +16359,24 @@
       "orig": "살 빼기 전 엔믹스 해원 움짤",
       "tpl": 3,
       "new": "sp9e6046ff84c0"
+    },
+    "kkzz/10769": {
+      "id": null,
+      "title": "튼실 검스 조민지 아나운서 근황",
+      "nick": "냉면사리",
+      "media": 6,
+      "at": "2026-12-13 03:48",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/13/F10898_121-%EC%A1%B0%EB%AF%BC%EC%A7%80-%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86260.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86261.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86262.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86263.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86264.mp4"
+      ],
+      "orig": "튼실 검스 조민지 아나운서 움짤",
+      "tpl": 2,
+      "new": "spf7b832b1d8b7"
     }
   },
   "skipped": {
