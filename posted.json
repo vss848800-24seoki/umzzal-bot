@@ -16435,6 +16435,24 @@
       "orig": "빨간 리본 무대복으로 포인트 안무 맞추는 키키 하음",
       "tpl": null,
       "new": "spd7d08c61fe34"
+    },
+    "zzalbox/09eed111-100e-4a01-aae3-dea92f877bc6": {
+      "id": null,
+      "title": "에스파 닝닝 찰랑찰랑",
+      "nick": "깻잎논쟁",
+      "media": 6,
+      "at": "2026-12-13 14:05",
+      "urls": [
+        "https://cdn.zzalbox.com/1eeb9cb2-25ad-4727-82a2-45077e351bb7.mp4",
+        "https://cdn.zzalbox.com/9338dd8d-eae8-40a0-82cc-df4fb5ff01c7.mp4",
+        "https://cdn.zzalbox.com/86721e80-8e03-4256-8552-5e677574fe7f.mp4",
+        "https://cdn.zzalbox.com/e2a089b0-9efe-47b0-b38c-a9f0a7458635.mp4",
+        "https://cdn.zzalbox.com/da28b2e8-14ee-4e9c-91bc-4d945214a2b9.mp4",
+        "https://cdn.zzalbox.com/c18f8ec7-2dff-4646-bcde-e680773639b4.mp4"
+      ],
+      "orig": "에스파 닝닝 찰랑찰랑",
+      "tpl": null,
+      "new": "sp21853035ebed"
     }
   },
   "skipped": {
@@ -20511,6 +20529,10 @@
     },
     "jjalarc/316c24c9-b031-4e62-84d5-46062df8a2ce": {
       "title": "사운드체크에서 머리 위로 하트 만드는 아현",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/77af6bd6-4bc6-4ed0-8e3a-5a77a428b796": {
+      "title": "지지원 살짝 시스루 미시룩",
       "why": "누군지 확실하지 않음"
     }
   }
