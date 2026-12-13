@@ -16543,6 +16543,19 @@
       "orig": "청바지 차림으로 무대 즐기는 김채원",
       "tpl": null,
       "new": "spb3b315f17734"
+    },
+    "jjalarc/e3d53427-7667-4878-8e52-93ad3ab2d7dc": {
+      "id": null,
+      "title": "무대 의자에 앉아 미소 짓는 백지헌",
+      "nick": "말랑카우",
+      "media": 1,
+      "at": "2026-12-13 23:38",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/8b1d8d39-4c64-47d8-954c-ae1886504c4f"
+      ],
+      "orig": "무대 의자에 앉아 미소 짓는 백지헌",
+      "tpl": null,
+      "new": "sp906a3488bfe1"
     }
   },
   "skipped": {
@@ -20655,6 +20668,11 @@
     "zzalbox/cbaf2042-51fe-4dc4-b5ec-83fb2c9a52d0": {
       "title": "아이브 이서 흰셔츠 넥타이 봉긋 가슴",
       "why": "미성년 멤버 가능 '이서'"
+    },
+    "jjalarc/bf96584c-88b0-4178-b80f-7235c30beb5e": {
+      "title": "카리나",
+      "why": "이미 올린 제목",
+      "webm": true
     }
   }
 }
