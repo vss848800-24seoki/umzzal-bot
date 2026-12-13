@@ -16453,6 +16453,28 @@
       "orig": "에스파 닝닝 찰랑찰랑",
       "tpl": null,
       "new": "sp21853035ebed"
+    },
+    "zzalbox/6fcdb26b-28ce-4a55-9383-b0d678c0fb8c": {
+      "id": null,
+      "title": "프로미스나인 백지헌 회색 끈나시",
+      "nick": "곰돌이",
+      "media": 10,
+      "at": "2026-12-13 14:36",
+      "urls": [
+        "https://cdn.zzalbox.com/464e32bb-ca35-4202-8a37-031ac2a8fb2c.mp4",
+        "https://cdn.zzalbox.com/434a5f8b-5d1f-4dcd-9633-de840c3b130f.mp4",
+        "https://cdn.zzalbox.com/173a9b45-b3fb-498c-878d-16976fabd2e1.mp4",
+        "https://cdn.zzalbox.com/caaf3d75-1983-40a9-87c0-548d213cd967.mp4",
+        "https://cdn.zzalbox.com/1e711ea6-fc49-4ef0-ad55-3d907f6869e1.mp4",
+        "https://cdn.zzalbox.com/072cb0db-c01b-49e9-a822-f15e7f6ba22f.mp4",
+        "https://cdn.zzalbox.com/6e8381e0-3282-4936-849d-7796521229da.mp4",
+        "https://cdn.zzalbox.com/0c2244f9-f091-46ab-b150-56e717d6e6b4.mp4",
+        "https://cdn.zzalbox.com/754ac6ff-3a0a-407f-9d72-d864ce8de02a.mp4",
+        "https://cdn.zzalbox.com/8fc84370-9fb1-4293-81c8-68b1dc8d49ef.mp4"
+      ],
+      "orig": "프로미스나인 백지헌 회색 끈나시",
+      "tpl": null,
+      "new": "sp4bd629905c33"
     }
   },
   "skipped": {
@@ -20533,6 +20555,10 @@
     },
     "zzalbox/77af6bd6-4bc6-4ed0-8e3a-5a77a428b796": {
       "title": "지지원 살짝 시스루 미시룩",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/b2c677d1-aa12-4eae-93ad-c1eb916ae519": {
+      "title": "에스투잇 승비 산타걸",
       "why": "누군지 확실하지 않음"
     }
   }
