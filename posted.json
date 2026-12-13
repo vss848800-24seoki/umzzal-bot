@@ -16575,6 +16575,25 @@
       "orig": "의상 보다 더 빛나는 에스파 카리나 움짤",
       "tpl": 5,
       "new": "sp16b1cf0fa25c"
+    },
+    "kkzz/10771": {
+      "id": null,
+      "title": "맨살 허벅지 프로미스나인 박지원",
+      "nick": "솜사탕",
+      "media": 7,
+      "at": "2026-12-14 01:23",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/14/F10900_99-%ED%94%84%EB%A1%9C%EB%AF%B8%EC%8A%A4%EB%82%98%EC%9D%B8-%EB%B0%95%EC%A7%80%EC%9B%90.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-85799.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-85800.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-85801.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-85802.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-85803.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-85804.mp4"
+      ],
+      "orig": "맨살 허벅지 프로미스나인 박지원 움짤",
+      "tpl": 0,
+      "new": "sp148275e5d056"
     }
   },
   "skipped": {
@@ -20692,6 +20711,14 @@
       "title": "카리나",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "kkzz/10773": {
+      "title": "의상 핏 체크 베스티 다혜 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10772": {
+      "title": "바지 뒤태 라인 피프티피프티 문샤넬 움짤",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
