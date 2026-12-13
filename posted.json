@@ -16475,6 +16475,22 @@
       "orig": "프로미스나인 백지헌 회색 끈나시",
       "tpl": null,
       "new": "sp4bd629905c33"
+    },
+    "zzalbox/a7309546-fdc0-4418-a66d-57a3daeaf85a": {
+      "id": null,
+      "title": "시구하는 하이키 휘서 개미허리 기립근",
+      "nick": "동네한바퀴",
+      "media": 4,
+      "at": "2026-12-13 15:51",
+      "urls": [
+        "https://cdn.zzalbox.com/cada957c-8a4c-4735-8102-8569a92eec3f.mp4",
+        "https://cdn.zzalbox.com/743c87cd-4c32-41f8-9dae-eca74c846db9.mp4",
+        "https://cdn.zzalbox.com/3584e970-252d-4684-990a-36706836c67d.mp4",
+        "https://cdn.zzalbox.com/8d8e4bc3-0eb2-4850-92ad-1d1ee018b096.mp4"
+      ],
+      "orig": "시구하는 하이키 휘서 개미허리 기립근",
+      "tpl": null,
+      "new": "sp18bccdd26742"
     }
   },
   "skipped": {
@@ -20560,6 +20576,33 @@
     "zzalbox/b2c677d1-aa12-4eae-93ad-c1eb916ae519": {
       "title": "에스투잇 승비 산타걸",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/aba1d13e-1139-4c57-be8a-2dd537eec92c": {
+      "title": "하얀 세이마이네임 도희 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/90ce2f7c-5a30-4c0a-908f-13ad36f87285": {
+      "title": "탄탄한 이호은 치어리더 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/32b89780-44a5-4095-be77-5ccfd7b2d6a2": {
+      "title": "튼실 검스 조민지 아나운서 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/707290d8-633b-44f1-bc59-d2fee805b34e": {
+      "title": "살 빼기 전 엔믹스 해원 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/f792e823-9b41-4541-a22f-e1228ba304f8": {
+      "title": "아이브 이서 엉밑살 노출",
+      "why": "신체 부위 단어 '노출'"
+    },
+    "zzalbox/cbaf2042-51fe-4dc4-b5ec-83fb2c9a52d0": {
+      "title": "아이브 이서 흰셔츠 넥타이 봉긋 가슴",
+      "why": "미성년 멤버 가능 '이서'"
     }
   }
 }
