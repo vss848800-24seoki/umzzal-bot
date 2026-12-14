@@ -16747,6 +16747,20 @@
       "orig": "베이비몬스터 아사 사운드 체크 헐렁한 블랙티",
       "tpl": null,
       "new": "spc2202a1ff9bc"
+    },
+    "zzalbox/e42e77e2-82a1-487f-bec0-d08567d80d2a": {
+      "id": null,
+      "title": "에스파 닝닝 비주얼",
+      "nick": "초코우유원샷",
+      "media": 2,
+      "at": "2026-12-14 18:42",
+      "urls": [
+        "https://cdn.zzalbox.com/f5048512-e9ef-4002-b762-1bc504b64ee7.mp4",
+        "https://cdn.zzalbox.com/4028fbf6-f7c0-4ee7-abf6-10deb3d81602.mp4"
+      ],
+      "orig": "에스파 닝닝 찰랑이는 윗가슴골",
+      "tpl": 103,
+      "new": "speca05002530b"
     }
   },
   "skipped": {
@@ -20929,6 +20943,10 @@
       "title": "의상 보다 더 빛나는 에스파 카리나 움짤",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "zzalbox/ffb5e460-1963-4d57-91a9-ccab40d940fb": {
+      "title": "시그니처 지원 미시룩 묵직 가슴 블랙 브라 끈",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
