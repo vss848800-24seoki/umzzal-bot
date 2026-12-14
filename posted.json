@@ -16789,6 +16789,25 @@
       "orig": "에스파 카리나 직접 밝힌 요즘 핫해진 이유",
       "tpl": null,
       "new": "sp3a61fa45b133"
+    },
+    "kkzz/10777": {
+      "id": null,
+      "title": "틈 보이는 하지원 레전드",
+      "nick": "sunny_day",
+      "media": 7,
+      "at": "2026-12-15 01:29",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/15/F10906_107-%ED%95%98%EC%A7%80%EC%9B%90.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86064.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86065.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86066.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86067.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86068.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86069.mp4"
+      ],
+      "orig": "틈 보이는 하지원 움짤",
+      "tpl": 4,
+      "new": "sp38ce42755405"
     }
   },
   "skipped": {
@@ -20978,6 +20997,10 @@
     },
     "zzalbox/96be5b2a-b697-4412-a782-8396d887c367": {
       "title": "시그니처 지원 동탄 미시룩  미친 피지컬",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10778": {
+      "title": "홀린 듯이 집중되는 지지원 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
