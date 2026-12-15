@@ -16873,6 +16873,23 @@
       "orig": "블랙 나시 스테이씨 아이사",
       "tpl": null,
       "new": "spbf5a62932f31"
+    },
+    "zzalbox/128509ea-4f0f-4bb8-b4d7-51670b1674a7": {
+      "id": null,
+      "title": "라잇썸 초원 셔링 끈나시 묵직한 무게감",
+      "nick": "노을맛집",
+      "media": 5,
+      "at": "2026-12-15 13:11",
+      "urls": [
+        "https://cdn.zzalbox.com/3347e532-53fd-4085-bbe1-09ce2db9e60e.mp4",
+        "https://cdn.zzalbox.com/c70c4d74-c92e-44b4-bee1-69e50125c23a.mp4",
+        "https://cdn.zzalbox.com/50b7dc2b-4f28-411e-9a20-047818ffda8e.mp4",
+        "https://cdn.zzalbox.com/74d0092a-5a6b-4c09-8623-8574faf0c4fd.mp4",
+        "https://cdn.zzalbox.com/370f18cb-8653-42b8-8936-07322f29b571.mp4"
+      ],
+      "orig": "라잇썸 초원 셔링 끈나시 묵직한 무게감",
+      "tpl": null,
+      "new": "sp006b72d3a7d2"
     }
   },
   "skipped": {
@@ -21072,6 +21089,10 @@
       "title": "맨살 허벅지 프로미스나인 박지원",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "zzalbox/768746a2-c4fe-4671-b70f-809ed4e9ceac": {
+      "title": "의상 핏 체크 베스티 다혜",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
