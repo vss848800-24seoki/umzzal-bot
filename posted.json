@@ -16843,6 +16843,19 @@
       "orig": "청바지 뒤태 유세빈 치어리더 움짤",
       "tpl": 5,
       "new": "spd20dca85ae5b"
+    },
+    "zzalbox/7ea777b9-a689-4373-af11-bb60850ae3c9": {
+      "id": null,
+      "title": "베이비몬스터 아현 반다나 튜브탑 체크 치마",
+      "nick": "쿠키몬",
+      "media": 1,
+      "at": "2026-12-15 09:30",
+      "urls": [
+        "https://cdn.zzalbox.com/4279fc7f-fca3-4309-bf9e-3b3d1971433e.mp4"
+      ],
+      "orig": "베이비몬스터 아현 반다나 튜브탑 체크 치마",
+      "tpl": null,
+      "new": "sp80b9c7e6b18c"
     }
   },
   "skipped": {
