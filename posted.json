@@ -16959,6 +16959,22 @@
       "orig": "블랙핑크 지수 블랙 브라탑",
       "tpl": 101,
       "new": "sp954f6e95f805"
+    },
+    "zzalbox/c40685f3-e768-4033-93f8-f6afafdfa40a": {
+      "id": null,
+      "title": "트와이스 모모 가죽 튜브탑 바지 홀터넥",
+      "nick": "tmdgus",
+      "media": 4,
+      "at": "2026-12-15 17:11",
+      "urls": [
+        "https://cdn.zzalbox.com/94a73cf8-878c-4768-a382-0ac147b6c03c.mp4",
+        "https://cdn.zzalbox.com/054fa2eb-ce29-4bdf-9a40-36105640413b.mp4",
+        "https://cdn.zzalbox.com/e538d604-3f58-4db6-bac8-a7fbf6eada02.mp4",
+        "https://cdn.zzalbox.com/b8867235-2675-4b76-8ebf-4632521d1411.mp4"
+      ],
+      "orig": "트와이스 모모 가죽 튜브탑 바지 홀터넥",
+      "tpl": null,
+      "new": "spe8720e899c21"
     }
   },
   "skipped": {
