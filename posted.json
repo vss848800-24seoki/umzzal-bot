@@ -17020,6 +17020,23 @@
       "orig": "푸른 조명 아래 무대 뒤를 걷는 장원영",
       "tpl": null,
       "new": "spdb0afa7c1b45"
+    },
+    "kkzz/10781": {
+      "id": null,
+      "title": "프로미스나인 이나경, 시즌 그리팅",
+      "nick": "모래시계",
+      "media": 5,
+      "at": "2026-12-16 00:44",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/16/F10910_120-%ED%94%84%EB%A1%9C%EB%AF%B8%EC%8A%A4%EB%82%98%EC%9D%B8-%EC%9D%B4%EB%82%98%EA%B2%BD.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86321.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86322.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86323.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86324.mp4"
+      ],
+      "orig": "시즌 그리팅 프로미스나인 이나경 움짤",
+      "tpl": 8,
+      "new": "sp5cfd279fed0d"
     }
   },
   "skipped": {
@@ -21262,6 +21279,10 @@
     },
     "jjalarc/ae853b86-ba08-49ce-a1c9-d774960dd539": {
       "title": "이서, 꽃밭에서 카메라와 눈맞춤",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10782": {
+      "title": "묵직한 산타 지지원 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
