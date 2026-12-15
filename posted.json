@@ -16991,6 +16991,35 @@
       "orig": "하이키 리이나 시스루 흰티 가죽 치마 허벅지",
       "tpl": null,
       "new": "sp3c8db0e9f966"
+    },
+    "zzalbox/b541cb21-208a-40fe-9315-9cc9ee3558a1": {
+      "id": null,
+      "title": "엔믹스 분위기",
+      "nick": "카페인중독자",
+      "media": 4,
+      "at": "2026-12-15 21:42",
+      "urls": [
+        "https://cdn.zzalbox.com/818906fb-9106-47cc-8b3d-021b22a4a627.mp4",
+        "https://cdn.zzalbox.com/8a43e35c-9cf9-499f-bccd-380a6dcaadea.mp4",
+        "https://cdn.zzalbox.com/4c735ab0-0937-4a38-a180-a28b6062ed4a.mp4",
+        "https://cdn.zzalbox.com/f4dd9bf4-c8af-4969-a75d-c2a95563c274.mp4"
+      ],
+      "orig": "살 많이 뺀 엔믹스 오해원 숙인 가슴골",
+      "tpl": 104,
+      "new": "sp96b87a822e47"
+    },
+    "jjalarc/d50e909d-902a-4543-a477-34596e7e0d43": {
+      "id": null,
+      "title": "푸른 조명 아래 무대 뒤를 걷는 장원영",
+      "nick": "밤산책하는고양이",
+      "media": 1,
+      "at": "2026-12-15 21:44",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/2aa8fbd2-18d8-479e-a23a-2317f1329f07"
+      ],
+      "orig": "푸른 조명 아래 무대 뒤를 걷는 장원영",
+      "tpl": null,
+      "new": "spdb0afa7c1b45"
     }
   },
   "skipped": {
@@ -21225,6 +21254,14 @@
     },
     "zzalbox/c40156bb-a16e-4a03-a6dc-be267f4f460a": {
       "title": "시그니처 지지원 체포하겠어 챌린지 산타복 vs 오피스룩 두가지맛",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/b3b3a456-b0e4-4bd1-9943-f365a30e6649": {
+      "title": "산타 시그니처 지지원",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/ae853b86-ba08-49ce-a1c9-d774960dd539": {
+      "title": "이서, 꽃밭에서 카메라와 눈맞춤",
       "why": "누군지 확실하지 않음"
     }
   }
