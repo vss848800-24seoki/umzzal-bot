@@ -16941,6 +16941,24 @@
       "orig": "아이브 리즈 사운드체크 블랙 원피스 몸매",
       "tpl": null,
       "new": "sp294c312c5973"
+    },
+    "zzalbox/d5464a55-39ac-4624-96c4-36ac4fc3c6ee": {
+      "id": null,
+      "title": "블랙핑크 지수 근황",
+      "nick": "깻잎논쟁",
+      "media": 6,
+      "at": "2026-12-15 16:11",
+      "urls": [
+        "https://cdn.zzalbox.com/0ea1e76d-b757-4b02-a1e0-e5b80f80c63a.mp4",
+        "https://cdn.zzalbox.com/4acf3ef0-f4fb-43e3-82c4-6f544eaff8b8.mp4",
+        "https://cdn.zzalbox.com/1f4cdf1b-21bb-488c-bb88-f621baa3e02f.mp4",
+        "https://cdn.zzalbox.com/efa9232c-3806-4c90-8496-e021d4756acc.mp4",
+        "https://cdn.zzalbox.com/0601eda6-0ff0-4c53-8a19-c2d508c30b5f.mp4",
+        "https://cdn.zzalbox.com/7af395c2-1474-45c2-8111-3f069ebc8913.mp4"
+      ],
+      "orig": "블랙핑크 지수 블랙 브라탑",
+      "tpl": 101,
+      "new": "sp954f6e95f805"
     }
   },
   "skipped": {
