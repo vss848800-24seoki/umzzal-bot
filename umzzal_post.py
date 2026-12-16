@@ -192,6 +192,72 @@ def soften_title(title, recent_tpl=()):
     return _NEUTRAL_TPL[i].format(n=" ".join(names)), 100 + i
 
 
+# ── 검색 노출용 제목 (2026-12-16 제프: 구글이 싫어할 몸매·노출 표현은 제목에 안 씀. 예: 엉벅지) ──
+# 원제에 아래 말이 하나라도 있으면 원제를 버리고 '이름 + 상황'으로 새로 지음
+_RISKY_RE = re.compile(
+    r"가슴|슴|골반|엉|힙|뒤태|뒷태|허벅|벅지|팬츠|속바지|시스루|망사|밀착|쩍벌|노출|브라|속옷|팬티|언더붑|야드|겨드|배꼽|각선미|볼륨|글래머|은꼴|꼴릿|"
+    r"바운스|흔드|털기|출렁|벌어|아찔|섹시|비키니|수영복|끈나시|오프숄더|오프솔더|하체|몸매|착시|아슬|맨살|속살|살짝 보|묵직|탄탄|허리|치마|스커트|검스|"
+    r"레깅스|크롭|나시|민소매|홀터|튜브탑|트임|교복|무게감|찰랑|탱탱|복근|피지컬|끼부리|후방|꼭지|Y존|y존|업스커트|야하|야릇|꿀벅|말벅|찰진|봉긋|풍만|틈 보|옆 틈|헐렁|끈 보")
+# 원제에 있으면 살려 쓰는 상황 말
+_CONTEXT = ["콘서트", "직캠", "무대", "출근길", "퇴근길", "공항패션", "팬사인회", "팬미팅", "시구", "화보", "셀카", "인스타",
+            "리허설", "응원", "시상식", "포토월", "라이브", "라방", "챌린지", "안무", "뮤직뱅크", "음악방송", "페스티벌", "워터밤", "대학 축제", "출국", "입국"]
+_SAFE_TPL = ["{n} 근황", "{n} 비주얼", "{n} 분위기", "오늘자 {n}", "{n} 오늘자 모습", "{n} 레전드", "{n} 미모", "{n} 최근 모습",
+             "{n} 보셨나요?", "{n} 직찍", "{n} 순간 포착", "여전히 예쁜 {n}", "오늘의 {n}", "{n} 화제의 장면", "{n} 모음", "분위기 좋은 {n}"]
+_SAFE_CTX_TPL = ["{n} {c}", "{n} {c} 현장", "{n} {c} 모습", "오늘자 {n} {c}", "{n} {c} 비주얼", "{n} {c} 분위기"]
+_ROLE_WORDS = ("치어리더", "아나운서")
+# 제목에서 이름으로만 살려 쓰는 말 (성인 판정은 judge가 ADULT·그룹으로 따로 함)
+_TITLE_NAMES = ["리이나", "휘서", "서이", "옐", "초원", "나영", "화연", "상아", "주현", "오해원", "배이", "지우", "정은지", "손나은", "박초롱",
+                "시은", "수민", "윤", "아사", "아현", "루카", "파리타", "낸시", "연우", "주이", "유나", "가을", "레이", "이서현",
+                "김채연", "정하연", "공유빈", "김유연", "윤서연", "김나경", "서다현", "곽연지", "오효정", "유세빈", "이호은", "김도아", "천소윤"]
+
+
+def is_risky(title):
+    return bool(_RISKY_RE.search(_soft_norm(title).replace("키스오브라이프", "키오프")))
+
+
+def _names_in(title):
+    """제목에 있는 성인 이름·그룹 이름(조사 떼고). '○○ 치어리더'처럼 직업 앞의 이름도 같이"""
+    out = []
+    toks = re.sub(r"[()\[\]·,.:\"'!?~…&+/]", " ", title).split()
+    for i, k in enumerate(toks):
+        known = _ADULT_SET | set(_TITLE_NAMES)
+        k2 = k if k in known else re.sub(r"(의|이|가|은|는|도|와|과|랑)$", "", k)
+        if k2 in _ROLE_WORDS:
+            prev = toks[i - 1] if i else ""
+            if re.fullmatch(r"[가-힣]{2,4}", prev) and not is_risky(prev) and prev not in out and prev not in _CONTEXT:
+                out.append(prev)
+            if out:
+                out.append(k2)
+        elif k2 in known and k2 not in out:
+            out.append(k2)
+    return out[:4]
+
+
+def safe_title(orig, used_norm, recent_tpl=()):
+    """(이름+상황 제목, 틀 번호). 이름을 못 찾으면 (None, None). 이미 쓴 제목은 피함"""
+    names = _names_in(orig)
+    if not names:
+        return None, None
+    n = " ".join(names)
+    ctx = [c for c in _CONTEXT if c in orig and c not in n]
+    pools = []
+    if ctx:
+        pools.append([(300 + i, f.format(n=n, c=ctx[0])) for i, f in enumerate(_SAFE_CTX_TPL)])
+    pools.append([(200 + i, f.format(n=n)) for i, f in enumerate(_SAFE_TPL)])
+    for pool in pools:
+        free = [(i, t) for i, t in pool if _norm(t) not in used_norm]
+        if free:
+            fresh = [x for x in free if x[0] not in recent_tpl] or free
+            i, t = random.choice(fresh)
+            return t, i
+    d = now()
+    base = f"{n} {d.month}월 {d.day}일 근황"
+    t, k = base, 2
+    while _norm(t) in used_norm:
+        t, k = f"{base} {k}", k + 1
+    return t, 399
+
+
 # ── 제목 다듬기 (2026-10-28 제프: kkzz 제목이 전부 '…움짤'로 끝나 획일적 → '움짤'을 빼고 말투를 돌려 씀) ──
 # 서버에는 Claude가 없어서 '설명 + 이름' 구조를 나눠 아래 틀 중 하나로 다시 짬. 최근에 쓴 틀은 피함.
 # kind 'np' = 설명이 명사구일 때만(이름을 앞으로 보내도 말이 되는 경우), 'any' = 항상 가능
@@ -848,8 +914,9 @@ def post_items(items, h, existing):
     for key, title, media in items:
         orig = title
         recent = [p["tpl"] for p in sorted(rec["posted"].values(), key=lambda p: p.get("at", ""))[-8:] if p.get("tpl") is not None]
-        if has_soft(orig):
-            title, tpl = soften_title(orig, tuple(recent))
+        if is_risky(orig):   # 2026-12-16: 몸매·노출 표현이 있으면 '이름 + 상황' 제목으로 새로 지음
+            used_norm = {_norm(x) for x in existing} | {_norm(v.get("title")) for v in rec["posted"].values()}
+            title, tpl = safe_title(orig, used_norm, tuple(recent))
             if title is None:
                 rec["skipped"][key] = {"title": orig, "why": "제목 순화 불가(이름을 못 찾음)"}
                 save(POSTED, rec)
