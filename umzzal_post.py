@@ -194,10 +194,9 @@ def soften_title(title, recent_tpl=()):
 
 # ── 검색 노출용 제목 (2026-12-16 제프: 구글이 싫어할 몸매·노출 표현은 제목에 안 씀. 예: 엉벅지) ──
 # 원제에 아래 말이 하나라도 있으면 원제를 버리고 '이름 + 상황'으로 새로 지음
-_RISKY_RE = re.compile(   # 신체 부위를 집는 말·성적인 말만. 옷 이름(치마·크롭·민소매·오프숄더 등)만 있는 제목은 그대로 둠 (2026-12-16 제프: 가끔 보이는 성적인 제목만)
-    r"가슴|슴골|윗슴|슴부|골반|엉덩|엉밑|엉벅|애플힙|힙라인|뒤태|뒷태|허벅|벅지|꿀벅|말벅|하체|몸매|볼륨|글래머|꼭지|겨드|배꼽|맨살|속살|"
-    r"노출|속바지|속옷|팬티|브라|언더붑|야드|Y존|y존|업스커트|핫팬츠|비키니|시스루|망사|쩍벌|출렁|바운스|가슴털|아찔|섹시|은꼴|꼴릿|야하|야릇|"
-    r"착시|아슬|후방|묵직|탱탱|찰진|봉긋|풍만|검스|교복")
+_RISKY_RE = re.compile(   # 특정 신체 부위·노골적인 말만. 핫팬츠·섹시·시스루·비키니·의상 같은 말은 괜찮음 (2026-12-16 제프)
+    r"가슴|슴골|윗슴|슴부|골반|엉덩|엉밑|엉벅|애플힙|힙라인|뒤태|뒷태|허벅|벅지|하체|볼륨|꼭지|겨드|배꼽|맨살|속살|개미허리|허리라인|잘록|기립근|복근|"
+    r"노출|속바지|속옷|팬티|브라|언더붑|야드|Y존|y존|업스커트|쩍벌|출렁|바운스|가슴털|은꼴|꼴릿|후방|묵직|탱탱|찰진|봉긋|풍만|교복")
 # 원제에 있으면 살려 쓰는 상황 말
 _CONTEXT = ["콘서트", "직캠", "무대", "출근길", "퇴근길", "공항패션", "팬사인회", "팬미팅", "시구", "화보", "셀카", "인스타",
             "리허설", "응원", "시상식", "포토월", "라이브", "라방", "챌린지", "안무", "뮤직뱅크", "음악방송", "페스티벌", "워터밤", "대학 축제", "출국", "입국"]
@@ -252,6 +251,20 @@ def _names_in(title):
         if g and not (g == "있지" and "ITZY" in title):
             out = [g, out[0]]
     return out
+
+
+def clean_title(orig):
+    """걸리는 단어만 빼고 나머지는 살림. 예: '시구하는 하이키 휘서 개미허리 기립근' → '시구하는 하이키 휘서'.
+    빼고 나서 '떨리는'처럼 꾸밀 말이 없어진 말도 같이 뺌. 이름이 안 남으면 None"""
+    keep = []
+    for tok in orig.split():
+        if _RISKY_RE.search(_soft_norm(tok).replace("키스오브라이프", "키오프")):
+            while keep and not _names_in(keep[-1]) and not _is_np(keep[-1]):
+                keep.pop()
+            continue
+        keep.append(tok)
+    t = " ".join(keep).strip(" ,·-/&+")
+    return t if t and _names_in(t) else None
 
 
 def safe_title(orig, used_norm, recent_tpl=()):
@@ -941,7 +954,11 @@ def post_items(items, h, existing):
         recent = [p["tpl"] for p in sorted(rec["posted"].values(), key=lambda p: p.get("at", ""))[-8:] if p.get("tpl") is not None]
         if is_risky(orig):   # 2026-12-16: 몸매·노출 표현이 있으면 '이름 + 상황' 제목으로 새로 지음
             used_norm = {_norm(x) for x in existing} | {_norm(v.get("title")) for v in rec["posted"].values()}
-            title, tpl = safe_title(orig, used_norm, tuple(recent))
+            cleaned = clean_title(orig)   # 걸리는 단어만 빼 보고, 안 되면 '이름 + 상황'으로
+            if cleaned and _norm(cleaned) not in used_norm and not is_risky(cleaned):
+                title, tpl = varied_title(cleaned, tuple(recent))
+            else:
+                title, tpl = safe_title(orig, used_norm, tuple(recent))
             if title is None:
                 rec["skipped"][key] = {"title": orig, "why": "제목 순화 불가(이름을 못 찾음)"}
                 save(POSTED, rec)
