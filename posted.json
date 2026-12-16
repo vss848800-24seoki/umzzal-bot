@@ -17140,6 +17140,22 @@
       "orig": "옷 고르다 뒤돌아본 이나경",
       "tpl": null,
       "new": "spcc0b7e24cc31"
+    },
+    "popi-idol/14000": {
+      "id": null,
+      "title": "레드벨벳 조",
+      "nick": "뚜벅이",
+      "media": 4,
+      "at": "2026-12-16 16:34",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/27ffe943-1255-4578-97b7-fa20930da738_i15114293414.webp",
+        "https://popi.io/uploads/editor/2026/12/e47badde-96ca-43a1-a902-0e2c63d12d00_i15100119588.webp",
+        "https://popi.io/uploads/editor/2026/12/ab4ca64d-742c-418e-8cd9-ac3ca16497fd_i15187625709.webp",
+        "https://popi.io/uploads/editor/2026/12/69a0c765-dc81-44c2-9372-5f6878fa949d_i15117766885.webp"
+      ],
+      "orig": "레드벨벳 조",
+      "tpl": null,
+      "new": "spbbaa652274c2"
     }
   },
   "skipped": {
