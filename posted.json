@@ -17171,6 +17171,19 @@
       "orig": "ITZY 유나",
       "tpl": null,
       "new": "sp4f6082a5f8ae"
+    },
+    "popi-idol/13985": {
+      "id": null,
+      "title": "지수 거침없이 대놓고 얼빡샷",
+      "nick": "새벽세시라면",
+      "media": 1,
+      "at": "2026-12-16 18:34",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/8b0dd218-33a1-4aa4-9f91-985ee6be78b2_1000062224.webp"
+      ],
+      "orig": "지수 거침없이 대놓고 얼빡샷",
+      "tpl": null,
+      "new": "spc146ed4366f4"
     }
   },
   "skipped": {
@@ -21433,6 +21446,14 @@
     },
     "jjalarc/aca95951-12a0-45b7-8f79-d9713ff98aeb": {
       "title": "딱 달라붙는 옷에 섹시함이 두배",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/13987": {
+      "title": "신지 인별",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/13986": {
+      "title": "유재석이 담배 끊은법",
       "why": "누군지 확실하지 않음"
     }
   }
