@@ -213,6 +213,14 @@ _SAFE_TPL = ["{n} 근황", "{n} 비주얼", "{n} 분위기", "오늘자 {n}", "{
              "{n} 보셨나요?", "{n} 직찍", "{n} 순간 포착", "여전히 예쁜 {n}", "오늘의 {n}", "{n} 화제의 장면", "{n} 모음", "분위기 좋은 {n}"]
 _SAFE_CTX_TPL = ["{n} {c}", "{n} {c} 현장", "{n} {c} 모습", "오늘자 {n} {c}", "{n} {c} 비주얼", "{n} {c} 분위기"]
 _ROLE_WORDS = ("치어리더", "아나운서")
+# 멤버 이름만 있을 때 앞에 붙일 그룹 (헷갈리는 이름은 뺌: 지수·민지·유아·채영·조이·레이 등)
+_GROUP_OF = {g: ms.split() for g, ms in {
+    "블랙핑크": "로제 제니 리사", "트와이스": "나연 정연 모모 사나 지효 다현 쯔위", "레드벨벳": "아이린 슬기 웬디",
+    "아이브": "안유진 장원영 리즈 원영", "에스파": "카리나 윈터 지젤 닝닝", "르세라핌": "사쿠라 김채원 허윤진 카즈하 은채",
+    "있지": "예지 리아 류진 채령 유나", "ITZY": "", "엔믹스": "해원 오해원 릴리 설윤 규진", "아이들": "미연 민니 소연 우기 슈화",
+    "프로미스나인": "백지헌 이채영 이나경 송하영 박지원 노지선 지헌", "트리플에스": "김채연 정하연 공유빈 김유연 윤서연 김나경 서다현 곽연지",
+    "베이비몬스터": "아현 아사 루카 파리타", "하이키": "리이나 휘서 옐", "라잇썸": "초원 나영", "케플러": "김다연 김채현 최유진 샤오팅 히카루",
+    "스테이씨": "시은 아이사 세은", "키스오브라이프": "쥴리 나띠", "빌리": "츠키"}.items()}
 # 제목에서 이름으로만 살려 쓰는 말 (성인 판정은 judge가 ADULT·그룹으로 따로 함)
 _TITLE_NAMES = ["리이나", "휘서", "서이", "옐", "초원", "나영", "화연", "상아", "주현", "오해원", "배이", "지우", "정은지", "손나은", "박초롱",
                 "시은", "수민", "윤", "아사", "아현", "루카", "파리타", "낸시", "연우", "주이", "유나", "가을", "레이", "이서현",
@@ -238,7 +246,12 @@ def _names_in(title):
                 out.append(k2)
         elif k2 in known and k2 not in out:
             out.append(k2)
-    return out[:4]
+    out = out[:4]
+    if len(out) == 1:   # 멤버 이름만 있으면 '그룹 멤버'로
+        g = next((g for g, ms in _GROUP_OF.items() if out[0] in ms), None)
+        if g and not (g == "있지" and "ITZY" in title):
+            out = [g, out[0]]
+    return out
 
 
 def safe_title(orig, used_norm, recent_tpl=()):
@@ -254,7 +267,8 @@ def safe_title(orig, used_norm, recent_tpl=()):
         pools.append([(400 + i, f.format(n=n, a=act)) for i, f in enumerate(_SAFE_ACT_TPL)])
     if ctx:
         pools.append([(300 + i, f.format(n=n, c=ctx[0])) for i, f in enumerate(_SAFE_CTX_TPL)])
-    pools.append([(200 + i, f.format(n=n)) for i, f in enumerate(_SAFE_TPL)])
+    pools.append([(200, n)])   # 2026-12-16 제프: 그냥 '그룹 이름 + 멤버 이름'
+    pools.append([(201 + i, f.format(n=n)) for i, f in enumerate(_SAFE_TPL)])
     for pool in pools:
         free = [(i, t) for i, t in pool if _norm(t) not in used_norm]
         if free:
