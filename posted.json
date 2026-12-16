@@ -17231,6 +17231,19 @@
       "orig": "블랙핑크 제니",
       "tpl": null,
       "new": "spf2ba7a896124"
+    },
+    "jjalarc/ae7957f7-4959-4aed-ba85-26e557a70fc5": {
+      "id": null,
+      "title": "함께 챌린지하는 아이유와 원희",
+      "nick": "오징어땅콩",
+      "media": 1,
+      "at": "2026-12-17 00:06",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/60442102-8999-4c83-9f8c-d9866d7a02f8"
+      ],
+      "orig": "함께 챌린지하는 아이유와 원희",
+      "tpl": null,
+      "new": "spfd3563caa8e9"
     }
   },
   "skipped": {
@@ -21506,6 +21519,19 @@
     "popi-idol/13983": {
       "title": "레이턴시 유진",
       "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/ba51886c-3b07-4f31-847f-a93bcbeb8f14": {
+      "title": "두 무대 한 화면으로 보니 색다르네",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/92b4335e-2faf-471f-90a4-7df2097dc31b": {
+      "title": "브라가 다보이는데?",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/88d995e1-7122-4694-8b43-decaad61a289": {
+      "title": "아린",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
