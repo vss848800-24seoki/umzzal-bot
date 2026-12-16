@@ -17101,6 +17101,19 @@
       "orig": "반다나 탑 입고 무대 즐기는 백지헌",
       "tpl": null,
       "new": "spcbb50ae4e75c"
+    },
+    "jjalarc/b4f15a09-0477-4b19-8fe4-04544fc48e39": {
+      "id": null,
+      "title": "따뜻한 조명 속 고개 돌리는 아이유",
+      "nick": "겨울이불",
+      "media": 1,
+      "at": "2026-12-16 10:30",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/79a502b9-4a26-429b-98b2-089536a9c671"
+      ],
+      "orig": "따뜻한 조명 속 고개 돌리는 아이유",
+      "tpl": null,
+      "new": "sp7aa38e512cc9"
     }
   },
   "skipped": {
@@ -21356,6 +21369,14 @@
     "jjalarc/03caa869-f66a-46a2-8b4d-1bf10ca2f0f7": {
       "title": "줄무늬 재킷 입고 안무하는 이서",
       "why": "미성년 멤버 가능 '이서'"
+    },
+    "jjalarc/9283c481-41a1-4af9-902a-4523b80f9056": {
+      "title": "집중력과 시력테스트",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/aca95951-12a0-45b7-8f79-d9713ff98aeb": {
+      "title": "딱 달라붙는 옷에 섹시함이 두배",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
