@@ -17199,6 +17199,22 @@
       "orig": "나연이 핫했던 하체강조한 레드삭 의상",
       "tpl": null,
       "new": "spf33a2eeb5618"
+    },
+    "popi-idol/13969": {
+      "id": null,
+      "title": "르세라핌 홍은채",
+      "nick": "고등어구이",
+      "media": 4,
+      "at": "2026-12-16 23:21",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/0c21616c-d803-4ec2-be65-11e27d89bf30_604a1487ae95d7f72354.webp",
+        "https://popi.io/uploads/editor/2026/12/433ab5ac-f282-4c57-b14b-67d00e3f2012_604a1487ae95d7f72354.webp",
+        "https://popi.io/uploads/editor/2026/12/356b576c-98a9-49ec-8a0d-318180d7501e_604a1487ae95d7f72354.webp",
+        "https://popi.io/uploads/editor/2026/12/81a88d0c-5bbf-4400-8e22-afc86316f5e6_604a1487ae95d7f72354.webp"
+      ],
+      "orig": "르세라핌 홍은채",
+      "tpl": null,
+      "new": "spd48c6fbb6355"
     }
   },
   "skipped": {
@@ -21469,6 +21485,10 @@
     },
     "popi-idol/13986": {
       "title": "유재석이 담배 끊은법",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/13983": {
+      "title": "레이턴시 유진",
       "why": "누군지 확실하지 않음"
     }
   }
