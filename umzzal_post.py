@@ -30,7 +30,7 @@ PUBLIC = "https://nudetv-v2-backend.onrender.com/api/bulletin-board"
 CRED = os.path.expanduser("~/.config/jeff/nudetv_admin")
 ADMIN_NICK = "영상특파원 구미호"
 BOARD = "humor"
-PER_DAY = (15, 15)   # 2026-10-30 제프: 소재가 금방 떨어질까 봐 20~30 → 하루 15개 고정 (내일부터)
+PER_DAY = (8, 12)   # 2026-12-16 제프: 15개는 너무 티남 → 날마다 8~12개 랜덤 (다음 날짜 일정부터)
 MAX_PER_RUN = 4
 
 # 새 사이트(리뉴얼, 2026-11-03): 옛 사이트 게시는 그대로 두고 새 사이트에도 덧붙임. 열쇠는 환경변수 NUDE_NEW_KEY 또는 ~/.config/jeff/nude_new_key_umzzal.txt (내용 출력 금지)
