@@ -17426,6 +17426,25 @@
       "orig": "아이브 장원영 연습 전 외모체크",
       "tpl": null,
       "new": "sp70802c8a58e1"
+    },
+    "kkzz/10790": {
+      "id": null,
+      "title": "오늘자 부쉐론 포토콜 에스파 카리나",
+      "nick": "냉면사리",
+      "media": 7,
+      "at": "2026-12-18 02:31",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/18/F10919_105-%EC%97%90%EC%8A%A4%ED%8C%8C-%EC%B9%B4%EB%A6%AC%EB%82%98.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86119.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86120.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86121.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86122.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86123.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86124.mp4"
+      ],
+      "orig": "부쉐론 포토콜 에스파 카리나 움짤",
+      "tpl": 1,
+      "new": "spcfd3a1a38e77"
     }
   },
   "skipped": {
