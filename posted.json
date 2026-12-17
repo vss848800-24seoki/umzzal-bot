@@ -17302,6 +17302,37 @@
       "orig": "뒤태 탄탄한 케플러 김다연 움짤",
       "tpl": null,
       "new": "sp3262d93a452e"
+    },
+    "kkzz/10783": {
+      "id": null,
+      "title": "치어리더의 물 뿌리는 김해리",
+      "nick": "강아지발바닥",
+      "media": 6,
+      "at": "2026-12-17 10:31",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/17/F10912_118-%EA%B9%80%ED%95%B4%EB%A6%AC-%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86330.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86331.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86332.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86333.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86334.mp4"
+      ],
+      "orig": "물 뿌리는 김해리 치어리더 움짤",
+      "tpl": 7,
+      "new": "sp4db65de33b97"
+    },
+    "jjalarc/46578bbe-9dc0-46ba-970a-6f54f743788b": {
+      "id": null,
+      "title": "미연 화이트 착장에 브이까지, 이건 반칙이지",
+      "nick": "호두과자",
+      "media": 1,
+      "at": "2026-12-17 10:32",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/24de54a4-71e5-4868-8263-622fa263588c"
+      ],
+      "orig": "미연 화이트 착장에 브이까지, 이건 반칙이지",
+      "tpl": null,
+      "new": "sp7360f7d9b3d2"
     }
   },
   "skipped": {
@@ -21590,6 +21621,14 @@
       "title": "아린",
       "why": "움짤·사진 없음",
       "webm": true
+    },
+    "jjalarc/03b384ec-bdd5-4b58-88b7-83082ddc0dbd": {
+      "title": "엄지척으로 인사하는 원희",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/7aabc711-9790-4d4b-944e-649c8edee0ca": {
+      "title": "노란 조명 아래 발차기하는 이서 섹시하네",
+      "why": "미성년 멤버 가능 '이서'"
     }
   }
 }
