@@ -17581,6 +17581,19 @@
       "orig": "전소미 크롭탑 허리라인",
       "tpl": null,
       "new": "sp6d7be6cafc50"
+    },
+    "zzalbox/9be5380d-57d9-4ffe-9a2f-bffc65d94fd6": {
+      "id": null,
+      "title": "블랙핑크 제니 회색 나시",
+      "nick": "파랑새",
+      "media": 1,
+      "at": "2026-12-18 23:37",
+      "urls": [
+        "https://cdn.zzalbox.com/e181f387-20e5-4742-91d2-eee2c196e693.mp4"
+      ],
+      "orig": "블랙핑크 제니 회색 나시 봉긋 가슴",
+      "tpl": null,
+      "new": "spa6f3db2ab1c5"
     }
   },
   "skipped": {
@@ -21959,6 +21972,10 @@
       "title": "부쉐론 포토콜 에스파 카리나 움짤",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "zzalbox/a9b829dc-6163-4aa4-9598-e2f45b56dbbb": {
+      "title": "시그니처 지지원 오피스룩 흰셔츠 묵직 가슴 출렁",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
