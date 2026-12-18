@@ -17565,6 +17565,22 @@
       "orig": "레드벨벳 아이린 오피스룩 안경 미모",
       "tpl": null,
       "new": "spf01fd6ba60bb"
+    },
+    "zzalbox/cc5f7ed1-cc39-4a83-97f7-dfeaa40f558a": {
+      "id": null,
+      "title": "전소미 크롭탑",
+      "nick": "들기름막국수",
+      "media": 4,
+      "at": "2026-12-18 14:50",
+      "urls": [
+        "https://cdn.zzalbox.com/736372e0-f5fc-4dfb-abe5-39b45cab6d80.mp4",
+        "https://cdn.zzalbox.com/71a673af-840b-4785-8115-5034dfc23f56.mp4",
+        "https://cdn.zzalbox.com/d6412feb-b5d0-4185-89b8-4c1ebaf5c75a.mp4",
+        "https://cdn.zzalbox.com/ddf863a4-434b-4c8a-9795-1736549e5add.mp4"
+      ],
+      "orig": "전소미 크롭탑 허리라인",
+      "tpl": null,
+      "new": "sp6d7be6cafc50"
     }
   },
   "skipped": {
