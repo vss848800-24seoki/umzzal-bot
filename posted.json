@@ -17594,6 +17594,19 @@
       "orig": "블랙핑크 제니 회색 나시 봉긋 가슴",
       "tpl": null,
       "new": "spa6f3db2ab1c5"
+    },
+    "zzalbox/8aba7724-bb7c-40f1-9bde-1b7a408358dc": {
+      "id": null,
+      "title": "싸인해주는 안야 테일러 조이 패션",
+      "nick": "따뜻한아메",
+      "media": 1,
+      "at": "2026-12-19 00:07",
+      "urls": [
+        "https://cdn.zzalbox.com/67299e06-b811-4df1-9076-f29b661ecd37.mp4"
+      ],
+      "orig": "싸인해주는 안야 테일러 조이 언더붑 패션",
+      "tpl": null,
+      "new": "sp41fca04397d4"
     }
   },
   "skipped": {
@@ -21976,6 +21989,10 @@
     "zzalbox/a9b829dc-6163-4aa4-9598-e2f45b56dbbb": {
       "title": "시그니처 지지원 오피스룩 흰셔츠 묵직 가슴 출렁",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/985e2aed-93c7-46fe-a357-fc1a5fefd81f": {
+      "title": "아이브 이서 뮤직뱅크 일본 공연 숙인 가슴골",
+      "why": "미성년 멤버 가능 '이서'"
     }
   }
 }
