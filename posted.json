@@ -17719,6 +17719,21 @@
       "orig": "엔믹스 지우 단발 머리 오프숄더 숙인 가슴골",
       "tpl": null,
       "new": "spd3f6ecda3eaf"
+    },
+    "zzalbox/d09ced9a-3acc-45af-b6d9-486393249578": {
+      "id": null,
+      "title": "엔믹스 지우 분위기",
+      "nick": "비오는날파전",
+      "media": 3,
+      "at": "2026-12-19 21:09",
+      "urls": [
+        "https://cdn.zzalbox.com/4b7b2098-7687-41b2-b001-e957ea6773e3.mp4",
+        "https://cdn.zzalbox.com/5d5912cd-f76c-4a42-a13b-208f60881410.mp4",
+        "https://cdn.zzalbox.com/3429df63-e0bc-4350-992d-104e6de3fcb3.mp4"
+      ],
+      "orig": "엔믹스 지우 단발머리 오프숄더 깊게 숙인 가슴골",
+      "tpl": 203,
+      "new": "spe0bc0509cf86"
     }
   },
   "skipped": {
