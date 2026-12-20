@@ -791,12 +791,17 @@ def public_titles():
 
 
 def new_site_titles():
-    """황소티비 후방주의 목록의 최근 글 제목 (옛 사이트를 안 쓸 때 같은 제목 확인용)"""
-    try:
-        r = requests.get(NEW_SITE + "/api/posts", params={"board": NEW_BOARD, "limit": 200}, headers={"User-Agent": UA}, timeout=60)
-        return {p.get("title", "").strip() for p in (r.json().get("글") or [])}
-    except Exception:
-        return set()
+    """황소티비 후방주의 최근 글 제목 (같은 제목 확인용). 2026-12-20: 공개 목록이 로그인 필요(401)로 바뀌어 어드민 목록(열쇠)으로 읽음"""
+    for path, hdr in (("/api/admin/posts", {"Authorization": "Bearer " + (_new_key() or "")}), ("/api/posts", {})):
+        try:
+            r = requests.get(NEW_SITE + path, params={"board": NEW_BOARD, "limit": 200}, headers=dict({"User-Agent": UA}, **hdr), timeout=60)
+            if r.status_code == 200:
+                t = {p.get("title", "").strip() for p in (r.json().get("글") or [])}
+                if t:
+                    return t
+        except Exception:
+            pass
+    return set()
 
 
 def pick_nick(rec):
