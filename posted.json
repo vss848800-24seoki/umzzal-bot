@@ -17909,6 +17909,26 @@
       "orig": "가요대축제 씨스타19 마보이 권은비 움짤",
       "tpl": 3,
       "new": "sp849041abf13e"
+    },
+    "kkzz/10800": {
+      "id": null,
+      "title": "트리플에스 공유빈",
+      "nick": "치킨은반반",
+      "media": 8,
+      "at": "2026-12-21 04:17",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/21/F10929_118-%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%97%90%EC%8A%A4-%EA%B3%B5%EC%9C%A0%EB%B9%88.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86429.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86430.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86431.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86432.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86433.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86434.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86435.mp4"
+      ],
+      "orig": "청바지 뒤태 트리플에스 공유빈 움짤",
+      "tpl": null,
+      "new": "sp7575f88d4c39"
     }
   },
   "skipped": {
@@ -22345,6 +22365,10 @@
     },
     "zzalbox/8bf99898-4e66-46de-8cde-0d45c2696347": {
       "title": "묵직한 셔츠 핏 지지원 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10801": {
+      "title": "맨살 허벅지 올데이 프로젝트 영서 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
