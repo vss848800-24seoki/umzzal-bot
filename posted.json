@@ -17859,6 +17859,24 @@
       "orig": "ARTMS 아르테미스 희진 땡땡이 홀터넥 원피스 가슴골",
       "tpl": null,
       "new": "sp262caf66c902"
+    },
+    "zzalbox/3ec40d70-b268-4679-aec8-422ee379a512": {
+      "id": null,
+      "title": "ITZY 있지 유나",
+      "nick": "찹쌀떡",
+      "media": 6,
+      "at": "2026-12-20 21:46",
+      "urls": [
+        "https://cdn.zzalbox.com/b9b8be0e-8d62-4bf2-ac04-312502dca461.mp4",
+        "https://cdn.zzalbox.com/5a90d337-aaba-4529-b90b-d5594d82d7e1.mp4",
+        "https://cdn.zzalbox.com/57973152-8d9d-4bd2-8694-0920e77b8233.mp4",
+        "https://cdn.zzalbox.com/5b00f098-8556-4dcd-8726-90797da3c19e.mp4",
+        "https://cdn.zzalbox.com/e7ef0958-499d-4745-9795-fe7d7527315c.mp4",
+        "https://cdn.zzalbox.com/7fb85210-d8f2-4976-a68d-9c7736d526f0.mp4"
+      ],
+      "orig": "ITZY 있지 유나 기립근",
+      "tpl": null,
+      "new": "sp46668af4ab8f"
     }
   },
   "skipped": {
