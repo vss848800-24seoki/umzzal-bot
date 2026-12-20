@@ -17890,6 +17890,25 @@
       "orig": "피프티 피프티 아테나 방심한 숙인 가슴골",
       "tpl": null,
       "new": "spe9c210fe81de"
+    },
+    "kkzz/10802": {
+      "id": null,
+      "title": "가요대축제 씨스타19 마보이 권은비 ㄷㄷ",
+      "nick": "바나나킥",
+      "media": 7,
+      "at": "2026-12-21 03:02",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/21/F10931_119-%EA%B6%8C%EC%9D%80%EB%B9%84.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86436.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86437.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86438.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86439.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86440.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86441.mp4"
+      ],
+      "orig": "가요대축제 씨스타19 마보이 권은비 움짤",
+      "tpl": 3,
+      "new": "sp849041abf13e"
     }
   },
   "skipped": {
