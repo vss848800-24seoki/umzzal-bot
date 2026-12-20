@@ -17877,6 +17877,19 @@
       "orig": "ITZY 있지 유나 기립근",
       "tpl": null,
       "new": "sp46668af4ab8f"
+    },
+    "zzalbox/dfc41c42-7253-40c9-89c8-76b2bd026537": {
+      "id": null,
+      "title": "피프티 피프티 아테나",
+      "nick": "파랑새",
+      "media": 1,
+      "at": "2026-12-20 23:46",
+      "urls": [
+        "https://cdn.zzalbox.com/fda079cc-e24b-4916-8502-bb195874116f.mp4"
+      ],
+      "orig": "피프티 피프티 아테나 방심한 숙인 가슴골",
+      "tpl": null,
+      "new": "spe9c210fe81de"
     }
   },
   "skipped": {
