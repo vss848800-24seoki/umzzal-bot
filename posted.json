@@ -17947,6 +17947,20 @@
       "orig": "시선이 가는 유아유 지유 움짤",
       "tpl": 6,
       "new": "sp699fda9cef90"
+    },
+    "zzalbox/a89c1c78-e7e5-4eab-b1b1-cd2c8152de70": {
+      "id": null,
+      "title": "아이브 장원영 블랙캣 레오파드 시스루 끈나시",
+      "nick": "솜사탕",
+      "media": 2,
+      "at": "2026-12-21 11:48",
+      "urls": [
+        "https://cdn.zzalbox.com/4ba90625-bd00-4142-893b-c002045cf8d1.mp4",
+        "https://cdn.zzalbox.com/05db0233-0aec-4a99-b0ac-850589205cda.mp4"
+      ],
+      "orig": "아이브 장원영 블랙캣 레오파드 시스루 끈나시",
+      "tpl": null,
+      "new": "sp705f07ff9e83"
     }
   },
   "skipped": {
@@ -22388,6 +22402,21 @@
     "kkzz/10801": {
       "title": "맨살 허벅지 올데이 프로젝트 영서 움짤",
       "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/f251867a-9c36-4e3e-a462-28b10ae655dc": {
+      "title": "시선이 가는 유아유 지유 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/3f4a567f-c899-4ff4-9013-0aab08723362": {
+      "title": "청바지 뒤태 트리플에스 공유빈 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "zzalbox/b8195154-2349-44bb-a23a-6ee51082372c": {
+      "title": "가요대축제 씨스타19 마보이 권은비 움짤",
+      "why": "이미 올린 제목",
+      "webm": true
     }
   }
 }
