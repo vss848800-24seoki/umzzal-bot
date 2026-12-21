@@ -17961,6 +17961,24 @@
       "orig": "아이브 장원영 블랙캣 레오파드 시스루 끈나시",
       "tpl": null,
       "new": "sp705f07ff9e83"
+    },
+    "zzalbox/95dfe182-af73-4e74-b1b5-ce73c8749ed0": {
+      "id": null,
+      "title": "권은비의 가요대축제 씨스타19 마보이",
+      "nick": "ssoyoung",
+      "media": 6,
+      "at": "2026-12-21 17:19",
+      "urls": [
+        "https://cdn.zzalbox.com/ef15dd8e-fbc3-4c34-88ba-e16257c4e7ae.mp4",
+        "https://cdn.zzalbox.com/ccab601f-7351-4018-b95c-eae1c0bcf2ab.mp4",
+        "https://cdn.zzalbox.com/7942e906-08f3-48cb-8901-9afa949a0f67.mp4",
+        "https://cdn.zzalbox.com/dd82f3dd-20a7-44d7-ba6f-f88a282c8efc.mp4",
+        "https://cdn.zzalbox.com/cf0552ab-fd3b-4c78-82d5-86ab30716d40.mp4",
+        "https://cdn.zzalbox.com/1dd8ea81-8068-41f9-b15d-747c12074041.mp4"
+      ],
+      "orig": "가요대축제 씨스타19 마보이 권은비 가슴골 움짤",
+      "tpl": 7,
+      "new": "sp6e2c17ce9142"
     }
   },
   "skipped": {
