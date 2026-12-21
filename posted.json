@@ -17979,6 +17979,36 @@
       "orig": "가요대축제 씨스타19 마보이 권은비 가슴골 움짤",
       "tpl": 7,
       "new": "sp6e2c17ce9142"
+    },
+    "zzalbox/053f8671-da59-4d9c-bfb6-40ad55de7525": {
+      "id": null,
+      "title": "지유, 시선이 유아유",
+      "nick": "월요병말기",
+      "media": 5,
+      "at": "2026-12-21 18:50",
+      "urls": [
+        "https://cdn.zzalbox.com/eb7f0369-9b33-4600-8853-fbc0a9527126.mp4",
+        "https://cdn.zzalbox.com/eb5430be-f795-457d-a846-83c10fda64f2.mp4",
+        "https://cdn.zzalbox.com/c1a701da-b9ee-4a47-aa98-3244f5075705.mp4",
+        "https://cdn.zzalbox.com/f8f84358-8f77-4788-8343-7ccfb0f0689f.mp4",
+        "https://cdn.zzalbox.com/477646b1-a2a6-4d16-9e4e-d8ac00695285.mp4"
+      ],
+      "orig": "시선이 가는 가슴골 유아유 지유 움짤",
+      "tpl": 8,
+      "new": "sp90b4fec501bf"
+    },
+    "jjalarc/a71e85e1-092a-4a94-9802-d3b3aa4ac386": {
+      "id": null,
+      "title": "카메라 가까이서 고개 갸웃하는 사쿠라",
+      "nick": "곰돌이",
+      "media": 1,
+      "at": "2026-12-21 18:50",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/05e5efa5-d9e2-4df6-8eee-6ec0983058c4"
+      ],
+      "orig": "카메라 가까이서 고개 갸웃하는 사쿠라",
+      "tpl": null,
+      "new": "spfddee69eb863"
     }
   },
   "skipped": {
@@ -22435,6 +22465,18 @@
       "title": "가요대축제 씨스타19 마보이 권은비 움짤",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "zzalbox/65bd1bb6-ed01-44e8-8d88-758e8ecc1fa3": {
+      "title": "맨살 허벅지 올데이 프로젝트 영서 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "zzalbox/09dec500-3f4e-48a7-be67-13bfb3563e2a": {
+      "title": "아이브 이서 연습실 시스루 헐렁티 흰브라 봉긋 가슴",
+      "why": "미성년 멤버 가능 '이서'"
+    },
+    "zzalbox/fa9f1b3a-d99a-47d9-9bf7-2d44fa6c9f75": {
+      "title": "시그니처 지지원 가슴 아래가 땀에 젖은 파란 밀착 원피스 묵직한 출렁",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
