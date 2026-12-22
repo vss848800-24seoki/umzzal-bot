@@ -18217,6 +18217,20 @@
       "orig": "등산하는 손문선 아나운서 가슴골 레깅스",
       "tpl": 200,
       "new": "spb221447eb4d7"
+    },
+    "zzalbox/570f67e4-010e-4ed2-9f9d-5b96a7efa7f6": {
+      "id": null,
+      "title": "트리플에스 서다현 레이스 밀착 나시",
+      "nick": "단무지추가",
+      "media": 2,
+      "at": "2026-12-23 01:08",
+      "urls": [
+        "https://cdn.zzalbox.com/9795dc70-f625-431e-8307-03ae64e6088c.mp4",
+        "https://cdn.zzalbox.com/fca26acf-f72c-4da5-98fc-5c8ee95d0fa6.mp4"
+      ],
+      "orig": "트리플에스 서다현 레이스 밀착 나시 겨드랑이",
+      "tpl": null,
+      "new": "sp3cccbf32c355"
     }
   },
   "skipped": {
