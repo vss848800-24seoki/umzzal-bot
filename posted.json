@@ -18477,6 +18477,19 @@
       "orig": "검은 무대 의상으로 안무하는 이채영",
       "tpl": null,
       "new": "sp990f4b2eed0a"
+    },
+    "jjalarc/96bbe1fe-54e6-49fc-8955-2cdb08d66d27": {
+      "id": null,
+      "title": "장카설 중 설윤 푸른 드레스로 한껏 뽐내기",
+      "nick": "감자칩봉지",
+      "media": 1,
+      "at": "2026-12-24 14:50",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/fe0cde9c-4d61-462c-b8d5-3ca8dc8c483c"
+      ],
+      "orig": "장카설 중 설윤 푸른 드레스로 한껏 뽐내기",
+      "tpl": null,
+      "new": "sp6d449a9a8e5b"
     }
   },
   "skipped": {
@@ -23009,6 +23022,10 @@
     },
     "jjalarc/9599a4c1-7d1c-427b-a2e8-6f9db4940289": {
       "title": "웃으며 안무 살리는 무대 모음",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/33500d7f-c8ba-4481-a265-0552193f3013": {
+      "title": "화이트 홀터넥 의상으로 쇼케이스 안무를 선보이는 승비",
       "why": "누군지 확실하지 않음"
     }
   }
