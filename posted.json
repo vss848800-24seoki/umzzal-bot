@@ -18505,6 +18505,26 @@
       "orig": "이세희 각선미",
       "tpl": null,
       "new": "spb025b454f3f3"
+    },
+    "popi-idol/14055": {
+      "id": null,
+      "title": "엔믹스 규진 261218 KBS 가요대축제",
+      "nick": "백수탈출",
+      "media": 8,
+      "at": "2026-12-24 17:37",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/adbde52d-3d72-44a2-88bf-ce633ec62bf7_001.webp",
+        "https://popi.io/uploads/editor/2026/12/8383a200-42ad-4916-b5ec-6607f3647c11_002.webp",
+        "https://popi.io/uploads/editor/2026/12/f90db1cb-7847-435d-8915-ae40e9b07041_003.webp",
+        "https://popi.io/uploads/editor/2026/12/3e71188c-6710-4423-9dc3-d1dc915ccfef_004.webp",
+        "https://popi.io/uploads/editor/2026/12/3532f5a1-bd39-47c5-979d-379b6f071871_005.webp",
+        "https://popi.io/uploads/editor/2026/12/c1a8696fc9dc174553cb4fbe7b0f631a.mp4",
+        "https://popi.io/uploads/editor/2026/12/1133d9b0963063f5aba81edf691602c7.mp4",
+        "https://popi.io/uploads/editor/2026/12/3ae7f09811ece0290d80dbdb964915ff.mp4"
+      ],
+      "orig": "엔믹스 규진 261218 KBS 가요대축제",
+      "tpl": null,
+      "new": "sp9d2412b70fa3"
     }
   },
   "skipped": {
@@ -23049,6 +23069,10 @@
     },
     "popi-idol/14085": {
       "title": "한효주내가 싸울때 야라고 하지 말랬지",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14069": {
+      "title": "나이에 민감한 여배우 박은빈",
       "why": "누군지 확실하지 않음"
     }
   }
