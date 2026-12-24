@@ -18490,6 +18490,21 @@
       "orig": "장카설 중 설윤 푸른 드레스로 한껏 뽐내기",
       "tpl": null,
       "new": "sp6d449a9a8e5b"
+    },
+    "popi-idol/14084": {
+      "id": null,
+      "title": "이세희 각선미",
+      "nick": "알람끄는사람",
+      "media": 3,
+      "at": "2026-12-24 16:06",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/1173d7f9-8f4f-487b-befb-51c8b69c6be6_1000079339.webp",
+        "https://popi.io/uploads/editor/2026/12/23861c3d-9b52-4a58-a0c6-731c3968c828_1000079340.webp",
+        "https://popi.io/uploads/editor/2026/12/533a0265-02d3-4452-ba1a-5ee67927265c_1000079341.webp"
+      ],
+      "orig": "이세희 각선미",
+      "tpl": null,
+      "new": "spb025b454f3f3"
     }
   },
   "skipped": {
@@ -23026,6 +23041,14 @@
     },
     "jjalarc/33500d7f-c8ba-4481-a265-0552193f3013": {
       "title": "화이트 홀터넥 의상으로 쇼케이스 안무를 선보이는 승비",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/9647b750-267a-43ba-9a8f-e5c1181e8342": {
+      "title": "양팔 들고 웃는 민주",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14085": {
+      "title": "한효주내가 싸울때 야라고 하지 말랬지",
       "why": "누군지 확실하지 않음"
     }
   }
