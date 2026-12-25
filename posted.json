@@ -18737,6 +18737,24 @@
       "orig": "아이브 장원영 261224 SBS 가요대전",
       "tpl": null,
       "new": "sp7267bfed6a4e"
+    },
+    "kkzz/10817": {
+      "id": null,
+      "title": "트와이스 나연 근황",
+      "nick": "소금빵",
+      "media": 6,
+      "at": "2026-12-26 01:34",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/26/F10946_128-%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%97%B0.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86622.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86623.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86624.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86625.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86626.mp4"
+      ],
+      "orig": "찰진 허벅지 트와이스 나연 움짤",
+      "tpl": 201,
+      "new": "sp34f90c4c2f59"
     }
   },
   "skipped": {
@@ -23381,6 +23399,10 @@
       "title": "아이브 리즈",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "kkzz/10818": {
+      "title": "쇼트트랙 배우는 레깅스 핏 연우 움짤",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
