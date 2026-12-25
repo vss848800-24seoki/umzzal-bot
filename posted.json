@@ -18629,6 +18629,22 @@
       "orig": "가요대축제 미스터 무대에서 곱슬머리로 변신한 백지헌",
       "tpl": null,
       "new": "spc3504069ed12"
+    },
+    "popi-idol/13958": {
+      "id": null,
+      "title": "블랙핑크 리사",
+      "nick": "단무지추가",
+      "media": 4,
+      "at": "2026-12-25 14:01",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/30398db2-7d6e-4a2a-82c6-5ae45ea01c7a_202509172159777931_6.webp",
+        "https://popi.io/uploads/editor/2026/12/ebdcb55d-3806-404a-ae30-7090fbd05455_202509172159778530_6.webp",
+        "https://popi.io/uploads/editor/2026/12/a00f7df5-fd4b-42df-be90-8fcae0530893_IMG_6594.webp",
+        "https://popi.io/uploads/editor/2026/12/383aee11-8fd5-4214-9c74-a20896a0f475_IMG_6595.webp"
+      ],
+      "orig": "블랙핑크 리사",
+      "tpl": null,
+      "new": "sp9e17f910a6f0"
     }
   },
   "skipped": {
@@ -23185,6 +23201,38 @@
     },
     "kkzz/10811": {
       "title": "크로스백 정유미 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/9c44c59f-d1de-49e6-95c2-6845dbc44016": {
+      "title": "노란 티셔츠에 회색 트레이닝 팬츠를 매치한 레이",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/73f6b565-489b-43e2-b40a-24869bab9ca7": {
+      "title": "앞지퍼 블랙 티셔츠를 입은 아현의 네 장면",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/6be9d6cd-4e93-49c5-bd81-d67991f853e5": {
+      "title": "물을 머금은 이수민의 키스 장면",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/c4119f88-e2ca-4da9-9538-1faf5ddbe365": {
+      "title": "강민경이 롱부츠에 매치한 가죽 쇼츠",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/511e8b5c-e8d4-4f76-b897-b1a3521863c5": {
+      "title": "유나의 간식 시간, 오늘은 누가바",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14094": {
+      "title": "복장 그대로 게임하러가는 배우 이시아",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14093": {
+      "title": "2026 APAN 스타어워즈 대상 소지섭",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14016": {
+      "title": "한효주 SNS",
       "why": "누군지 확실하지 않음"
     }
   }
