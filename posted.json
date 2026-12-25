@@ -18659,6 +18659,20 @@
       "orig": "레드벨벳-조이",
       "tpl": null,
       "new": "sp682fbbcff535"
+    },
+    "etoland/9688060": {
+      "id": null,
+      "title": "윤아 소녀시대 저스트메이크업2",
+      "nick": "늦잠전문가",
+      "media": 2,
+      "at": "2026-12-25 15:17",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/68a9734d-1e62-462d-9eaf-40d0014380f1_limyoona__official__.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/833dc07c-fbd0-440b-a896-ba3036af7c15_limyoona__official__.jpg"
+      ],
+      "orig": "윤아 소녀시대 저스트메이크업2",
+      "tpl": null,
+      "new": "sp9c146a026f33"
     }
   },
   "skipped": {
@@ -23261,6 +23275,14 @@
       "title": "에스파-카리나",
       "why": "움짤·사진 없음",
       "webm": true
+    },
+    "popi-idol/14095": {
+      "title": "설인아 인스타",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9688067": {
+      "title": "김지은 인별",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
