@@ -18673,6 +18673,22 @@
       "orig": "윤아 소녀시대 저스트메이크업2",
       "tpl": null,
       "new": "sp9c146a026f33"
+    },
+    "etoland/9688311": {
+      "id": null,
+      "title": "[트리플에스] 김채연",
+      "nick": "빨간우산",
+      "media": 4,
+      "at": "2026-12-25 17:32",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/d6f647a9-bc3d-410a-9619-4ea088c61db1_c01.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/1cbcf583-670d-4c3d-9ac9-7e30c5c4a175_c02.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/2051618c-1807-4073-a597-37af085a9996_c03.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/860abc39-af37-41ab-8b27-6de1907e7aeb_c04.jpg"
+      ],
+      "orig": "[트리플에스] 김채연",
+      "tpl": null,
+      "new": "sp922b03fb5d29"
     }
   },
   "skipped": {
@@ -23283,6 +23299,18 @@
     "etoland/9688067": {
       "title": "김지은 인별",
       "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14096": {
+      "title": "은하 오프숄더 니트",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9688313": {
+      "title": "하츠투하츠  2an",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
+    },
+    "etoland/9688312": {
+      "title": "[하츠투하츠] 이안",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
     }
   }
 }
