@@ -18645,6 +18645,20 @@
       "orig": "블랙핑크 리사",
       "tpl": null,
       "new": "sp9e17f910a6f0"
+    },
+    "etoland/9688011": {
+      "id": null,
+      "title": "레드벨벳-조이",
+      "nick": "꿀벌",
+      "media": 2,
+      "at": "2026-12-25 15:02",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/3df33b11-d97e-4408-bc8e-6707e7283208_1798090223.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1225/bf9806fe-dc42-42cf-9197-95211dc20063_1798090224.jpg"
+      ],
+      "orig": "레드벨벳-조이",
+      "tpl": null,
+      "new": "sp682fbbcff535"
     }
   },
   "skipped": {
@@ -23234,6 +23248,19 @@
     "popi-idol/14016": {
       "title": "한효주 SNS",
       "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/13957": {
+      "title": "이시아 영혼까지 끌어 모은 비키니",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/13956": {
+      "title": "박은비 오피스룩",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9688014": {
+      "title": "에스파-카리나",
+      "why": "움짤·사진 없음",
+      "webm": true
     }
   }
 }
