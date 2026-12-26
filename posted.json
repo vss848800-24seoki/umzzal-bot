@@ -18825,6 +18825,35 @@
       "orig": "KBS 가요대축제 규진 무대, 여덟 장면 모아 보기",
       "tpl": null,
       "new": "sp2949cb08c378"
+    },
+    "popi-idol/14111": {
+      "id": null,
+      "title": "아이들 민니 SNS",
+      "nick": "택배기다리는중",
+      "media": 17,
+      "at": "2026-12-26 21:54",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/735014eb-8036-4e9c-bb52-979b9c0b83a7_001.webp",
+        "https://popi.io/uploads/editor/2026/12/c87ae919-f035-45c3-b667-15be9cb4baa9_002.webp",
+        "https://popi.io/uploads/editor/2026/12/3489d47d-6244-41e7-81c1-9cb5cb7bc351_003.webp",
+        "https://popi.io/uploads/editor/2026/12/0bcecd47-0bb7-4fb5-93a4-7cd439177880_004.webp",
+        "https://popi.io/uploads/editor/2026/12/ebbd6516-3814-4bfc-80d5-30ed867b1202_005.webp",
+        "https://popi.io/uploads/editor/2026/12/40e77027-914a-456c-8a8d-84f2f359d418_006.webp",
+        "https://popi.io/uploads/editor/2026/12/636f04fd-e4c8-4241-8855-af9bab7d4966_007.webp",
+        "https://popi.io/uploads/editor/2026/12/e5666bab-6cfa-44b0-a43c-2adf8da796ac_008.webp",
+        "https://popi.io/uploads/editor/2026/12/81dbde8c-4e58-40f9-ae5e-291f15d557b2_009.webp",
+        "https://popi.io/uploads/editor/2026/12/8666c1de-0267-4e82-a470-fbefb0547c60_010.webp",
+        "https://popi.io/uploads/editor/2026/12/6c37316b-75d1-478d-ab67-ff727628b650_011.webp",
+        "https://popi.io/uploads/editor/2026/12/092cbf88-3b8d-44cf-9a2e-12c4d1e5047c_012.webp",
+        "https://popi.io/uploads/editor/2026/12/e1b595f7-a16c-4103-83f8-2a5470254e24_013.webp",
+        "https://popi.io/uploads/editor/2026/12/8d5173fd-b6c7-49cc-8b15-aebc2b0357fd_014.webp",
+        "https://popi.io/uploads/editor/2026/12/f04ced55-0246-4632-85c7-71ffcd6c1cfb_015.webp",
+        "https://popi.io/uploads/editor/2026/12/74ae4d7b-0ab3-456a-ba13-ec080dc8dbdd_016.webp",
+        "https://popi.io/uploads/editor/2026/12/fb277fdf-2243-4bb7-9b35-f388515f7040_017.webp"
+      ],
+      "orig": "아이들 민니 SNS",
+      "tpl": null,
+      "new": "spa64373cdd1f3"
     }
   },
   "skipped": {
