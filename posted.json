@@ -18873,6 +18873,19 @@
       "orig": "박세완 각선미",
       "tpl": null,
       "new": "sp9eb5fcae23a2"
+    },
+    "jjalarc/a20fa6b5-9d4a-482e-ac5b-cdee05c2f135": {
+      "id": null,
+      "title": "전시회에서 그림을 살펴보는 카리나",
+      "nick": "로또1등",
+      "media": 1,
+      "at": "2026-12-27 00:55",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/6ad2a7fc-1461-44d4-853f-c4e1ff525206"
+      ],
+      "orig": "전시회에서 그림을 살펴보는 카리나",
+      "tpl": null,
+      "new": "spb55a245d1639"
     }
   },
   "skipped": {
@@ -23536,6 +23549,14 @@
     },
     "jjalarc/8b49a3f2-8d87-43ab-99ba-ed2eba7032fb": {
       "title": "문 옆에서 방 이야기를 나누는 리센느 메이",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/4fb430c1-ff01-4da5-b660-549d30efe2de": {
+      "title": "단체 안무 속에서도 눈에 띄는 아현",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/e66e6020-7d3f-4046-b229-02b2dd874e01": {
+      "title": "스물셋 유진의 한 장면",
       "why": "누군지 확실하지 않음"
     }
   }
