@@ -18854,6 +18854,25 @@
       "orig": "아이들 민니 SNS",
       "tpl": null,
       "new": "spa64373cdd1f3"
+    },
+    "popi-idol/14110": {
+      "id": null,
+      "title": "박세완 각선미",
+      "nick": "뚜벅이",
+      "media": 7,
+      "at": "2026-12-26 22:09",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/e33dd29d-793c-405f-ba91-3f6dccd03926_1000126170.webp",
+        "https://popi.io/uploads/editor/2026/12/d2bafaf3-eb26-47fb-b315-7f986d210c1e_1000126171.webp",
+        "https://popi.io/uploads/editor/2026/12/25aef378-33ee-4c5d-b3b5-c8d7c8ddd9e6_1000126172.webp",
+        "https://popi.io/uploads/editor/2026/12/b0998a5b-d267-49c9-8185-84f7ec5fd517_1000126173.webp",
+        "https://popi.io/uploads/editor/2026/12/e8ccd727-f167-4a86-a2a0-1c487adc75b9_1000126174.webp",
+        "https://popi.io/uploads/editor/2026/12/0274931b-2857-4341-ac4f-940348ebd631_1000126175.webp",
+        "https://popi.io/uploads/editor/2026/12/fe680c40-3895-4205-bc0d-cdf864ef1b5c_1000126176.webp"
+      ],
+      "orig": "박세완 각선미",
+      "tpl": null,
+      "new": "sp9eb5fcae23a2"
     }
   },
   "skipped": {
