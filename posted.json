@@ -18886,6 +18886,38 @@
       "orig": "전시회에서 그림을 살펴보는 카리나",
       "tpl": null,
       "new": "spb55a245d1639"
+    },
+    "kkzz/10822": {
+      "id": null,
+      "title": "[오마이걸 유빈] 탄력",
+      "nick": "부산갈매기",
+      "media": 7,
+      "at": "2026-12-27 07:11",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/27/F10951_117-%EC%98%A4%EB%A7%88%EC%9D%B4%EA%B1%B8-%EC%9C%A0%EB%B9%88.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86498.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86499.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86500.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86501.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86502.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86503.mp4"
+      ],
+      "orig": "맨살 하체 탄력 오마이걸 유빈 움짤",
+      "tpl": 9,
+      "new": "sp411e7d4ccf7a"
+    },
+    "jjalarc/9049a25a-acfb-443c-a903-ea24da48c7a3": {
+      "id": null,
+      "title": "분홍 리본 드레스 차림으로 셀카 찍는 카리나",
+      "nick": "무지개떡",
+      "media": 1,
+      "at": "2026-12-27 07:11",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/0576fa4a-9448-4a93-aad2-a8708060dc54"
+      ],
+      "orig": "분홍 리본 드레스 차림으로 셀카 찍는 카리나",
+      "tpl": null,
+      "new": "spd823514434ae"
     }
   },
   "skipped": {
