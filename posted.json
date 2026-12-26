@@ -18799,6 +18799,19 @@
       "orig": "물벼락 맞은 송지효 움짤",
       "tpl": null,
       "new": "sp17433049e428"
+    },
+    "jjalarc/1159efcf-ee74-4728-b9dc-724551950f71": {
+      "id": null,
+      "title": "형광색 소매 차림으로 옆을 돌아보는 카즈하",
+      "nick": "한강라면",
+      "media": 1,
+      "at": "2026-12-26 12:06",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/da21a6a6-d0c9-4bcb-9399-a30df525937c"
+      ],
+      "orig": "형광색 소매 차림으로 옆을 돌아보는 카즈하",
+      "tpl": null,
+      "new": "spd654a33fd177"
     }
   },
   "skipped": {
@@ -23454,6 +23467,10 @@
     },
     "jjalarc/ccf7fda0-a872-4e68-82aa-9b205c9a44bb": {
       "title": "멜빵춤에 호흡 맞춘 지원과 하영",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10815": {
+      "title": "은근한 무빙 피프티피프티 키나 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
