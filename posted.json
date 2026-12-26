@@ -18812,6 +18812,19 @@
       "orig": "형광색 소매 차림으로 옆을 돌아보는 카즈하",
       "tpl": null,
       "new": "spd654a33fd177"
+    },
+    "jjalarc/2394f9d9-e791-4425-9eb2-59f6a20d7424": {
+      "id": null,
+      "title": "KBS 가요대축제 규진 무대, 여덟 장면 모아 보기",
+      "nick": "피자한판",
+      "media": 1,
+      "at": "2026-12-26 13:37",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/03a3c087-ad94-4ab4-aae3-72f53edfe2e7"
+      ],
+      "orig": "KBS 가요대축제 규진 무대, 여덟 장면 모아 보기",
+      "tpl": null,
+      "new": "sp2949cb08c378"
     }
   },
   "skipped": {
@@ -23471,6 +23484,10 @@
     },
     "kkzz/10815": {
       "title": "은근한 무빙 피프티피프티 키나 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/8b49a3f2-8d87-43ab-99ba-ed2eba7032fb": {
+      "title": "문 옆에서 방 이야기를 나누는 리센느 메이",
       "why": "누군지 확실하지 않음"
     }
   }
