@@ -18938,6 +18938,19 @@
       "orig": "핫팬츠 검스 뒤태 전소미 움짤",
       "tpl": 1,
       "new": "sp1049debdbcfd"
+    },
+    "jjalarc/52b18f0e-e4ef-420a-91b9-d7e87d53fd39": {
+      "id": null,
+      "title": "초록 상의를 입고 카메라를 바라보는 키키 이솔",
+      "nick": "후라이드",
+      "media": 1,
+      "at": "2026-12-27 12:13",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/db8fcfbb-090a-42a5-b4d4-417e6ea2e7c7"
+      ],
+      "orig": "초록 상의를 입고 카메라를 바라보는 키키 이솔",
+      "tpl": null,
+      "new": "spc4cfab6f0e77"
     }
   },
   "skipped": {
@@ -23613,6 +23626,14 @@
     },
     "jjalarc/aef63dca-173e-48a9-a8e1-5759575e41e9": {
       "title": "유진 가면 너머로 빤히, 먼저 피하면 지는 거",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10820": {
+      "title": "산타걸 오드유스 써머 움짤",
+      "why": "미성년 멤버 가능 '오드유스'"
+    },
+    "kkzz/10819": {
+      "title": "반짝이 핫팬츠 올데이 프로젝트 영서 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
