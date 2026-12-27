@@ -18964,6 +18964,32 @@
       "orig": "야외 촬영 중 미소 짓는 백지헌",
       "tpl": null,
       "new": "sp5f1f3374cbd4"
+    },
+    "popi-idol/14120": {
+      "id": null,
+      "title": "트리플에스 김채연 261224 팬사인회",
+      "nick": "꿀벌",
+      "media": 14,
+      "at": "2026-12-27 14:59",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/9ec983aa-7101-4cc5-9c8a-1698510ee59d_008.webp",
+        "https://popi.io/uploads/editor/2026/12/b66f4e16-8c72-4838-bec9-7e9785e425ff_009.webp",
+        "https://popi.io/uploads/editor/2026/12/67b25c9c-5c02-4599-9363-00484f042f7e_010.webp",
+        "https://popi.io/uploads/editor/2026/12/0cc761c4-273a-402a-b5a5-4a3ec6c65569_011.webp",
+        "https://popi.io/uploads/editor/2026/12/54339650-afa4-4387-98be-386ccf48ed64_012.webp",
+        "https://popi.io/uploads/editor/2026/12/02366b8f-b817-45d8-b632-5ddce0168d5b_013.webp",
+        "https://popi.io/uploads/editor/2026/12/e2e6f4c1-593a-411a-be53-345f03691298_014.webp",
+        "https://popi.io/uploads/editor/2026/12/a187db4b-a333-4ed3-a1df-9d67dbf12681_015.webp",
+        "https://popi.io/uploads/editor/2026/12/80cbb03d-73df-49f9-82a2-74d472dfe262_016.webp",
+        "https://popi.io/uploads/editor/2026/12/555d22b4-5e30-4ad8-b048-35ec11db4312_017.webp",
+        "https://popi.io/uploads/editor/2026/12/3d4cf43e-07ec-4a44-8bae-3ee8da5b83ec_018.webp",
+        "https://popi.io/uploads/editor/2026/12/0b1bbd70-b44d-4486-818f-9fd168296a8f_019.webp",
+        "https://popi.io/uploads/editor/2026/12/ef920231-d857-44d1-b069-55ae88ffaedb_020.webp",
+        "https://popi.io/uploads/editor/2026/12/9dab97ac9d3116dc8ace50625bc85f91.mp4"
+      ],
+      "orig": "트리플에스 김채연 261224 팬사인회",
+      "tpl": null,
+      "new": "sp9ef72e981fea"
     }
   },
   "skipped": {
@@ -23648,6 +23674,14 @@
     "kkzz/10819": {
       "title": "반짝이 핫팬츠 올데이 프로젝트 영서 움짤",
       "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/85b5d3d5-bb23-486a-b4f5-083ac42ab7f6": {
+      "title": "정하연, 머리 쓸어내리고 눈맞춤",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14121": {
+      "title": "미야오 261225 SBS 가요대전",
+      "why": "미성년 멤버 가능 '미야오'"
     }
   }
 }
