@@ -19089,6 +19089,26 @@
       "orig": "아이들 미연",
       "tpl": null,
       "new": "spf61d905485fb"
+    },
+    "etoland/9693740": {
+      "id": null,
+      "title": "최예나",
+      "nick": "잠실불주먹",
+      "media": 8,
+      "at": "2026-12-27 21:14",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/9c8ed2c5-909c-4cd9-a57e-0e5651dbea70_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/b8e63e96-eb6f-49b0-8ed0-a0221e2feb26_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/70672d66-3ebb-45cf-ae40-9e51f089dbf2_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/6ea6829c-48de-401c-8140-507e818bc0d6_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/0fd2bd59-7465-4eda-9404-89ab395d6ffe_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/89e2f087-5231-4df1-ad12-a6c78982afd2_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/73ec9cfb-08a0-4e61-b163-c992474ea101_prism___365_DgbH9UxP.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/f1bea926-7ebc-42e9-9853-3b99c8421a4b_prism___365_DgbH9UxP.jpg"
+      ],
+      "orig": "최예나",
+      "tpl": null,
+      "new": "sp849f44f56e22"
     }
   },
   "skipped": {
@@ -23801,6 +23821,15 @@
     "popi-idol/14124": {
       "title": "한보름 SNS",
       "why": "누군지 확실하지 않음"
+    },
+    "etoland/9693745": {
+      "title": "효민 티아라 인별",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "etoland/9693744": {
+      "title": "베이비몬스터 로라 261225 SBS 가요대전",
+      "why": "미성년 멤버 '로라'"
     }
   }
 }
