@@ -19003,6 +19003,25 @@
       "orig": "손인사해주는 카리나",
       "tpl": null,
       "new": "sp07cc27d62940"
+    },
+    "etoland/9693320": {
+      "id": null,
+      "title": "트리플에스 김유연 261227 헬로라이브 팬사인회",
+      "nick": "어묵국물",
+      "media": 7,
+      "at": "2026-12-27 16:59",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/b35140f8-10d8-4688-8fb0-e1cbce8331ca_HaheMblbAAAF6Om.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/37bc0f1b-f24d-41e7-9408-8b5460a7f614_HahPPz4bkAAyrAA.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/f3de45bc-167b-4487-9436-5bfdd19ca9e5_HahSBOXaQAAr3Ym.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/24002bac-3710-4408-88cd-d29ad2bc2e00_HahmTK3bEAAGPik.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/e6ed768c-5446-4e00-80e8-db5111aab550_HahmTK4agAAq9ld.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/8ffd291d-25a6-48d8-91cd-8865bd000bc3_HahqS6DaEAA1D81.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1227/a3abe207-f29d-4680-806f-17600e07318d_HahqS6TbAAAmjfI.jpg"
+      ],
+      "orig": "트리플에스 김유연 261227 헬로라이브 팬사인회",
+      "tpl": null,
+      "new": "spca5278ef41d6"
     }
   },
   "skipped": {
@@ -23695,6 +23714,22 @@
     "popi-idol/14121": {
       "title": "미야오 261225 SBS 가요대전",
       "why": "미성년 멤버 가능 '미야오'"
+    },
+    "popi-idol/14109": {
+      "title": "방민아 SNS",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14108": {
+      "title": "이즈나 방지민 261224 SBS 가요대전",
+      "why": "미성년 멤버 가능 '이즈나'"
+    },
+    "etoland/9693356": {
+      "title": "튜이드 서연",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9693324": {
+      "title": "원희 (아일릿)",
+      "why": "미성년 멤버 가능 '아일릿'"
     }
   }
 }
