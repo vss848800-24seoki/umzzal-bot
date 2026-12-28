@@ -19278,6 +19278,26 @@
       "orig": "마이크 들고 무대 꾸미는 이채영",
       "tpl": null,
       "new": "sp6cf48baae100"
+    },
+    "kkzz/10829": {
+      "id": null,
+      "title": "아이들 미연의 롤드컵 비하인드",
+      "nick": "토요일오후",
+      "media": 8,
+      "at": "2026-12-29 03:21",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/29/F10958_136-%EC%95%84%EC%9D%B4%EB%93%A4-%EB%AF%B8%EC%97%B0.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86730.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86731.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86732.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86733.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86734.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86735.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86736.mp4"
+      ],
+      "orig": "롤드컵 비하인드 아이들 미연 움짤",
+      "tpl": 7,
+      "new": "spdda5e30e7f28"
     }
   },
   "skipped": {
@@ -24015,6 +24035,10 @@
     "jjalarc/7e5fbb00-7245-4085-b409-638f58a7dcba": {
       "title": "이안",
       "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10830": {
+      "title": "묵직한 무빙 강미나 움짤",
+      "why": "제목 순화 불가(이름을 못 찾음)"
     }
   }
 }
