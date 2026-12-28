@@ -19149,6 +19149,37 @@
       "orig": "스파이더맨 쫄쫄이 입은 조민지 아나운서 움짤",
       "tpl": 1,
       "new": "spdc0d93cbdb7f"
+    },
+    "jjalarc/09201019-09b8-453b-8762-7582029f9eda": {
+      "id": null,
+      "title": "웃으며 리듬 타는 하이키 옐",
+      "nick": "강아지발바닥",
+      "media": 1,
+      "at": "2026-12-28 11:02",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/37ea6d85-bb3e-4ecd-8d15-85b375fdaada"
+      ],
+      "orig": "웃으며 리듬 타는 하이키 옐",
+      "tpl": null,
+      "new": "sp3f9be7c88afd"
+    },
+    "etoland/9695273": {
+      "id": null,
+      "title": "[검스] 에스파 - 카리나 3",
+      "nick": "백수탈출",
+      "media": 6,
+      "at": "2026-12-28 11:04",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1228/68e2493c-a2a4-4224-9259-fedf2d5f31d0_1285016884_k18KORwc_.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1228/58018b5f-1ebb-40e8-86a1-7fa9d7278a65_3.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1228/c0fc93cb-bc33-48fb-bde8-30c817094a33_PostEncodingTask.CBF.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1228/497418e9-c8d3-4e9f-8987-cdb244fd5727_1.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1228/3438d83c-c8af-416b-9054-4f377b87af2c_.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2026/1228/c585644c-e532-4785-be19-ef6d87f64a93_image.png"
+      ],
+      "orig": "[검스] 에스파 - 카리나 3",
+      "tpl": null,
+      "new": "sp6cf1cf2f70de"
     }
   },
   "skipped": {
@@ -23874,6 +23905,10 @@
     "kkzz/10825": {
       "title": "팀장님 착장 베스티 다혜 움짤",
       "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10823": {
+      "title": "숙이는 오드유스 마야 움짤",
+      "why": "미성년 멤버 가능 '오드유스'"
     }
   }
 }
