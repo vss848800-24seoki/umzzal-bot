@@ -19362,6 +19362,19 @@
       "orig": "트와이스나연 캐치캐치",
       "tpl": null,
       "new": "sp5a270852a132"
+    },
+    "jjalarc/f27ab275-19bc-4b0c-8d88-9b5d7c668b8b": {
+      "id": null,
+      "title": "아이브의 짧은 영상",
+      "nick": "공기밥추가",
+      "media": 1,
+      "at": "2026-12-29 21:33",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/a623d0b6-b660-4f70-82eb-fe7da48eb371"
+      ],
+      "orig": "아이브의 짧은 영상",
+      "tpl": null,
+      "new": "spd3b4331ccf0a"
     }
   },
   "skipped": {
