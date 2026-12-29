@@ -19375,6 +19375,50 @@
       "orig": "아이브의 짧은 영상",
       "tpl": null,
       "new": "spd3b4331ccf0a"
+    },
+    "jjalarc/624d3ad2-7130-406b-935b-ba1904b101e7": {
+      "id": null,
+      "title": "15초에 담은 나연의 네 장면",
+      "nick": "곰돌이",
+      "media": 1,
+      "at": "2026-12-29 22:14",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/8700fb82-1e66-4484-8a02-2b2efef44069"
+      ],
+      "orig": "15초에 담은 나연의 네 장면",
+      "tpl": null,
+      "new": "spe6bbf2432a81"
+    },
+    "jjalarc/5242552b-87c0-46b4-87bd-dc546c007550": {
+      "id": null,
+      "title": "트와이스 나연의 짧은 클립",
+      "nick": "초코우유원샷",
+      "media": 1,
+      "at": "2026-12-29 22:16",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/4b260c17-aeef-4263-bea6-041cc7753669"
+      ],
+      "orig": "트와이스 나연의 짧은 클립",
+      "tpl": null,
+      "new": "spe37b990a7b7d"
+    },
+    "popi-idol/14135": {
+      "id": null,
+      "title": "카리나 핑크빛 오프숄더 드레스",
+      "nick": "호두과자",
+      "media": 6,
+      "at": "2026-12-29 22:18",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/69a97907-c2b7-4d10-a92f-f93504815908_1000073141.webp",
+        "https://popi.io/uploads/editor/2026/12/0484d632d19e6bbc001c12a319c772d0.mp4",
+        "https://popi.io/uploads/editor/2026/12/ac236f636df3e8a3f1ddc97424d3e43a.mp4",
+        "https://popi.io/uploads/editor/2026/12/f5f7065fae819856bb8a5d3b06a6c4a4.mp4",
+        "https://popi.io/uploads/editor/2026/12/6ddad4ce2e9e5852cd326f8898f69a6e.mp4",
+        "https://popi.io/uploads/editor/2026/12/aa47bed537de06dc87c75f170c81db85.mp4"
+      ],
+      "orig": "카리나 핑크빛 오프숄더 드레스",
+      "tpl": null,
+      "new": "spf6ef82e93fd9"
     }
   },
   "skipped": {
@@ -24119,6 +24163,18 @@
     },
     "jjalarc/4e0edeab-766b-401d-adba-f6c4d157ae00": {
       "title": "원희",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14145": {
+      "title": "슬랜더의 희망 스텔라",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14144": {
+      "title": "배이 핫하게 지리는 골반춤",
+      "why": "누군지 확실하지 않음"
+    },
+    "popi-idol/14143": {
+      "title": "너무 가녀린 다리 산다라박",
       "why": "누군지 확실하지 않음"
     }
   }
