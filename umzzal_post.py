@@ -902,7 +902,25 @@ def new_site_post(key, title, nick, media):
                     pass
                 if any(hh in u for hh in NOREF_HOSTS):   # 다시 올리기 실패 → 원래 주소는 외부에서 안 보이므로 뺌
                     continue
+            elif kind == "video":   # 2026-12-29: 황소티비가 외부 영상 링크를 거절(422 미러링되지 않은 외부 핫링크)·kkzz/zzalbox 차단 → 영상도 받아서 /api/admin/media 에 올린 주소로
+                try:
+                    vr = requests.get(u, headers={"User-Agent": UA}, timeout=90)
+                    vt = vr.headers.get("Content-Type", "video/mp4").split(";")[0]
+                    if vr.status_code != 200 or not vt.startswith("video/"):
+                        raise RuntimeError(f"받기 {vr.status_code}")
+                    r = requests.post(NEW_SITE + "/api/admin/media", data=vr.content,
+                                      headers=dict(h, **{"content-type": vt}), timeout=180)
+                    src = (r.json() or {}).get("주소") if r.status_code in (200, 201) else ""
+                    if not src:
+                        raise RuntimeError(f"올리기 {r.status_code}")
+                    u = src
+                except Exception as e:
+                    print(f"    [영상 뺌] 사이트에 올리지 못함: {u[-40:]} ({str(e)[:60]})")
+                    continue
             out.append((kind, u))
+        if not out:
+            print(f"  [새 사이트 실패] {title} · 올릴 사진·영상이 없음")
+            return None
         payload = {"board": NEW_BOARD, "title": title, "author": nick, "authorBadgeId": badge_for(nick), "body": to_html(out),
                    "visible": NEW_VISIBLE, "sourceKey": (NEW_PREFIX + key)[:100]}
         r = requests.post(NEW_SITE + "/api/admin/posts", json=payload, headers=h, timeout=90)
