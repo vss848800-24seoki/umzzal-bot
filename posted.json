@@ -19634,6 +19634,25 @@
       "orig": "속바지 보이는 검스 엔믹스 배이 움짤",
       "tpl": null,
       "new": "spac9b771d54bd"
+    },
+    "kkzz/10836": {
+      "id": null,
+      "title": "산타 복장 응원 김나연 치어리더 레전드",
+      "nick": "고등어구이",
+      "media": 7,
+      "at": "2026-12-31 06:38",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/31/F10965_136-%EA%B9%80%EB%82%98%EC%97%B0-%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86777.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86778.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86779.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86780.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86781.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86782.mp4"
+      ],
+      "orig": "산타 복장 응원 김나연 치어리더 움짤",
+      "tpl": 4,
+      "new": "spfcd356bdbd16"
     }
   },
   "skipped": {
