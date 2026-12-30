@@ -19616,6 +19616,24 @@
       "orig": "연예인_권은비 XX하는 물병",
       "tpl": null,
       "new": "sp76f812883291"
+    },
+    "kkzz/10837": {
+      "id": null,
+      "title": "보이는 검스 엔믹스 배이",
+      "nick": "퇴근길지하철",
+      "media": 6,
+      "at": "2026-12-31 04:08",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2026/12/31/F10966_140-%EC%97%94%EB%AF%B9%EC%8A%A4-%EB%B0%B0%EC%9D%B4.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86797.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86798.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86799.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86800.mp4",
+        "https://kkzz.kr/wp-content/uploads/2026/12/Honeycam-86801.mp4"
+      ],
+      "orig": "속바지 보이는 검스 엔믹스 배이 움짤",
+      "tpl": null,
+      "new": "spac9b771d54bd"
     }
   },
   "skipped": {
@@ -24393,6 +24411,10 @@
     "jjalarc/c2980598-fb57-42b2-b6a4-18904f21a581": {
       "title": "연예인_미연 위에서 찍은 흰 끈드레스 틈새 알가슴골 - SBS 가요대전",
       "why": "제목 순화 불가(이름을 못 찾음)"
+    },
+    "kkzz/10838": {
+      "title": "앞으로 보나 옆으로 보나 똑같은 지지원 움짤",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
