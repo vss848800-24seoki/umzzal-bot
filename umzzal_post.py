@@ -930,6 +930,19 @@ def new_site_post(key, title, nick, media):
             return None
         p = t.get("글") if isinstance(t.get("글"), dict) else {}
         pid = p.get("id") or str(t.get("주소", "")).strip("/").split("/")[-1]
+        # 2026-12-29: 사이트가 걸러낸 글의 원본 번호가 남아 '이미 있음'(200)으로만 답함 → 실제로 있는지 확인, 없으면 원본 번호를 바꿔 다시 올림
+        if r.status_code == 200:
+            chk = requests.get(NEW_SITE + "/api/admin/posts/" + str(pid), headers=h, timeout=30)
+            if not (chk.headers.get("content-type", "").startswith("application/json") and chk.json().get("됨")):
+                payload["sourceKey"] = (NEW_PREFIX + key + "~2")[:100]
+                r = requests.post(NEW_SITE + "/api/admin/posts", json=payload, headers=h, timeout=90)
+                t = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+                if r.status_code not in (200, 201) or not t.get("됨"):
+                    print(f"  [새 사이트 실패] {title} · 다시 올리기 {r.status_code} {str(t.get('까닭', ''))[:120]}")
+                    return None
+                p = t.get("글") if isinstance(t.get("글"), dict) else {}
+                pid = p.get("id") or str(t.get("주소", "")).strip("/").split("/")[-1]
+                print(f"  [새 사이트] 걸러진 글 흔적 때문에 원본 번호를 바꿔 다시 올림")
         print(f"  [새 사이트 {'이미 있음' if r.status_code == 200 else '게시 완료'}] {title} → {pid}")
         return pid
     except Exception as e:
