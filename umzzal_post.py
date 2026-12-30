@@ -920,7 +920,7 @@ def new_site_post(key, title, nick, media):
             out.append((kind, u))
         if not out:
             print(f"  [새 사이트 실패] {title} · 올릴 사진·영상이 없음")
-            return None
+            return "NOMEDIA"   # 사이트가 아닌 글 자체 문제(영상이 너무 커서 413 등) → 호출한 쪽이 건너뛰고 다음 글로 (2026-12-30)
         payload = {"board": NEW_BOARD, "title": title, "author": nick, "authorBadgeId": badge_for(nick), "body": to_html(out),
                    "visible": NEW_VISIBLE, "sourceKey": (NEW_PREFIX + key)[:100]}
         r = requests.post(NEW_SITE + "/api/admin/posts", json=payload, headers=h, timeout=90)
@@ -1037,6 +1037,11 @@ def post_items(items, h, existing):
                 save(POSTED, rec)
         else:   # 황소티비에만 (옛 사이트 글 번호 id는 None)
             new_id = new_site_post(key.replace(" ", ""), title, nick, media)
+            if new_id == "NOMEDIA":   # 올릴 수 있는 사진·영상이 하나도 없음 → 같은 글이 계속 막지 않게 건너뜀
+                rec["skipped"][key] = {"title": title, "why": "사이트에 올릴 사진·영상 없음(영상 용량 초과 등)"}
+                save(POSTED, rec)
+                print(f"  [건너뜀] {title}: 사이트에 올릴 사진·영상 없음")
+                continue
             if not new_id:
                 print(f"  [등록 실패] {title}: 황소티비 등록 안 됨")
                 failed = True
