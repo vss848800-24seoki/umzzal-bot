@@ -19653,6 +19653,24 @@
       "orig": "산타 복장 응원 김나연 치어리더 움짤",
       "tpl": 4,
       "new": "spfcd356bdbd16"
+    },
+    "popi-idol/14158": {
+      "id": null,
+      "title": "투명 검스 각선미 자랑하는 신예",
+      "nick": "할부인생",
+      "media": 6,
+      "at": "2026-12-31 07:24",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/3777e6a2-1bb2-45e5-a2da-b532d2bdd283_1000081364.webp",
+        "https://popi.io/uploads/editor/2026/12/5aa93948-b929-47d5-8b8f-ea69dc056a2f_1000081365.webp",
+        "https://popi.io/uploads/editor/2026/12/9f784dd2-81b7-442d-b261-74722a6e3e41_1000081366.webp",
+        "https://popi.io/uploads/editor/2026/12/a9fbb58e-19ec-476b-9a0d-2cd24c5cbd09_1000081367.webp",
+        "https://popi.io/uploads/editor/2026/12/3526387b-2808-4a55-b7ff-6654057737d3_1000081368.webp",
+        "https://popi.io/uploads/editor/2026/12/991955a1-3fe4-493c-ae55-7c7a9b6dc672_1000081369.webp"
+      ],
+      "orig": "투명 검스 각선미 자랑하는 신예",
+      "tpl": null,
+      "new": "spafee0df4ec37"
     }
   },
   "skipped": {
@@ -24433,6 +24451,10 @@
     },
     "kkzz/10838": {
       "title": "앞으로 보나 옆으로 보나 똑같은 지지원 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "kkzz/10835": {
+      "title": "귀여운 얼굴 힛지스 서희 움짤",
       "why": "누군지 확실하지 않음"
     }
   }
