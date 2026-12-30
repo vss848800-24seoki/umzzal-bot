@@ -19688,6 +19688,22 @@
       "orig": "슬랜더의 표본 하이키 리이나",
       "tpl": null,
       "new": "sp44dcea2421c8"
+    },
+    "popi-idol/14156": {
+      "id": null,
+      "title": "ITZY 류진 각선미",
+      "nick": "도토리묵",
+      "media": 4,
+      "at": "2026-12-31 08:39",
+      "urls": [
+        "https://popi.io/uploads/editor/2026/12/d63a53de-ce9f-4e5f-abe4-db05305ed64b_1000081395.webp",
+        "https://popi.io/uploads/editor/2026/12/850b6704-8ae9-4ddf-b87f-e51dfc953489_1000081396.webp",
+        "https://popi.io/uploads/editor/2026/12/84b8481d-37e2-4cd6-af5a-17cda282942d_1000081397.webp",
+        "https://popi.io/uploads/editor/2026/12/be6382aa-7c41-4a14-8464-ba045e1a9151_1000081398.webp"
+      ],
+      "orig": "ITZY 류진 각선미",
+      "tpl": null,
+      "new": "sp95fa815ea94e"
     }
   },
   "skipped": {
