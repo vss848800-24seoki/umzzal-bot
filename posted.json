@@ -19847,6 +19847,19 @@
       "orig": "다리는 여전히 예쁜 티아라 효민 움짤",
       "tpl": 5,
       "new": "sp8b2d7a36ca73"
+    },
+    "jjalarc/fc339695-f7cc-4103-983c-fd4eafe8b342": {
+      "id": null,
+      "title": "아린 던던댄스 시절",
+      "nick": "바나나킥",
+      "media": 1,
+      "at": "2027-01-01 07:45",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/dd298e08-bcb2-4176-9c42-5b32f1cc8bb5"
+      ],
+      "orig": "아린 던던댄스 시절",
+      "tpl": null,
+      "new": "spd07df0f2b657"
     }
   },
   "skipped": {
@@ -24636,6 +24649,14 @@
     "jjalarc/03b4941b-1e7f-4c91-93ca-0a3915d62d7d": {
       "title": "유나",
       "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/e05f2f8b-d49c-4d8d-a32b-10d51bb1e546": {
+      "title": "노란원피스에 부드러운 허리놀림",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/614208ad-fb39-41a4-ad6b-11d77fb2bce6": {
+      "title": "빨간 치마 입고 안무하는 리즈",
+      "why": "사이트에 올릴 사진·영상 없음(영상 용량 초과 등)"
     }
   }
 }
