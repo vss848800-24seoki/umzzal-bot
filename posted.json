@@ -19809,6 +19809,25 @@
       "orig": "휘날리는 털 정설아 치어리더 움짤",
       "tpl": 10,
       "new": "spbc11480a340a"
+    },
+    "kkzz/10840": {
+      "id": null,
+      "title": "리본에 눈이 가는 트와이스 모모",
+      "nick": "sunny_day",
+      "media": 7,
+      "at": "2027-01-01 03:57",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2027/01/01/F10969_137-%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4-%EB%AA%A8%EB%AA%A8.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86802.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86803.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86804.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86805.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86806.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86807.mp4"
+      ],
+      "orig": "리본에 눈이 가는 트와이스 모모",
+      "tpl": null,
+      "new": "sp88c7c7e0cfa2"
     }
   },
   "skipped": {
