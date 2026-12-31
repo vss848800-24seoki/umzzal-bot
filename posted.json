@@ -19790,6 +19790,25 @@
       "orig": "레드카펫 입장하는 송지효 움짤",
       "tpl": null,
       "new": "sp14eeb27ae943"
+    },
+    "kkzz/10841": {
+      "id": null,
+      "title": "치어리더 휘날리는 털 정설아 레전드",
+      "nick": "남산타워",
+      "media": 7,
+      "at": "2027-01-01 02:59",
+      "urls": [
+        "https://i0.wp.com/kkzz.kr/wp-content/uploads/mangboard/2027/01/01/F10970_124-%EC%A0%95%EC%84%A4%EC%95%84-%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94.jpg?w=764&ssl=1",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86658.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86659.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86660.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86661.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86662.mp4",
+        "https://kkzz.kr/wp-content/uploads/2027/01/Honeycam-86663.mp4"
+      ],
+      "orig": "휘날리는 털 정설아 치어리더 움짤",
+      "tpl": 10,
+      "new": "spbc11480a340a"
     }
   },
   "skipped": {
