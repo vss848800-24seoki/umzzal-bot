@@ -19758,6 +19758,19 @@
       "orig": "박지원 방심한 순간",
       "tpl": null,
       "new": "sp04d8ed7a89c0"
+    },
+    "jjalarc/ca15eac4-219a-4c23-976d-a9ab703c3aa3": {
+      "id": null,
+      "title": "똥머리도 잘 어울리는 은채",
+      "nick": "들기름막국수",
+      "media": 1,
+      "at": "2027-01-01 00:58",
+      "urls": [
+        "https://xn--ov3b15kt6avuq8gjuj.com/media/b2e2d73c-7e5c-458d-9ede-196b11fc4fbe"
+      ],
+      "orig": "똥머리도 잘 어울리는 은채",
+      "tpl": null,
+      "new": "sp5b5b398c85b2"
     }
   },
   "skipped": {
@@ -24542,6 +24555,10 @@
     },
     "kkzz/10835": {
       "title": "귀여운 얼굴 힛지스 서희 움짤",
+      "why": "누군지 확실하지 않음"
+    },
+    "jjalarc/03b4941b-1e7f-4c91-93ca-0a3915d62d7d": {
+      "title": "유나",
       "why": "누군지 확실하지 않음"
     }
   }
