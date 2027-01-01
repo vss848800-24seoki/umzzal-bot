@@ -19899,6 +19899,20 @@
       "orig": "볼 빵빵하게 포즈 잡는 이나경",
       "tpl": null,
       "new": "sp619950e0cd84"
+    },
+    "etoland/9706297": {
+      "id": null,
+      "title": "0101 윈터 DAY",
+      "nick": "편의점알바생",
+      "media": 2,
+      "at": "2027-01-01 20:32",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0101/6b6e00a4-071b-4108-bf62-46a8a86aa1f4_1.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0101/c0e1ac76-e340-479c-9a28-8847ae74f69f_2.jpg"
+      ],
+      "orig": "0101 윈터 DAY",
+      "tpl": null,
+      "new": "spdb0482c35063"
     }
   },
   "skipped": {
