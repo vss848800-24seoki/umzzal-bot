@@ -20196,6 +20196,19 @@
       "orig": "빌리 츠키",
       "tpl": null,
       "new": "sp675948316a6e"
+    },
+    "etoland/9709125": {
+      "id": null,
+      "title": "[아이브/IVE] 꿍싯꿍싯 파트",
+      "nick": "야식금지중",
+      "media": 1,
+      "at": "2027-01-02 22:42",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/etocon/2026/1202/180/5.png"
+      ],
+      "orig": "[아이브/IVE] 꿍싯꿍싯 파트",
+      "tpl": null,
+      "new": "spbc762578914b"
     }
   },
   "skipped": {
