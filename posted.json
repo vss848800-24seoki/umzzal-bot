@@ -20106,6 +20106,29 @@
       "orig": "마이크 들고 객석을 바라보는 하이키 옐",
       "tpl": null,
       "new": "spf017fafe6426"
+    },
+    "etoland/9708616": {
+      "id": null,
+      "title": "트와이스 인스타-정연",
+      "nick": "알람끄는사람",
+      "media": 11,
+      "at": "2027-01-02 17:57",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/80368eea-5d96-4b5c-8730-361c8fc1f246_jy_piece_40656049543.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/82701a5c-b6a1-42e2-8f37-01215f4ca6f0_jy_piece_40656049557.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/9cec20bd-20ba-4021-bd17-a10936cf7103_jy_piece_40656049568.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/8af21706-3fb1-48bd-9e26-71a6a14442d6_jy_piece_40656049580.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/e6d59e48-3d7f-433d-bacf-00feb34f8e2f_jy_piece_40656049590.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/863ffb5e-c8b7-4e39-8f63-4f054efe85d7_jy_piece_40656049593.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/c0d1dabf-0319-4d40-94c9-365ff5cbae0a_jy_piece_40656049609.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/b37e8b93-8c7c-4823-a262-af540fd8d8db_jy_piece_40656049610.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/363463df-670a-44a4-a511-50dbd823bf99_jy_piece_40656049618.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/3d3cb729-0b56-47c2-9abf-c5fb70a8334d_jy_piece_40656049632.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/d6321683-c5ec-4ece-b1ce-8dbffb95f491_jy_piece_40656049648.jpg"
+      ],
+      "orig": "트와이스 인스타-정연",
+      "tpl": null,
+      "new": "spc11c7e114e22"
     }
   },
   "skipped": {
@@ -25028,6 +25051,27 @@
       "title": "영하의 기온에도 끄떡없는 권은비 움짤",
       "why": "이미 올린 제목",
       "webm": true
+    },
+    "jjalarc/4225a960-c5e4-4036-ae4d-5e7c54f149a0": {
+      "title": "무대 위에 선 오드유스 써머",
+      "why": "미성년 멤버 가능 '오드유스'"
+    },
+    "etoland/9708667": {
+      "title": "리센느 미나미, 리브",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "etoland/9708642": {
+      "title": "베이비돈크라이 쿠미",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9708625": {
+      "title": "박지혜 최지희 육소정 노윤주 배혜지 금채림",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9708620": {
+      "title": "하율리 인별",
+      "why": "누군지 확실하지 않음"
     }
   }
 }
