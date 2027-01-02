@@ -20209,6 +20209,48 @@
       "orig": "[아이브/IVE] 꿍싯꿍싯 파트",
       "tpl": null,
       "new": "spbc762578914b"
+    },
+    "etoland/9709147": {
+      "id": null,
+      "title": "르세라핌 김채원",
+      "nick": "피자한판",
+      "media": 30,
+      "at": "2027-01-02 23:30",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/14cf8e85-9380-471c-b003-12ce99d04e11_2611261.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/f4af5dd7-1b8f-4af4-be15-be52fc923d00_2611262.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/c2a40694-67d0-4fea-a886-c749709da823_2611263.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/adda7930-901d-4c46-9b2d-2df15ae11207_2611264.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/7454ef19-e6bb-4b3b-8cf8-c93d4ca7f320_2611265.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/2bba60c0-c25c-4c05-b0c6-dd0e892c66b6_2611266.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/bd1369b1-345c-42f4-8a81-55682ad58615_2611267.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/dff7c142-f185-487d-b444-f52aa0ad2199_2611268.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/93703310-052a-468e-a535-0a44cf073c96_1.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/38228f39-2644-46b0-b63c-0b45e939c466_2.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/0df7b60d-4b7b-442a-b16a-25be5f0bfec0_3.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/3c7a3021-6f3b-45e5-b4ae-071bcb143652_4.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/5e22d1ba-c11d-41f0-b1d4-8dbcc4d21e72_5.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/df2c27a7-6f12-4555-a43d-dd193c0d3078_6.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/46d860aa-29f5-4795-8ce3-7421644bd624_7.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/9c4618ab-6d31-4baa-8d88-9cd577162d1f_8.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/24465073-d779-4c0d-8493-627732b42328_9.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/330f7984-8574-49ef-b3bd-53161815dcb4_10.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/3b092e18-2d09-4373-8c2e-2aab7af6e441_11.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/99fb60c9-684c-44a1-bd58-cba52ea3ce4f_12.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/fec8655b-56dc-4223-bac4-35b7b48df78b_13.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/5e061cdc-63c5-400b-9005-68ed28d4e3ed_14.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/355e560c-f0b7-421c-8dc5-742a18bc9552_15.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/3ec377df-3efa-4598-be42-9a182e738f8f_16.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/086a5141-70d2-4f4a-8cb2-2e327d38e676_17.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/f452620e-59ef-40b4-9f87-adead59aa2ae_18.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/b56f3fe4-f7ff-42a6-911a-a17e246a1c4b_19.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/1f3291f6-17af-4457-8644-1f72b8b2fe43_20.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/cfe72b4b-3b3d-481f-bb1e-3d90a6c61f92_21.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/c2a9d24f-527c-4874-ae50-3488d1fcc0a0_22.jpg"
+      ],
+      "orig": "르세라핌 김채원",
+      "tpl": null,
+      "new": "sp35718174f0fd"
     }
   },
   "skipped": {
@@ -25205,6 +25247,27 @@
     },
     "etoland/9709064": {
       "title": "아이유, 박은영 셰프",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "etoland/9709227": {
+      "title": "트리플에스 07즈 배꼽",
+      "why": "그룹만 있고 멤버를 모름 '트리플에스'"
+    },
+    "etoland/9709223": {
+      "title": "하츠투하츠 이안",
+      "why": "미성년 멤버 가능 '하츠투하츠'"
+    },
+    "etoland/9709186": {
+      "title": "미야오",
+      "why": "미성년 멤버 가능 '미야오'"
+    },
+    "etoland/9709184": {
+      "title": "아일릿 이로하",
+      "why": "미성년 멤버 가능 '아일릿'"
+    },
+    "etoland/9709183": {
+      "title": "케플러 샤오팅",
       "why": "움짤·사진 없음",
       "webm": true
     }
