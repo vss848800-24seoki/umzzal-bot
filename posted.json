@@ -20129,6 +20129,31 @@
       "orig": "트와이스 인스타-정연",
       "tpl": null,
       "new": "spc11c7e114e22"
+    },
+    "etoland/9708830": {
+      "id": null,
+      "title": "연느 김연아 인별",
+      "nick": "미역줄기",
+      "media": 13,
+      "at": "2027-01-02 20:43",
+      "urls": [
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/08dc59da-9a06-42bf-80ea-adab7856f584_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/8873ea12-fbf6-449f-9ad6-6d33c16782d3_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/07c1a670-4be7-4062-81ef-33b8e21c2d6b_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/16234066-27a4-46b9-8cb9-5ae218965bdd_yunakim__2027-01-02T.webp",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/d1bedfab-6213-4e74-a64e-448972cbe7c9_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/10a80a8c-2ebc-494d-b504-fe57ad4f4a3b_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/f9daf6d0-9f03-4e11-a69e-595fac8d69a8_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/ae816869-04d9-4c28-9356-b6bb87a439a8_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/2a483dd2-ff78-4741-bb86-00010d0d473f_yunakim__2027-01-02T.jpg",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/f7144ce3-b420-4ac0-b2fd-ad540a0a40ff_yunakim__2027-01-02T.webp",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/ad1dcc19-06e7-471c-8db0-b951101d06fe_yunakim__2027-01-02T.webp",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/d845ac1d-ce79-42c1-9431-f74cfb72e405_yunakim__2027-01-02T.webp",
+        "https://btcdn.etoland.co.kr/static/media/star02/2027/0102/d84f882c-e78d-4067-8296-20200829a68f_yunakim__2027-01-02T.webp"
+      ],
+      "orig": "연느 김연아 인별",
+      "tpl": null,
+      "new": "sp5ad5bee08154"
     }
   },
   "skipped": {
@@ -25072,6 +25097,33 @@
     "etoland/9708620": {
       "title": "하율리 인별",
       "why": "누군지 확실하지 않음"
+    },
+    "etoland/9708890": {
+      "title": "프로미스나인 백지헌",
+      "why": "이미 올린 제목",
+      "webm": true
+    },
+    "etoland/9708880": {
+      "title": "베스티 다혜 가요대제전",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9708861": {
+      "title": "아이유,츄",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "etoland/9708859": {
+      "title": "피프티피프티",
+      "why": "누군지 확실하지 않음"
+    },
+    "etoland/9708852": {
+      "title": "대본에 없던 맥주 물대포 쏘는 아이칠린 제이",
+      "why": "움짤·사진 없음",
+      "webm": true
+    },
+    "etoland/9708841": {
+      "title": "미야오 안나",
+      "why": "미성년 멤버 가능 '미야오'"
     }
   }
 }
